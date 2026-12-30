@@ -1,0 +1,11 @@
+# Reiseführer: So entsteht er
+
+Vereinbart mit dem Nutzer: Stimme Serena, Stationen etwa anderthalb bis zwei Minuten.
+
+- Texte: `js/inhalt/`. Pro Ort eine Datei, dazu `orte.js` mit den Städten. Neue Dateien in `index.html` und in `sw.js` (GERUEST) eintragen.
+- Namen zum Antippen im Text: `{Taihedian|太和殿|Tàihédiàn}`.
+- Ton: `python werkzeug/ton.py`. Spricht nur geänderte Texte neu und schreibt `js/inhalt/ton.js`.
+- Stimme: „Serena“ aus Qwen3-TTS (Apache 2.0), läuft lokal auf dem Mac. Einrichtung steht oben in `ton.py`. Whisper prüft jeden Absatz.
+- Schriftzeichen: `../fonts/zeichen.woff2` enthält nur verwendete Zeichen. Nach neuen Texten `../werkzeuge/schriften_bauen.py` ausführen.
+- Bilder: Wikimedia Commons, Nachweise in `js/inhalt/bilder.js`.
+- Nach dem Laden einer Stadt liegen Bilder und Ton im Cache `reise-medien`. Wird eine Tondatei später ersetzt, muss dieser Name in `sw.js` und `app.js` hochgezählt werden.

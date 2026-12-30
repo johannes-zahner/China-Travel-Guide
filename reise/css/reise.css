@@ -1,0 +1,84 @@
+/* Reiseführer. Schriften, Papier und Tinte wie in ../css/stil.css; --stadt wechselt je Stadt (js/app.js). */
+@font-face { font-family: Alegreya; src: url(../../fonts/alegreya.woff2) format("woff2"); font-weight: 400 900; font-display: swap }
+@font-face { font-family: "Alegreya Sans"; src: url(../../fonts/alegreya-sans.woff2) format("woff2"); font-weight: 400; font-display: swap }
+@font-face { font-family: "Alegreya Sans"; src: url(../../fonts/alegreya-sans-fett.woff2) format("woff2"); font-weight: 600 700; font-display: swap }
+@font-face { font-family: "China Zeichen"; src: url(../../fonts/zeichen.woff2) format("woff2"); font-weight: 400 900; font-display: swap }
+:root { color-scheme: light;
+  --papier: #f6f7f3; --tinte: #18262b; --tinte2: #4d5d61;
+  --linie: #cdd4cd; --stadt: #9b2a1c; --stadtschrift: var(--stadt);
+  --gelb: #e2a72e; --titel: Alegreya, 'Iowan Old Style', Georgia, serif; --text: Alegreya, 'Iowan Old Style', Georgia, serif; --ui: 'Alegreya Sans', system-ui, sans-serif;
+  --rand: max(18px, env(safe-area-inset-left), env(safe-area-inset-right)); }
+* { box-sizing: border-box; min-width: 0 }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 72px }
+body { margin: 0; background: var(--papier); color: var(--tinte); font: 19px/1.5 var(--text); overflow-x: clip; padding-bottom: calc(56px + env(safe-area-inset-bottom)) }
+body.ton { padding-bottom: calc(158px + env(safe-area-inset-bottom)) }
+a { color: inherit } img { display: block; max-width: 100%; height: auto }
+button { font: 600 15px/1.2 var(--ui); color: inherit; background: none; border: 0; min-height: 44px; min-width: 44px; cursor: pointer; border-radius: 6px }
+:focus-visible { outline: 3px solid var(--gelb); outline-offset: 2px } main:focus { outline: none }
+h1, h2, h3 { font-family: var(--titel); line-height: 1.1; margin: 0; text-wrap: balance; font-weight: 700 }
+h1 { font-size: clamp(34px, 9vw, 50px) } h2 { font-size: 25px } h3 { font-size: 20px; line-height: 1.2 } p { margin: 0 }
+
+#kopf { background: var(--stadt); color: #fff; padding: env(safe-area-inset-top) var(--rand) 0; font: 16px var(--ui); position: sticky; top: 0; z-index: 5 }
+#kopf nav { min-height: 48px; display: flex; align-items: center; max-width: 720px; margin: auto; gap: 4px }
+#kopf a { text-decoration: none; min-height: 48px; display: flex; align-items: center; padding: 0 10px }
+#kopf .hoch { margin-inline: -10px auto; font-weight: 600; overflow: hidden; white-space: nowrap }
+#kopf .hoch svg { width: 11px; margin-right: 8px; flex: none } #kopf [aria-current] { box-shadow: inset 0 -3px var(--gelb) }
+main > * { padding-inline: var(--rand) } main > * > * { max-width: 684px; margin-inline: auto }
+.laden { padding-block: 40vh }
+
+/* Titelbild */
+.held { padding: 0; background: var(--stadt); color: #fff } .held > * { max-width: 720px }
+.held img { width: 100%; aspect-ratio: 3/2; object-fit: cover } .held .wort { padding: 22px var(--rand) 26px }
+.held p { margin-top: 10px; font-size: 18px; line-height: 1.45 }
+.zeichen { font-family: 'China Zeichen', 'Songti SC', 'Noto Serif SC', serif; font-weight: 400 }
+.sprich { display: inline-flex; align-items: center; gap: 8px; font: 16px var(--ui); padding: 0; margin-top: 4px } .sprich svg { width: 18px; flex: none } .sprich .zeichen { font-size: 21px }
+
+/* Startseite: Route */
+.staedte { padding: 0 } .staedte a { display: grid; grid-template-columns: auto 1fr; column-gap: 18px; align-items: center; text-decoration: none; color: #fff; background: var(--stadt); padding: 24px var(--rand); max-width: 720px }
+.staedte .zeichen { font-size: 46px; line-height: 1.05; writing-mode: vertical-rl } .staedte h2 { font-size: 30px } .staedte small { font: 15px var(--ui); display: block; margin-top: 8px }
+
+.block { padding-block: 30px } .block + .block { border-top: 1px solid var(--linie) } .block h2 { margin-bottom: 12px }
+.liste { list-style: none; padding: 0; margin: 0 } .liste li + li { border-top: 1px solid var(--linie) }
+.liste a, .liste .bald { display: grid; grid-template-columns: 38px 1fr auto; gap: 10px; align-items: center; min-height: 58px; padding: 8px 0; text-decoration: none; line-height: 1.25 }
+.liste .bald { color: var(--tinte2) } .liste small { font: 15px var(--ui); color: var(--tinte2) }
+.nr { width: 32px; height: 32px; border-radius: 50%; background: var(--stadt); color: #fff; font: 600 15px/32px var(--ui); text-align: center } .nr.gehoert { background: none; box-shadow: inset 0 0 0 2px var(--stadt); color: var(--stadtschrift) } .bald .nr { background: var(--linie); color: var(--tinte2) }
+
+.knopf { display: flex; width: 100%; align-items: center; justify-content: center; gap: 10px; background: var(--stadt); color: #fff; font-size: 17px; min-height: 54px; padding: 10px 18px; text-align: center }
+.knopf.zweit { background: none; color: var(--stadtschrift); box-shadow: inset 0 0 0 2px } .knopf svg { width: 20px; flex: none }
+.hinweis { font: 15px/1.355 var(--ui); color: var(--tinte2); margin-top: 10px } progress { width: 100%; accent-color: var(--stadt); margin-top: 10px }
+dl { margin: 0; display: grid; gap: 14px } dt { font: 600 16px var(--ui); color: var(--stadtschrift) } dd { margin: 2px 0 0; line-height: 1.5 }
+
+/* Station */
+.galerie { padding: 0; background: var(--stadt) } .galerie > div { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; max-width: 720px; scrollbar-width: none }
+figure { margin: 0; flex: 0 0 100%; scroll-snap-align: start; position: relative; color: #fff } figure:not(:only-child) { flex-basis: 92% }
+figure img { width: 100%; height: min(78vw, 430px); object-fit: cover } figure.hoch img { object-fit: contain; background: #0003 }
+figcaption { font: 15px/1.35 var(--ui); padding: 10px var(--rand) 12px }
+.stationskopf { padding-block: 24px 6px } .stationskopf .sprich { color: var(--tinte2) } .wo { font: 16px/1.4 var(--ui); color: var(--tinte2); margin: 12px 0 18px }
+.lesetext p { padding: 8px 12px; margin-inline: -12px; border-radius: 6px; transition: background .25s } .lesetext p + p { margin-top: 6px } .lesetext p.jetzt { background: #fbeec9 }
+.lesetext button.name { font: inherit; min-height: 0; min-width: 0; padding: 0; border-radius: 2px; text-decoration: underline dotted var(--stadtschrift) 2px; text-underline-offset: 4px }
+.schau { background: var(--stadt); color: #fff; padding-block: 22px } .schau h2 { font-size: 21px; margin-bottom: 6px }
+.fakten { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)) }
+.zeitlinks { display: grid } .zeitlinks a { min-height: 48px; display: flex; align-items: center; justify-content: space-between } .zeitlinks a + a { border-top: 1px solid var(--linie) }
+.weiter { display: grid; grid-template-columns: 1fr 1fr; gap: 12px } .weiter a { text-decoration: none; min-height: 56px; line-height: 1.25; padding: 6px 0 } .weiter small { display: block; font: 15px var(--ui); color: var(--tinte2) } .weiter a:last-child { text-align: right; grid-column: 2 }
+
+/* Lageplan */
+.plan { width: 100%; max-width: 480px !important; display: block; font-variant-numeric: lining-nums } .plan .wasser { fill: #a9cbd6 } .plan .wasser2 { fill: none; stroke: #7fb0c0; stroke-width: 1.2 }
+.plan .grund, .plan .mauer { fill: #efe7db } .plan .mauer { stroke: #9b2a1c; stroke-width: 1 } .plan .hof { fill: #e2d5c3; stroke: #9b2a1c; stroke-width: .3 }
+.plan .terrasse { fill: #fff; stroke: #c9bcaa; stroke-width: .3 } .plan .dach { fill: #dda12c } .plan .first { stroke: #9a6a12; stroke-width: .35 } .plan .wand { stroke: #2f7d8c; stroke-width: 1 }
+.plan .wald { fill: #dfe6d4 } .plan .grenze { fill: none; stroke: #9b2a1c; stroke-width: .7 } .plan .weg { fill: none; stroke: #fff; stroke-width: 1.2 } .plan .weg.breit { stroke-width: 2.4 } .plan .blau { fill: #2d5d8f } .plan .gang { fill: none; stroke: #dda12c; stroke-width: 1.4 } .plan .damm { fill: none; stroke: #7fa076; stroke-width: 1.6 } .plan .insel { fill: #7fa076 }
+.plan .huegel, .plan .baum { fill: #7fa076 } .plan text { font: 3.4px var(--ui); fill: var(--tinte2); text-anchor: middle } .plan .nordpfeil { fill: var(--tinte2) }
+.plan a circle { fill: #9b2a1c; stroke: #fff; stroke-width: .5 } .plan a .griff { fill: transparent; stroke: none } .plan a text { fill: #fff; font-weight: 700; font-size: 3.300px }
+.plan a.gehoert .punkt { fill: #fff; stroke: #9b2a1c } .plan a.gehoert text { fill: #9b2a1c } .plan a:focus-visible .punkt { stroke: var(--gelb); stroke-width: 1.2 }
+
+/* Spieler */
+#spieler { position: fixed; inset: auto 0 calc(53px + env(safe-area-inset-bottom) * .6); z-index: 9; background: var(--tinte); color: #fff; padding: 2px var(--rand) 6px }
+.fuss { position: fixed; inset: auto 0 0; z-index: 8; display: grid; grid-template-columns: repeat(4, 1fr); background: var(--papier); border-top: 1px solid var(--linie); padding-bottom: calc(env(safe-area-inset-bottom) * .6) }
+.fuss a { min-height: 52px; display: grid; place-items: center; align-content: center; gap: 1px; font: 14px/1.1 var(--ui); color: var(--tinte2); text-decoration: none }
+.fuss svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round } .fuss [aria-current] { color: #b3261e; font-weight: 700 }
+#spieler[hidden] { display: none } #spieler > * { max-width: 684px; margin-inline: auto; display: flex } .sp-zeile { align-items: center; gap: 4px }
+#sp-pos { width: 100%; height: 30px; accent-color: var(--gelb); margin-block: 0 } #sp-play { background: #fff; color: var(--tinte); width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; flex: none } #sp-play svg { width: 22px }
+#sp-titel { flex: 1; font: 600 15px/1.25 var(--ui); text-decoration: none; margin: 0 8px; padding: 0; max-height: 2.5em; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden } #sp-tempo { flex: none; min-width: 52px }
+.nachweise { font: 15px/1.4 var(--ui) } .nachweise li { margin-bottom: 8px }
+.saetze { width: 100%; border-collapse: collapse } .saetze td { padding: 4px 0; border-top: 1px solid var(--linie); vertical-align: middle; line-height: 1.3 } .saetze td:last-child { text-align: right } .saetze .sprich { display: inline-grid; grid-template-columns: 18px auto; column-gap: 10px; text-align: left; margin: 0; width: 190px; padding: 4px 0 } .saetze .sprich :last-child { grid-column: 2; font-size: 14px } .saetze small { font: 15px var(--ui); color: var(--tinte2); display: block }
+@media (min-width: 720px) { .galerie > div, .held > * { max-width: 100% } .held img { height: 46vh; aspect-ratio: auto } .held .wort { max-width: 720px; margin-inline: auto } .staedte a { max-width: none; padding-inline: max(var(--rand), calc(50vw - 342px)) } figure:not(:only-child) { flex-basis: 60% } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important } }

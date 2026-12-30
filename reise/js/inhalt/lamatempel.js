@@ -1,0 +1,45 @@
+RF.ort({
+  id: 'lamatempel', stadt: 'peking', n: 'Lamatempel und Konfuziustempel', hz: '雍和宫', py: 'Yōnghégōng', bild: 'la-halle',
+  k: 'Links Weihrauch und ein riesiger Buddha, gegenüber stille Höfe für den berühmtesten Lehrer Chinas.',
+  dauer: '2–3 Stunden für beide',
+  praktisch: { stand: '30. Dezember 2026', quelle: ['Reiseportale und Presse, nicht amtlich bestätigt', 'https://news.bjd.com.cn/2026/02/06/11569801.shtml'], z: [
+    ['Lamatempel', 'Etwa 9:00–16:30 Uhr, letzter Einlass gegen 16 Uhr. Eintritt zuletzt 25 Yuan. Vorab online mit Reisepass buchen.'],
+    ['Konfuziustempel', 'Meist 9–17 Uhr, montags geschlossen. Eigene Karte, die auch für die Kaiserliche Akademie gilt.'],
+    ['Weg', 'U-Bahn-Linien 2 und 5, Station Yonghegong. Der Konfuziustempel liegt in der Gasse gegenüber.'],
+    ['Räucherstäbchen', 'Am Eingang des Lamatempels gibt es sie umsonst. Du musst keine kaufen.'],
+    ['Benehmen', 'Im Inneren der Hallen wird nicht fotografiert. Geh im Uhrzeigersinn und tritt nicht auf die Schwellen.'] ] },
+  stationen: [
+    { id: 'la-ueberblick', n: 'Vom Prinzenpalast zum Kloster', hz: '雍和宫', py: 'Yōnghégōng', bild: ['la-tor'], wo: 'In der langen Allee hinter dem Eingang.',
+      t: [
+        'Du riechst diesen Tempel, bevor du ihn siehst. Weihrauch zieht über die Mauer, und in der Gasse davor reiht sich Laden an Laden mit Räucherstäbchen und Buddhafiguren.',
+        'Gebaut wurde die Anlage 1694 nicht für Mönche, sondern für einen Prinzen. Er hieß {Yinzhen|胤禛|Yìnzhēn}. Als er 1722 überraschend Kaiser Yongzheng wurde, konnte sein altes Haus kein gewöhnliches Wohnhaus mehr sein. Die Ziegel wurden gelb, die Farbe des Kaisers. Sein Sohn Qianlong kam hier zur Welt und machte daraus 1744 ein tibetisches Kloster.',
+        'Das war Frömmigkeit, aber auch Politik. Die Qing-Kaiser herrschten über Mongolen und Tibeter, und beide verehrten die Lamas. Wer die Lamas förderte, brauchte weniger Soldaten. Auf einer Stele im vorderen Teil hat Qianlong das erstaunlich offen aufgeschrieben, in vier Sprachen: Chinesisch, Mandschurisch, Mongolisch und Tibetisch.',
+        'Während der Kulturrevolution wurden überall in China Tempel zerstört. Dieser überlebte, angeblich weil Ministerpräsident {Zhou Enlai|周恩来|Zhōu Ēnlái} ihn schützen ließ. Seit 1981 ist er wieder geöffnet. Die Menschen, die du hier beten siehst, sind keine Statisten. Viele sind jung. Sie bitten um gute Noten, eine Stelle oder einen Partner.' ],
+      schau: 'Schau auf die Schilder über den Hallen. Dort stehen vier Schriften nebeneinander: Mandschurisch, Chinesisch, Tibetisch und Mongolisch.',
+      f: [['Prinzenresidenz', 'ab 1694'], ['Kloster', 'seit 1744']], zeit: [['ereignis-tibet1720', 'Die Qing und Tibet'], ['ereignis-kulturrev', 'Die Kulturrevolution']] },
+    { id: 'la-buddha', n: 'Ein Buddha aus einem Baum', hz: '弥勒', py: 'Mílè', bild: ['la-halle'], wo: 'In der letzten und höchsten Halle, dem Pavillon des Zehntausendfachen Glücks.',
+      t: [
+        'Tritt ein und schau nach oben. Und dann noch weiter. Vor dir steht {Maitreya|弥勒|Mílè}, der Buddha der Zukunft, achtzehn Meter hoch. Weitere acht Meter stecken unter deinen Füßen im Boden und halten ihn fest. Geschnitzt wurde er aus dem Stamm eines einzigen Sandelholzbaums.',
+        'Der Baum stammt der Überlieferung nach aus Nepal. Der siebte Dalai Lama ließ ihn um 1750 als Geschenk nach Peking bringen, als Dank dafür, dass Kaiser Qianlong einen Aufstand in Tibet niedergeschlagen hatte. Rund drei Jahre soll der Stamm unterwegs gewesen sein. Zuerst stellte man die Figur auf, dann baute man die Halle darum herum. Anders wäre sie nie hineingekommen.',
+        'Im Buddhismus gab es viele Buddhas vor dem historischen Buddha, und es wird weitere geben. Maitreya wartet noch. Wenn die Welt seine Lehre vergessen hat, kommt er und beginnt von vorn. In China kennt man ihn auch ganz anders, als lachenden dicken Mann mit nacktem Bauch. Den hast du vorn in der ersten Halle gesehen. Es ist derselbe.',
+        'Achte auf die langen Seidentücher an der Figur. Man nennt sie {Khata|哈达|hǎdá}. In Tibet und in der Mongolei überreicht man sie als Zeichen des Respekts, auch Gästen.' ],
+      schau: 'Stell dich ganz nah an den Sockel und schau senkrecht nach oben. Erst so spürst du die Größe.',
+      f: [['Sichtbar', '18 Meter'], ['Im Boden', '8 Meter'], ['Material', 'ein Sandelholzstamm']], zeit: [['ereignis-buddhismus', 'Der Buddhismus kommt nach China'], ['ereignis-tibet1720', 'Die Qing und Tibet']] },
+    { id: 'la-urne', n: 'Die goldene Urne', hz: '金瓶', py: 'jīnpíng', bild: ['la-rad'], wo: 'In den Seitenhallen mit den Ausstellungsstücken.',
+      t: [
+        'Wie findet man einen wiedergeborenen Menschen? Im tibetischen Buddhismus kehren hohe Lamas nach ihrem Tod als Kinder zurück. Mönche suchen dann nach Jungen mit besonderen Zeichen. Man legt ihnen etwa Gegenstände des Verstorbenen vor und schaut, ob sie die richtigen wählen.',
+        'Kaiser Qianlong traute dem Verfahren nicht. Auffällig oft fand man die Wiedergeburten nämlich in denselben mächtigen Familien. 1792 führte er deshalb das Los ein. Die Namen der Kandidaten kamen auf Elfenbeinstäbchen in eine goldene Urne, und eines wurde gezogen. Es gab zwei solche Urnen. Eine ging nach Lhasa, die andere stand hier, für die Lamas der Mongolen.',
+        'Das klingt nach alter Geschichte, ist aber hochaktuell. Die chinesische Regierung beruft sich bis heute auf die Urne und verlangt, bei der Nachfolge des Dalai Lama mitzuentscheiden. Der vierzehnte Dalai Lama lebt seit 1959 im Exil in Indien und lehnt das ab. Beim zweitwichtigsten Lama, dem Pantschen Lama, gab es deshalb 1995 zwei Kinder: eines, das der Dalai Lama anerkannte, und eines, das Peking per Los bestimmte. Das erste wurde mit sechs Jahren von den Behörden mitgenommen und seither nicht öffentlich gesehen.',
+        'So wird aus einem Gefäß in einer Vitrine eine Machtfrage.' ],
+      schau: 'Dreh die Gebetsmühlen in den Höfen immer im Uhrzeigersinn. Jede Drehung zählt wie ein gesprochenes Gebet.',
+      f: [['Eingeführt', '1792–1793'], ['Zweck', 'Losverfahren für Wiedergeburten']], zeit: [['ereignis-tibet51', 'Tibet 1951']] },
+    { id: 'la-konfuzius', n: 'Der Tempel des Lehrers', hz: '孔庙', py: 'Kǒngmiào', bild: ['la-konfuzius', 'la-akademie'], wo: 'Gegenüber in der Guozijian-Gasse, unter den bemalten Holzbögen hindurch.',
+      t: [
+        'Nur ein paar Hundert Meter weiter ist es still. Kein Weihrauchnebel, keine Schlange, nur alte Zypressen. Das passt zu {Konfuzius|孔子|Kǒngzǐ}. Er war kein Gott, sondern ein Lehrer, der vor zweieinhalbtausend Jahren fragte, wie Menschen anständig zusammenleben können.',
+        'Seine Antwort klingt schlicht. Jeder soll die Pflichten seiner Rolle ernst nehmen: der Herrscher, der Vater, der Sohn, der Freund. Zu Lebzeiten hörte kaum ein Fürst auf ihn. Später wurden seine Gedanken zur Grundlage des Staates, und die Kaiser verneigten sich hier vor ihm.',
+        'Im vorderen Hof stehen fast zweihundert Steintafeln. Darauf sind über einundfünfzigtausend Namen eingemeißelt, alle, die seit dem 14. Jahrhundert die höchste Beamtenprüfung bestanden haben. Such dir einen Namen aus. Hinter ihm stehen vielleicht dreißig Jahre Lernen und eine stolze Familie.',
+        'Nebenan liegt die Kaiserliche Akademie. Dort hielt der Kaiser persönlich Vorlesungen, in einer quadratischen Halle in einem runden Teich. Im Seitengang stehen die konfuzianischen Klassiker komplett in Stein, über sechshunderttausend Schriftzeichen. Ein einziger Gelehrter hatte sie mit dem Pinsel vorgeschrieben. Er brauchte zwölf Jahre. So gab es für jeden Streit über den richtigen Wortlaut eine letzte Instanz, und niemand konnte sie wegtragen.' ],
+      schau: 'Am Holzgitter hängen rote Wunschtäfelchen von Schülern. Kurz vor der landesweiten Hochschulprüfung im Juni werden es besonders viele.',
+      f: [['Tempel', 'seit 1302'], ['Namen auf den Tafeln', 'über 51.000'], ['Steinklassiker', 'über 600.000 Zeichen']], zeit: [['ereignis-konfuzius', 'Konfuzius'], ['ereignis-pruefung', 'Die Beamtenprüfung'], ['ereignis-pruefungsende', 'Das Ende der Prüfungen']] },
+  ],
+});
