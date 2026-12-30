@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Chinas Geschichte</title>
+<meta name="claude:search" content="Interaktive Zeitleiste der chinesischen Geschichte von 5000 v. Chr. bis heute. Man zoomt von zwölf farbigen Epochen zu Dynastien und Ereignissen, tippt auf Einzelheiten mit Ursache und Folgen und sieht auf einer Karte, wie Reiche wachsen und zerfallen. Auch: Dynastien-Atlas, China history timeline.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="China">
+<meta name="theme-color" content="#f6f7f3">
+<link rel="stylesheet" href="css/stil.css">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+<svg hidden>
+  <symbol id="i-suche" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></symbol>
+  <symbol id="i-zeit" viewBox="0 0 24 24"><path d="M6 3v18M6 6h12M6 12h8M6 18h10"/></symbol>
+  <symbol id="i-karte" viewBox="0 0 24 24"><path d="m3 6 6-2.5 6 2.5 6-2.5V18l-6 2.5L9 18l-6 2.5zM9 3.5V18M15 6v14.5"/></symbol>
+  <symbol id="i-faden" viewBox="0 0 24 24"><path d="M5 19C5 9 19 15 19 5"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="5" r="2"/></symbol>
+  <symbol id="i-reise" viewBox="0 0 24 24"><path d="M3 20h18M6 20V10M18 20V10M10 20v-5h4v5M2 10c4 0 5-2 5-3h10c0 1 1 3 5 3zM8 7V4h8v3"/></symbol>
+  <symbol id="i-zu" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-ton" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 19V5L7.5 9.5zM15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-ganz" viewBox="0 0 24 24"><path d="M5 4h14M5 20h14M12 7v10M9 9.5 12 7l3 2.5M9 14.5l3 2.5 3-2.5"/></symbol>
+  <symbol id="i-ebenen" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5zM3 12.5l9 5 9-5M3 16.5l9 5 9-5"/></symbol>
+  <symbol id="i-spiel" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3.4"/></symbol>
+  <symbol id="i-vor" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-zurueck" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="i-haken" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7"/></symbol>
+</svg>
+
+<div class="app">
+  <header class="kopf">
+    <button type="button" class="hier" id="hier"><i></i><span><b id="hierName">Chinas Geschichte</b><small id="hierJahr">5000 v. Chr. bis heute</small></span></button>
+    <button type="button" class="rund" id="sucheAuf" aria-label="Suchen und filtern"><svg class="i"><use href="#i-suche"/></svg></button>
+  </header>
+
+  <main class="buehne" id="buehne">
+    <section id="zeit" aria-label="Zeitleiste">
+      <svg id="boegen" aria-hidden="true"></svg>
+      <div class="lupe"><button type="button" id="rein" aria-label="Hineinzoomen"><svg class="i"><use href="#i-plus"/></svg></button><button type="button" id="raus" aria-label="Herauszoomen"><svg class="i"><use href="#i-minus"/></svg></button><button type="button" id="ganz" aria-label="Alle Epochen zeigen"><svg class="i"><use href="#i-ganz"/></svg></button></div>
+      <div class="tipp" id="tipp" hidden>Tippe auf eine Epoche oder zieh sie mit zwei Fingern auf.</div>
+    </section>
+
+    <section id="karte" aria-label="Landkarte" hidden>
+      <canvas id="flaeche" aria-hidden="true"></canvas>
+      <div class="lage" id="lage" aria-live="polite"><b></b><p></p></div>
+      <button type="button" class="ebenen" id="ebenen" aria-label="Was die Karte zeigt" aria-expanded="false"><svg class="i"><use href="#i-ebenen"/></svg></button>
+      <div class="ebenen-liste" id="ebenenListe" hidden></div>
+      <div class="regler">
+        <div class="reihe">
+          <button type="button" id="spiel" aria-label="Zeit abspielen"><svg class="i"><use href="#i-spiel"/></svg></button>
+          <button type="button" id="davor" aria-label="Vorige Veränderung"><svg class="i"><use href="#i-zurueck"/></svg></button>
+          <output id="jahrGross" for="schieber"></output>
+          <button type="button" id="danach" aria-label="Nächste Veränderung"><svg class="i"><use href="#i-vor"/></svg></button>
+        </div>
+        <div class="bahn"><div class="farben" id="farben"></div><input type="range" id="schieber" min="0" max="1" step="any" aria-label="Jahr"></div>
+      </div>
+    </section>
+
+    <section id="faeden" class="faeden" hidden>
+      <h1>Rote Fäden</h1>
+      <p>Geführte Wege quer durch die Epochen. Jeder folgt einer Frage, Schritt für Schritt, auf der Zeitleiste oder auf der Karte.</p>
+      <ul id="fadenListe"></ul>
+    </section>
+
+    <aside class="fbar" id="fbar" hidden aria-live="polite"></aside>
+    <aside class="blatt" id="blatt" aria-label="Einzelheiten"><div class="griff" id="griff"><span class="art" id="art"></span><button type="button" id="blattZu" aria-label="Schließen"><svg class="i"><use href="#i-zu"/></svg></button></div><div class="inhalt" id="inhalt" tabindex="-1"></div></aside>
+  </main>
+
+  <nav class="fuss" aria-label="Bereiche">
+    <button type="button" data-tab="zeit" aria-current="page"><svg class="i"><use href="#i-zeit"/></svg>Zeit</button>
+    <button type="button" data-tab="karte"><svg class="i"><use href="#i-karte"/></svg>Karte</button>
+    <button type="button" data-tab="faeden"><svg class="i"><use href="#i-faden"/></svg>Fäden</button>
+    <a href="reise/index.html" id="reiseTab"><svg class="i"><use href="#i-reise"/></svg>Reise</a>
+  </nav>
+</div>
+
+<script src="js/daten-reiche.js"></script>
+<script src="js/daten-ereignisse-1.js"></script>
+<script src="js/daten-ereignisse-2.js"></script>
+<script src="js/daten-ereignisse-3.js"></script>
+<script src="js/daten-mehr.js"></script>
+<script src="js/daten-karte.js"></script>
+<script src="js/daten-bilder.js"></script>
+<script src="js/geo.js"></script>
+<script src="js/kern.js"></script>
+<script src="js/zeit.js"></script>
+<script src="js/karte.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

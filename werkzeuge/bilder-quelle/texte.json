@@ -1,0 +1,319 @@
+{
+"yangshao": [
+"Gefäße der Yangshao-Kultur",
+null
+],
+"bronze": [
+"Ding, dreifüßiger Kessel der Shang-Zeit, Metropolitan Museum",
+null
+],
+"konfuzius": [
+"Konfuzius, wie Europa ihn 1687 kennenlernte",
+[
+0,
+0,
+0.5,
+1
+]
+],
+"terrakotta": [
+"Krieger der Terrakotta-Armee bei Xi’an",
+null
+],
+"yungang": [
+"Buddhastatue in den Yungang-Grotten bei Datong",
+null
+],
+"tangpferd": [
+"Musiker auf einem Kamel, Grabfigur der Tang mit Dreifarben-Glasur",
+null
+],
+"qingming": [
+"Stadttor von Kaifeng, Ausschnitt aus der Qingming-Rolle von Zhang Zeduan",
+null
+],
+"kublai": [
+"Kublai Khan, Albumblatt der Yuan-Zeit",
+null
+],
+"tschingis": [
+"Tschingis Khan, Albumblatt der Yuan-Zeit",
+null
+],
+"verbotene": [
+"Die Verbotene Stadt auf einem Rollbild der Ming-Zeit",
+null
+],
+"qianlong": [
+"Kaiser Qianlong in Rüstung, gemalt von Giuseppe Castiglione",
+null
+],
+"sunyatsen": [
+"Sun Yat-sen",
+null
+],
+"gruendung": [
+"Mao verkündet die Volksrepublik, 1. Oktober 1949",
+null
+],
+"yu": [
+"Yu der Große, Hängerolle von Ma Lin, Song-Zeit",
+null
+],
+"orakel": [
+"Orakelknochen der Shang-Zeit, British Library",
+null
+],
+"laozi": [
+"Laozi auf dem Ochsen, von Zhang Lu, Ming-Zeit",
+null
+],
+"quyuan": [
+"Qu Yuan, gemalt von Chen Hongshou, 17. Jahrhundert",
+null
+],
+"dujiangyan": [
+"Eingangstor zur Anlage von Dujiangyan",
+null
+],
+"qinshihuang": [
+"Der Erste Kaiser, Darstellung aus dem 19. Jahrhundert; ein Porträt aus seiner Zeit gibt es nicht",
+null
+],
+"mawangdui": [
+"Seidenbanner aus dem Grab der Dame Dai",
+null
+],
+"zhangqian": [
+"Zhang Qian nimmt Abschied von Kaiser Wu, Wandbild in Dunhuang",
+null
+],
+"simaqian": [
+"Sima Qian, spätere Darstellung",
+null
+],
+"chibi": [
+"Seite aus einem Druck der „Drei Reiche“ von 1591",
+null
+],
+"lanting": [
+"Anfang des Orchideenpavillon-Vorworts, Kopie der Tang-Zeit",
+null
+],
+"dunhuang": [
+"Fliegende Himmelswesen, Wandbild in Dunhuang",
+null
+],
+"kanal": [
+"Der Kaiserkanal bei Suzhou auf einer Rolle zur Südreise Qianlongs",
+null
+],
+"pruefung": [
+"Kandidaten drängen sich vor der Ergebnisliste, Qiu Ying zugeschrieben",
+null
+],
+"taizong": [
+"Kaiser Taizong, von Dienerinnen getragen, nach Yan Liben",
+null
+],
+"xuanzang": [
+"Xuanzang mit Schriften auf dem Rücken, Japan, 14. Jahrhundert",
+null
+],
+"longmen": [
+"Vairocana-Buddha in den Longmen-Grotten",
+null
+],
+"libai": [
+"Der betrunkene Li Bai, von Su Liupeng, 1844",
+null
+],
+"yangguifei": [
+"Yang Guifei steigt aufs Pferd, nach Qian Xuan",
+null
+],
+"diamant": [
+"Titelbild des Diamant-Sutra von 868, British Library",
+null
+],
+"songtaizu": [
+"Zhao Kuangyin, Kaiser Taizu der Song",
+null
+],
+"tausendli": [
+"Ausschnitt aus „Tausend Li Flüsse und Berge“ von Wang Ximeng, 1113",
+null
+],
+"yuefei": [
+"Aus „Vier Generäle der Song“, nach Liu Songnian; Yue Fei ist der Zweite von links",
+[
+0.487,
+0,
+0.72,
+1
+]
+],
+"polo": [
+"Karawane auf der Seidenstraße im Katalanischen Weltatlas, 1375",
+null
+],
+"japan1281": [
+"Japanische Krieger entern ein mongolisches Schiff, Bildrolle um 1293",
+[
+0.497,
+0.02,
+0.995,
+0.99
+]
+],
+"hongwu": [
+"Zhu Yuanzhang, Kaiser Hongwu",
+null
+],
+"mauer": [
+"Die Große Mauer, fotografiert von Herbert Ponting",
+null
+],
+"affenkoenig": [
+"Der Affenkönig Sun Wukong, Illustration des 19. Jahrhunderts",
+null
+],
+"ricci": [
+"Matteo Ricci, gemalt 1610 von You Wenhui in Peking",
+null
+],
+"nurhaci": [
+"Nurhaci im Staatsgewand",
+null
+],
+"koxinga": [
+"Koxinga, Porträt aus dem 17. Jahrhundert",
+null
+],
+"kangxi": [
+"Kaiser Kangxi im Hofgewand",
+null
+],
+"rotekammer": [
+"Szene aus dem „Traum der Roten Kammer“, von Sun Wen, 19. Jahrhundert",
+null
+],
+"macartney": [
+"Der Kaiser naht dem Empfangszelt, nach William Alexander, 1793",
+null
+],
+"opiumkrieg": [
+"Der Dampfer Nemesis zerstört chinesische Dschunken, 1841",
+null
+],
+"taiping": [
+"Qing-Truppen erobern Anqing zurück",
+null
+],
+"yuanmingyuan": [
+"Plünderung des Alten Sommerpalasts 1860",
+null
+],
+"cixi": [
+"Kaiserinwitwe Cixi, um 1890",
+null
+],
+"japan95": [
+"Untergang des Truppentransporters Kowshing 1894, aus „Le Petit Journal“",
+[
+0.02,
+0.05,
+0.98,
+0.93
+]
+],
+"boxer": [
+"Bewaffnete der Boxerzeit, um 1900",
+null
+],
+"xinhai": [
+"Shanghai während der Revolution von 1911",
+null
+],
+"viermai": [
+"Demonstration in Peking, 4. Mai 1919",
+null
+],
+"chiang": [
+"Chiang Kai-shek",
+null
+],
+"bund": [
+"Shanghai um 1930",
+null
+],
+"puyi": [
+"Puyi als Herrscher von Mandschukuo",
+null
+],
+"langermarsch": [
+"Rede vor Überlebenden des Langen Marsches, 1930er-Jahre",
+null
+],
+"krieg37": [
+"Chinesische Soldaten im Häuserkampf in Tai’erzhuang, 1938",
+null
+],
+"buergerkrieg": [
+"Die Volksbefreiungsarmee zieht in Peking ein, 1949",
+null
+],
+"potala": [
+"Der Potala-Palast in Lhasa",
+null
+],
+"sprung": [
+"Nachtarbeit in Xinyang während des Großen Sprungs",
+null
+],
+"kulturrev": [
+"Mao und Lin Biao mit Rotgardisten, 1966",
+null
+],
+"nixon": [
+"Mao und Nixon, Februar 1972",
+null
+],
+"mao": [
+"Mao Zedong, 1950",
+null
+],
+"deng": [
+"Deng Xiaoping und Jimmy Carter, Januar 1979",
+null
+],
+"pudong": [
+"Pudong, vom Bund aus gesehen",
+null
+],
+"giraffe": [
+"Die Giraffe aus Bengalen, 1414, nach Shen Du",
+null
+],
+"sanxingdui": [
+"Bronzekopf aus Sanxingdui",
+[
+0,
+0.05,
+1,
+0.72
+]
+],
+"papiergeld": [
+"Geldschein der Yuan-Dynastie, 1287",
+null
+],
+"shanhaiguan": [
+"Shanhaiguan am Meer, Aquarell von 1900",
+null
+],
+"porzellan": [
+"Die David-Vasen von 1351, heute im British Museum",
+null
+]
+}
