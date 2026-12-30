@@ -96,4 +96,11 @@
     s.onend = () => fertig(); s.onerror = (e) => fertig(/interrupted|canceled/.test(e.error) ? '' : 'Die Aussprache ließ sich nicht abspielen.');
     speechSynthesis.speak(s);
   };
+
+  /* ---- Kopfzeile: Wo bin ich? ---- */
+  CH.leisten = {};                                  // Ansichten der Zeit: epochen.js, strom.js
+  CH.hauptreiche = new Set(['shang', 'wzhou', 'zhanguo', 'qin', 'whan', 'ohan', 'wjin', 'sui', 'tangd', 'nsong', 'ssong', 'yuand', 'mingd', 'qingd', 'repd', 'mao', 'reformzeit', 'xizeit']);
+  CH.reichBei = (y) => CH.reiche.filter((r) => y >= r.y0 && y < r.y1).sort((a, b) => CH.hauptreiche.has(b.id) - CH.hauptreiche.has(a.id) || (b.y1 - b.y0) - (a.y1 - a.y0))[0];
+  let kopf = '';
+  CH.kopf = (n, s, f, id) => { const z = n + s + f + id; if (z === kopf) return; kopf = z; CH.$('hierName').textContent = n; CH.$('hierJahr').textContent = s; CH.$('hier').style.setProperty('--f', f); CH.$('hier').dataset.t = id; };
 }

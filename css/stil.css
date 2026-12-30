@@ -42,77 +42,12 @@ svg.i { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-widt
 .kopf .rund:active, .kopf .rund[aria-expanded=true] { background: var(--papier2) }
 
 /* Fuß */
-.fuss { display: grid; grid-template-columns: repeat(4, 1fr); background: var(--papier); border-top: 1px solid var(--linie); padding-bottom: calc(var(--unten) * .6); z-index: 6 }
+.fuss { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); background: var(--papier); border-top: 1px solid var(--linie); padding-bottom: calc(var(--unten) * .6); z-index: 6 }
 .fuss a, .fuss button { min-height: 52px; display: grid; place-items: center; align-content: center; gap: 1px; font: 400 14px/1.1 var(--ui); color: var(--tinte2); text-decoration: none }
 .fuss [aria-current=page] { color: var(--akzent); font-weight: 700 }
 
 .buehne { position: relative; overflow: hidden }
 .buehne > section { position: absolute; inset: 0; overflow: hidden }
-
-/* ---------- Zeitleiste ---------- */
-#zeit { touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; cursor: grab }
-#zeit > * { position: absolute; left: 0; top: 0 }
-.ep { right: 0; overflow: hidden; pointer-events: auto; display: block; width: 100%; color: var(--auf); contain: strict; will-change: transform }
-.ep .feld { position: absolute; inset: 0; background: var(--f) }
-.ep .bild { position: absolute; right: 0; top: 0; height: 100%; width: 46%; max-width: 420px; background-size: cover; background-position: 50% 30%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 55%); mask-image: linear-gradient(90deg, transparent, #000 55%) }
-.ep .worte { position: absolute; left: 14px; right: 8px; top: 0; padding-top: 5px }
-.ep .worte b { display: block; font: 700 20px/1.08 var(--titel); letter-spacing: -.005em }
-.ep .worte span { display: block; font: 400 14px/1.2 var(--ui); opacity: .94; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
-.ep.knapp .worte span { visibility: hidden }
-.ep .zahl { position: absolute; right: 10px; top: 6px; font: 700 14px/1.2 var(--ui); text-shadow: 0 0 6px var(--f), 0 0 6px var(--f) }
-
-.re { overflow: hidden; background: var(--f); color: var(--auf); border: 1px solid var(--papier); border-radius: 5px; contain: strict; will-change: transform }
-.re .n { position: absolute; left: 0; right: 0; top: 0; padding: 5px 8px; font: 700 16px/1.1 var(--titel) }
-.re .n small { display: block; font: 400 14px/1.15 var(--ui); opacity: .92 }
-.re .n em { font: 600 15px/1 var(--zeichen); opacity: .85; font-style: normal }
-.re.schmal .n { writing-mode: vertical-rl; right: auto; width: 100%; padding: 8px 0; display: flex; align-items: center; justify-content: flex-start; font-size: 15px; white-space: nowrap }
-.re.schmal .n small { display: none }
-.re.schmal .n em { text-orientation: upright; margin-top: 7px; font-size: 14px }
-.re.geht { border-bottom: 0; border-bottom-left-radius: 0; border-bottom-right-radius: 0 }
-.re.kommt { border-top: 0; border-top-left-radius: 0; border-top-right-radius: 0 }
-.re.schmal .n > span { display: flex; align-items: center }
-.re.unsicher { background-image: repeating-linear-gradient(135deg, transparent 0 7px, rgb(255 255 255 / .16) 7px 9px) }
-.re.wahl { box-shadow: inset 0 0 0 3px var(--papier); border-color: var(--tinte) }
-
-.jahr { width: 44px; text-align: right; font: 400 13px/1 var(--ui); color: var(--tinte2); pointer-events: none; font-variant-numeric: tabular-nums }
-.jahr::after { content: ""; position: absolute; left: 47px; top: 6px; width: 5px; height: 1px; background: var(--tinte2) }
-
-.er { left: 0; display: block; text-align: left; contain: layout style; will-change: transform; transition: opacity .18s }
-.er .p { position: absolute; left: -13px; width: 11px; height: 11px; border-radius: 50%; background: var(--c, var(--tinte)); border: 2px solid var(--papier); box-shadow: 0 0 0 1px var(--c, var(--tinte)) }
-.er .k { position: absolute; inset: 2px 0; padding: 2px 6px 2px 8px; overflow: hidden; border-radius: 6px }
-.er b { display: block; font: 700 16.5px/1.2 var(--titel); white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
-.er b s { text-decoration: none; font: 400 14px/1 var(--ui); color: var(--tinte2); margin-left: 6px }
-.er .kz { display: none; font: 400 15px/1.28 var(--text); color: var(--tinte) }
-.er .bi { display: none }
-.er.m .k, .er.l .k { background: var(--papier); box-shadow: 0 1px 0 var(--linie), 0 0 0 1px var(--linie) }
-.er.m .kz, .er.l .kz { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden }
-.er.m b, .er.l b { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical }
-.er.m b s, .er.l b s { white-space: nowrap }
-.er.l .bi { display: block; height: 104px; margin: -2px -6px 5px -8px; background-size: cover; background-position: 50% 28% }
-.er.l .kz { -webkit-line-clamp: 3 }
-.er.wahl .k { background: var(--tinte); color: var(--papier); box-shadow: none }
-.er.wahl .kz, .er.wahl b s { color: inherit }
-.er.gelesen .p { background: var(--papier) }
-.er.kapitel .p { display: none }
-.er.kapitel b { font-size: 22px; line-height: 1.1 }
-.er.kapitel .k { padding-left: 0; background: none; box-shadow: none }
-.er.kapitel.m .kz { -webkit-line-clamp: 5 }
-.er.wende .p { border-radius: 1px; transform: rotate(45deg); background: var(--akzent); box-shadow: 0 0 0 1px var(--akzent) }
-.er.wende b { font-weight: 500; font-style: italic; color: var(--akzent) }
-.er.wende.m .k { background: none; box-shadow: none }
-.er.eu b { font: italic 400 15px/1.3 var(--text); color: var(--tinte2) }
-.er.eu .p { background: none; border: 0; box-shadow: none }
-.pk { width: 5px; height: 5px; border-radius: 50%; background: var(--c); opacity: .75; pointer-events: none }
-#boegen { width: 100%; height: 100%; pointer-events: none; fill: none }
-#boegen path { stroke: var(--akzent); stroke-width: 2; stroke-linecap: round }
-#boegen path.her { stroke-dasharray: 2 5 }
-#boegen path.faden { stroke: var(--fa); stroke-width: 3; opacity: .75 }
-
-.lupe { position: absolute; right: 10px; bottom: 12px; left: auto !important; top: auto !important; display: grid; gap: 1px; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 6px rgb(24 38 43 / .3); z-index: 3 }
-.lupe button { width: 44px; height: 44px; display: grid; place-items: center; background: var(--papier) }
-.lupe button:active { background: var(--papier2) }
-.lupe button:disabled { color: var(--linie) }
-.tipp { left: 50% !important; top: auto !important; bottom: 18px; translate: -50% 0; width: max-content; max-width: calc(100% - 130px); padding: 9px 14px; border-radius: 10px; background: var(--tinte); color: var(--papier); font: 400 15px/1.3 var(--ui); pointer-events: none; transition: opacity .4s; z-index: 3 }
 
 /* ---------- Karte ---------- */
 #karte { background: var(--meer) }
@@ -214,7 +149,7 @@ svg.i { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-widt
 @media (min-width: 900px) {
   .blatt { left: auto; width: 430px; border-radius: 16px 0 0 0 }
   .griff::before { display: none }
-  .fuss { grid-template-columns: repeat(4, 150px); justify-content: center }
+  .fuss { grid-template-columns: repeat(auto-fit, 130px); justify-content: center }
 }
 @media (max-height: 460px) {
   .fuss a, .fuss button { min-height: 40px } .fuss svg { display: none }
@@ -223,5 +158,5 @@ svg.i { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-widt
   .regler .bahn { margin: 0 }
 }
 .ohne-reise #reiseTab { display: none }
-.ohne-reise .fuss { grid-template-columns: repeat(3, minmax(0, 1fr)) }
+@media (max-width: 899px) { .ohne-reise .fuss { grid-template-columns: repeat(4, minmax(0, 1fr)) } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important } }

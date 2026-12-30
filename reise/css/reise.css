@@ -72,7 +72,7 @@ figcaption { font: 15px/1.35 var(--ui); padding: 10px var(--rand) 12px }
 
 /* Spieler */
 #spieler { position: fixed; inset: auto 0 calc(53px + env(safe-area-inset-bottom) * .6); z-index: 9; background: var(--tinte); color: #fff; padding: 2px var(--rand) 6px }
-.fuss { position: fixed; inset: auto 0 0; z-index: 8; display: grid; grid-template-columns: repeat(4, 1fr); background: var(--papier); border-top: 1px solid var(--linie); padding-bottom: calc(env(safe-area-inset-bottom) * .6) }
+.fuss { position: fixed; inset: auto 0 0; z-index: 8; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); background: var(--papier); border-top: 1px solid var(--linie); padding-bottom: calc(env(safe-area-inset-bottom) * .6) }
 .fuss a { min-height: 52px; display: grid; place-items: center; align-content: center; gap: 1px; font: 14px/1.1 var(--ui); color: var(--tinte2); text-decoration: none }
 .fuss svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round } .fuss [aria-current] { color: #b3261e; font-weight: 700 }
 #spieler[hidden] { display: none } #spieler > * { max-width: 684px; margin-inline: auto; display: flex } .sp-zeile { align-items: center; gap: 4px }

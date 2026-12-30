@@ -1,0 +1,83 @@
+/* ---------- Epochen ---------- */
+#epochen { overflow-y: auto; overflow-anchor: none; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; background: var(--papier); display: flex; flex-direction: column }
+.z2ep { flex: 1 0 auto; display: flex; flex-direction: column; border-bottom: 1px solid var(--linie) }
+.z2ep.auf { flex: none; display: block }
+.z2ep h2 { margin: 0; flex: 1; display: flex }
+.z2k { position: relative; width: 100%; min-height: 54px; display: flex; align-items: center; gap: 14px; padding: 6px 14px 6px 0 }
+.z2k .z2b { align-self: stretch; margin: -6px 0; width: 92px; flex: none; border-left: 8px solid var(--f); background: var(--f) 50% 32% / cover }
+.z2k > span { flex: 1; line-height: 1.2 }
+.z2k b { display: block; font: 700 20px/1.12 var(--titel) }
+.z2k small { display: block; font: 400 15px/1.25 var(--ui); color: var(--tinte2) }
+.z2k .kurz { display: none }
+.z2k svg.i { width: 20px; color: var(--tinte2); transition: rotate .2s }
+.z2ep.auf h2 { position: sticky; top: 0; z-index: 2 }
+.z2ep.auf .z2k { background: var(--f); color: var(--auf); min-height: 56px; padding-left: 16px }
+.z2ep.auf .z2k .z2b { display: none }
+.z2ep.auf .z2k small, .z2ep.auf .z2k svg.i { color: inherit }
+.z2ep.auf .z2k svg.i { rotate: 90deg }
+
+.z2in { padding: 0 16px 0 }
+.z2in > * { max-width: 640px }
+.z2gross { display: block; width: calc(100% + 32px); max-width: 672px !important; height: 190px; margin: 0 -16px; object-fit: cover; object-position: 50% 28% }
+.z2in .z2t { margin: 14px 0 0; font: 400 18px/1.45 var(--text) }
+.z2in h3 { margin: 24px 0 10px; font: 700 21px/1.15 var(--titel) }
+
+.z2bal { position: relative }
+.z2bal s { position: absolute; top: 0; bottom: 18px; width: 1px; background: var(--linie) }
+.z2bal s em { position: absolute; top: 100%; left: 0; translate: -50% 3px; font: normal 400 13px/1 var(--ui); color: var(--tinte2); white-space: nowrap }
+.z2r { position: absolute; height: 40px; display: flex; align-items: center; font: 700 16px/1 var(--titel); white-space: nowrap }
+.z2r i { position: absolute; left: 0; top: 3px; bottom: 3px; width: var(--w); background: var(--f); border-radius: 4px }
+.z2r span { position: relative; padding-left: calc(var(--w) + 7px) }
+.z2r.drin span { padding-left: 8px; color: var(--auf) }
+.z2r.links i { left: auto; right: 0 } .z2r.links span { padding-left: 2px }
+.z2r.unsicher i { background-image: repeating-linear-gradient(135deg, transparent 0 7px, rgb(255 255 255 / .18) 7px 9px) }
+.z2r.wahl i { box-shadow: 0 0 0 2px var(--papier), 0 0 0 4px var(--tinte) }
+
+.z2wahl { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 20px }
+.z2wahl h3 { margin: 0 }
+.z2wahl div { display: flex; border-radius: 22px; background: var(--papier2); flex: none }
+.z2wahl button { min-height: 44px; padding: 0 13px; border-radius: 22px; font: 400 15px/1 var(--ui); color: var(--tinte2) }
+.z2wahl [aria-pressed=true] { background: var(--tinte); color: var(--papier); font-weight: 700 }
+
+.z2l { position: relative; list-style: none; margin: 8px 0 0; padding: 0 0 22px }
+.z2l::before { content: ""; position: absolute; left: 68px; top: 0; bottom: 0; width: 2px; background: var(--linie) }
+.z2l > li { position: relative }
+.z2z { position: relative; width: 100%; min-height: 48px; display: grid; grid-template-columns: 58px 22px minmax(0, 1fr) auto; align-items: start; padding: 9px 0 }
+.z2l .j { text-align: right; font: 400 15px/1.4 var(--ui); color: var(--tinte2); font-variant-numeric: tabular-nums; white-space: nowrap }
+.z2l .j small { font-size: 13px }
+.z2z .pt { width: 14px; height: 14px; margin: 4px 0 0 4px; border-radius: 50%; background: var(--c); border: 2px solid var(--papier); box-shadow: 0 0 0 1.5px var(--c) }
+.z2er.gelesen .pt { background: var(--papier) }
+.z2z .tx { padding-left: 6px }
+.z2z b { display: block; font: 700 18px/1.2 var(--titel) }
+.z2er.p1 .z2z b { font-size: 20px }
+.z2z .tx span { display: block; margin-top: 2px; font: 400 16px/1.35 var(--text) }
+.z2bi { width: 72px; height: 72px; margin-left: 10px; border-radius: 6px; background: var(--papier2) 50% 25% / cover }
+.z2er.auf .z2bi { display: none }
+.z2er.wahl .z2z, .z2er.auf .z2z { background: var(--papier2); margin: 0 -16px; padding-left: 16px; padding-right: 16px; width: calc(100% + 32px) }
+.z2er.wahl .pt, .z2er.auf .pt { border-color: var(--papier2) }
+.z2er.wahl .j, .z2er.auf .j { color: var(--tinte) }
+.z2er.imfaden .pt { width: 24px; height: 24px; margin: -1px 0 0 -1px; background: var(--fa); box-shadow: none; color: #fff; font: 700 13px/20px var(--ui); text-align: center }
+.z2er.auf .z2mehr { margin: 0 -16px 10px; padding: 2px 16px 16px; background: var(--papier2); position: relative }
+.z2mehr img { display: block; width: 100%; max-height: 300px; object-fit: contain; border-radius: 6px }
+.z2mehr p { margin: 10px 0 0 }
+.z2mehr .knoepfe { margin: 12px 0 4px }
+.z2mehr h4 { margin: 14px 0 0; font: 700 16px/1.2 var(--ui) }
+.z2mehr ul { list-style: none; margin: 0; padding: 0 }
+.z2mehr li button { width: 100%; min-height: 48px; padding: 7px 0; border-top: 1px solid var(--linie) }
+.z2mehr li b { font: 700 17px/1.2 var(--titel); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px }
+.z2mehr li s { text-decoration: none; font: 400 15px/1 var(--ui); color: var(--tinte2) }
+.z2mehr li small { display: block; font: 400 15px/1.3 var(--ui); color: var(--tinte2) }
+
+.z2re button { position: relative; width: calc(100% + 32px); margin: 10px -16px 4px; padding: 9px 16px 9px 96px; background: var(--papier) }
+.z2re i { position: absolute; left: 16px; top: 8px; bottom: 8px; width: 60px; background: var(--f); border-radius: 4px }
+.z2re b { display: block; font: 700 22px/1.1 var(--titel) }
+.z2re small { font: 400 15px/1.2 var(--ui); color: var(--tinte2) }
+.z2we button { min-height: 44px; padding: 8px 0 8px 86px; font: italic 500 17px/1.25 var(--titel); color: var(--akzent) }
+.z2we::before { content: ""; position: absolute; left: 64px; top: 50%; width: 10px; height: 10px; margin-top: -5px; background: var(--akzent); rotate: 45deg }
+.z2eu { display: grid; grid-template-columns: 58px minmax(0, 1fr); gap: 28px; padding: 5px 0; font: italic 400 15px/1.35 var(--text); color: var(--tinte2) }
+
+@media (min-width: 700px) {
+  .z2k small, .z2k .kurz { display: inline } .z2k .kurz::before { content: "· " }
+  .z2in { padding-left: max(16px, calc(50% - 320px)); padding-right: max(16px, calc(50% - 320px)) }
+  .z2gross { height: 280px }
+}
