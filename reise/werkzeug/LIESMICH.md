@@ -7,5 +7,7 @@ Vereinbart mit dem Nutzer: Stimme Serena, Stationen etwa anderthalb bis zwei Min
 - Ton: `python werkzeug/ton.py`. Spricht nur geänderte Texte neu und schreibt `js/inhalt/ton.js`.
 - Stimme: „Serena“ aus Qwen3-TTS (Apache 2.0), läuft lokal auf dem Mac. Einrichtung steht oben in `ton.py`. Whisper prüft jeden Absatz.
 - Schriftzeichen: `../fonts/zeichen.woff2` enthält nur verwendete Zeichen. Nach neuen Texten `../werkzeuge/schriften_bauen.py` ausführen.
-- Bilder: Wikimedia Commons, Nachweise in `js/inhalt/bilder.js`.
+- Weitere Stationen eines Ortes: `js/inhalt/mehr-*.js` mit `RF.mehr(Ort, [Reihenfolge aller Stationen], [neue Stationen])`.
+- Lagepläne: `js/plaene.js`, gebaut mit `werkzeug/plaene_bauen.py` aus OpenStreetMap-Daten. Ausschnitte und Punkte stehen in `plaene_orte.py`, die gezeichneten Pläne in `plaene_hand.js`. Die Rohdaten liegen nicht im Repo und müssen über Overpass neu geladen werden.
+- Bilder: Wikimedia Commons. Auswahl in `werkzeug/bildliste.txt`, laden mit `werkzeug/bilder.py` (langsam, sonst sperrt der Server), Nachweise in `js/inhalt/bilder.js`.
 - Nach dem Laden einer Stadt liegen Bilder und Ton im Cache `reise-medien`. Wird eine Tondatei später ersetzt, muss dieser Name in `sw.js` und `app.js` hochgezählt werden.
