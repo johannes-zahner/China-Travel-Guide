@@ -38,7 +38,6 @@
     const h = RF.hinweise;
     return `<div class="staedte">${RF.staedte.map(s => { const da = s.orte.filter(([id]) => RF.orte[id]).length;
       return `<a href="#${s.id}" style="--stadt:${s.farbe}"><span class="zeichen" lang="zh-CN">${s.hz}</span><span><h2>${s.n}</h2>${esc(s.k)}<small>${s.orte.length} Orte${da === s.orte.length ? '' : da ? `, ${da} fertig` : ', in Arbeit'}</small></span></a>`; }).join('')}</div>
-      <section class="block"><div><h2>Vor der Abreise</h2>${dl(h.z)}<p class="hinweis">Stand: ${h.stand}</p></div></section>
       <section class="block"><div><h2>Ein paar Sätze</h2><table class="saetze">${h.saetze.map(([d, hz, py]) => `<tr><td>${esc(d)}</td><td>${sprich(hz, py)}</td></tr>`).join('')}</table></div></section>
       <section class="block"><div><details class="nachweise"><summary>Bildnachweise</summary><ul>${Object.values(RF.bilder).map(b => `<li>${esc(b.t)}: <a href="${esc(b.s)}">${esc(b.a)}</a>, ${b.lu ? `<a href="${esc(b.lu)}">${esc(b.l)}</a>` : esc(b.l)}, verkleinert</li>`).join('')}</ul></details></div></section>`;
   }

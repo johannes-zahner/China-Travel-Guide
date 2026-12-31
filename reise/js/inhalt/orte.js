@@ -89,12 +89,5 @@ RF.stadt({ id: 'chengdu', n: 'Chengdu', hz: '成都', py: 'Chéngdū', farbe: '#
   ],
 });
 RF.hinweise = {
-  stand: '30. Dezember 2026',
-  z: [
-    ['Einreise', 'Mit deutschem Reisepass bis 31. Dezember 2028 ohne Visum für bis zu 30 Tage. Vorläufige Reisepässe sind ausgenommen. Quelle: Auswärtiges Amt. Prüf es kurz vor der Abreise noch einmal.'],
-    ['Bezahlen', 'Richte Alipay oder WeChat Pay zu Hause ein und hinterlege deine Kreditkarte. Etwas Bargeld als Reserve schadet nicht.'],
-    ['Internet', 'Google, WhatsApp und viele westliche Seiten sind gesperrt. Lade diesen Reiseführer vorher herunter.'],
-    ['Pass', 'Trag deinen Reisepass immer bei dir. Du brauchst ihn für Züge und für viele Eintrittskarten.'],
-  ],
   saetze: [['Guten Tag', '你好', 'Nǐ hǎo'], ['Danke', '谢谢', 'Xièxie'], ['Wie viel kostet das?', '多少钱？', 'Duōshao qián?'], ['Nicht scharf, bitte', '不要辣', 'Bú yào là'], ['Ich möchte dieses', '我要这个', 'Wǒ yào zhège'], ['Wo ist die Toilette?', '洗手间在哪里？', 'Xǐshǒujiān zài nǎli?'], ['Die Rechnung, bitte', '买单', 'Mǎidān']],
 };
