@@ -3059,5 +3059,617 @@ RF.bilder = {
   "l": "CC BY-SA 3.0",
   "lu": "https://creativecommons.org/licenses/by-sa/3.0",
   "s": "https://commons.wikimedia.org/wiki/File:Classic_bubble_tea.jpg"
+ },
+ "ym-see": {
+  "t": "Der Fuhai, der größte See des Gartens, im Winter",
+  "w": 1200,
+  "h": 800,
+  "a": "Wanlin Li",
+  "l": "CC BY 3.0",
+  "lu": "https://creativecommons.org/licenses/by/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E5%9C%86%E6%98%8E%E5%9B%AD_%E7%A6%8F%E6%B5%B7_(60359218).jpeg"
+ },
+ "ym-labyrinth": {
+  "t": "Das nachgebaute Labyrinth mit dem Pavillon in der Mitte",
+  "w": 1200,
+  "h": 900,
+  "a": "钉钉",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Huanghuazhen,_Old_Summer_Palace.jpg"
+ },
+ "ym-stich": {
+  "t": "Das Labyrinth auf einem Kupferstich vom Hof Qianlongs, um 1785",
+  "w": 1200,
+  "h": 688,
+  "a": "Giuseppe Castiglione",
+  "l": "gemeinfrei",
+  "lu": null,
+  "s": "https://commons.wikimedia.org/wiki/File:%E5%9C%86%E6%98%8E%E5%9B%AD%E9%93%9C%E7%89%88%E7%94%BB%E5%86%8C-3.jpg"
+ },
+ "ym-uhr": {
+  "t": "Der Wasserpalast Haiyantang mit den zwölf Tieren am Becken, Kupferstich, 1786",
+  "w": 1200,
+  "h": 678,
+  "a": "unbekannt",
+  "l": "gemeinfrei",
+  "lu": null,
+  "s": "https://commons.wikimedia.org/wiki/File:Yuanmingyuan_haiyan.jpg"
+ },
+ "ym-koepfe": {
+  "t": "Schwein und Affe, zwei der Bronzeköpfe vom Haiyantang, in einer Ausstellung in Macau",
+  "w": 1200,
+  "h": 675,
+  "a": "Underbar dk",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Poly_MGM_Museum,_December_24,_2024_104.jpg"
+ },
+ "ym-wasser": {
+  "t": "Die Reste des großen Brunnens Dashuifa",
+  "w": 1200,
+  "h": 800,
+  "a": "深鸣",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Yuanmingyuan_Ruins_of_Dashuifa_(20240708).jpg"
+ },
+ "ym-saeulen": {
+  "t": "Säulen und Steinblöcke des Yuanyingguan über dem Brunnen",
+  "w": 1200,
+  "h": 795,
+  "a": "颐园新居",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Ruins_of_Yuanyingguan_20130323.JPG"
+ },
+ "mg-weg": {
+  "t": "Der Heilige Weg mit knienden und stehenden Steintieren",
+  "w": 1200,
+  "h": 898,
+  "a": "Raki_Man",
+  "l": "CC BY 3.0",
+  "lu": "https://creativecommons.org/licenses/by/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:The_Spirit_Way,_Ming_Tombs_-_panoramio.jpg"
+ },
+ "mg-elefant": {
+  "t": "Einer der Elefanten im Jahr 1913. Damals stand er auf freiem Feld",
+  "w": 1200,
+  "h": 890,
+  "a": "Passet Stéphane",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Ming_Shisanling_(%22_Treize_Tombeaux_des_Ming_%22)_-_A1200.jpg"
+ },
+ "mg-kamel": {
+  "t": "Ein Kamel am Heiligen Weg",
+  "w": 1200,
+  "h": 900,
+  "a": "Georg Denda",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Heilige_Allee_-_panoramio.jpg"
+ },
+ "mg-halle": {
+  "t": "Die Halle der Himmlischen Gunst in Changling",
+  "w": 1200,
+  "h": 323,
+  "a": "Anagoria",
+  "l": "CC BY 3.0",
+  "lu": "https://creativecommons.org/licenses/by/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:2016-05-16_Changling-Mausoleum_Halle_der_Himmlischen_Gunst_anagoria_01.JPG"
+ },
+ "mg-saeulen": {
+  "t": "Kaiser Yongle in der Halle, dahinter die Säulen aus Nanmu-Holz",
+  "w": 1200,
+  "h": 864,
+  "a": "Daniel Case",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Statue_of_Yongle_emperor_inside_Lingen_gate_at_Changling_tomb,_Beijing.jpg"
+ },
+ "mg-turm": {
+  "t": "Der Turm vor dem Grabhügel an einem der Ming-Gräber, 1913",
+  "w": 1200,
+  "h": 890,
+  "a": "Passet Stéphane",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Ming_Shisanling_(%22_Treize_Tombeaux_des_Ming_%22)_-_A1220.jpg"
+ },
+ "mg-gruft": {
+  "t": "Die mittlere Kammer unter Dingling mit den steinernen Thronen",
+  "w": 1200,
+  "h": 800,
+  "a": "Gary Todd from Xinzheng, China",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Middle_Chamber_and_Thrones_(9864006554).jpg"
+ },
+ "mg-krone": {
+  "t": "Eine Phönixkrone der Ming-Kaiserinnen, gefunden in Dingling",
+  "w": 1200,
+  "h": 800,
+  "a": "Gary Todd",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Ming_Empress_Crown_a.jpg"
+ },
+ "bh-krug": {
+  "t": "Das große Jadegefäß von 1265. Drachen und Pferde schwimmen in den Wellen",
+  "w": 1200,
+  "h": 949,
+  "a": "Francesco Bini",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Pechino,_parco_beihai,_tuancheng_(cittadella_circolare),_vaso_di_giada_D%C3%A0_Y%C3%B9h%C7%8Ei,_1265,_03.jpg"
+ },
+ "bh-runde": {
+  "t": "Mauer und Hallen der Runden Stadt",
+  "w": 1200,
+  "h": 900,
+  "a": "そらみみ",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Round_City_of_Beihai_Park_20160822.jpg"
+ },
+ "bh-insel": {
+  "t": "Die Jadeinsel mit der Weißen Pagode, vom Ufer aus gesehen",
+  "w": 1200,
+  "h": 900,
+  "a": "Bjoertvedt",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Beihai_Park_IMG_4408_Beihai_Lake_-_Jade_Island_-_white_dagoba.jpg"
+ },
+ "bh-blick": {
+  "t": "Blick über den See auf die Insel",
+  "w": 1200,
+  "h": 970,
+  "a": "Zandr4",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Beihai_Park_General_view.jpg"
+ },
+ "bh-drachen": {
+  "t": "Die Neun-Drachen-Mauer im Beihai-Park",
+  "w": 1200,
+  "h": 900,
+  "a": "Yumeto",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:20210921_Nine-dragon_wall_in_the_Beihai_Park.jpg"
+ },
+ "bh-dagoba": {
+  "t": "Die Weiße Pagode im Miaoying-Tempel, von 1279",
+  "w": 743,
+  "h": 1200,
+  "a": "ScareCriterion12",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E4%BA%AC%E5%A6%99%E5%BA%94%E5%AF%BA%E7%99%BD%E5%A1%942021_(3).jpg"
+ },
+ "bh-gasse": {
+  "t": "Die Pagode am Morgen über den Dächern des Tempels",
+  "w": 800,
+  "h": 1200,
+  "a": "Xin wood",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E6%99%A8%E6%9B%A6%E4%B8%AD%E7%9A%84%E7%99%BD%E5%A1%94%E5%AF%BA.jpg"
+ },
+ "dm-haus": {
+  "t": "Das Museum von Datong",
+  "w": 1200,
+  "h": 800,
+  "a": "Liuxingy",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E5%9F%8E_%E5%A4%A7%E5%90%8C%E5%8D%9A%E7%89%A9%E9%A6%86_01.jpg"
+ },
+ "dm-reiter": {
+  "t": "Die Tonarmee aus dem Grab des Sima Jinlong",
+  "w": 1200,
+  "h": 800,
+  "a": "Liuxingy",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E5%9F%8E_%E5%A4%A7%E5%90%8C%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86%E4%B9%8B%E5%8F%B8%E9%A9%AC%E9%87%91%E9%BE%99%E5%A2%93%E4%BF%91%E7%BE%A4_03.jpg"
+ },
+ "dm-lack": {
+  "t": "Bemalte Lacktafeln vom Wandschirm des Sima Jinlong, vor 484",
+  "w": 1200,
+  "h": 1167,
+  "a": "Artist: 5th century artist in China. Photographer: unknown",
+  "l": "gemeinfrei",
+  "lu": null,
+  "s": "https://commons.wikimedia.org/wiki/File:Funerary_panels,_from_the_tomb_of_Sima_Jinlong,_484_CE._Datong,_Shanxi_Province.jpg"
+ },
+ "dm-sockel": {
+  "t": "Steinerner Sockel für einen Pfosten, aus demselben Grab",
+  "w": 1200,
+  "h": 800,
+  "a": "Gary Todd from Xinzheng, China",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Northern_Wei_Stone_Pillar_Base,_Tomb_of_Sima_Jinlong,_484_AD_(10100504063).jpg"
+ },
+ "dm-figuren": {
+  "t": "Bemalte Tonfiguren aus der Zeit der Nördlichen Wei",
+  "w": 1200,
+  "h": 800,
+  "a": "Liuxingy",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E5%9F%8E_%E5%A4%A7%E5%90%8C%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86%E4%B9%8B%E5%8C%97%E9%AD%8F%E5%90%84%E7%A7%8D%E5%BD%A9%E7%BB%98%E9%99%B6%E4%BF%91.jpg"
+ },
+ "dm-glas": {
+  "t": "Kleine Glasschalen aus Gräbern der Nördlichen Wei",
+  "w": 1200,
+  "h": 800,
+  "a": "Liuxingy",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E5%9F%8E_%E5%A4%A7%E5%90%8C%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86%E4%B9%8B%E5%8D%8A%E7%90%83%E5%BD%A2%E7%8E%BB%E7%92%83%E6%B3%A1%E9%A5%B0%E4%BB%B6.jpg"
+ },
+ "dm-liao": {
+  "t": "Ständer mit Geländer. Er sieht aus wie Holz und ist aus Ton",
+  "w": 1200,
+  "h": 800,
+  "a": "Liuxingy",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E5%9F%8E_%E5%A4%A7%E5%90%8C%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86%E4%B9%8B%E9%9B%95%E8%8A%B1%E5%9B%B4%E6%A0%8F%E4%BB%BF%E6%9C%A8%E9%99%B6%E6%9E%B6.jpg"
+ },
+ "hq-becken": {
+  "t": "Das Becken der Yang Guifei in Form einer Zierapfelblüte",
+  "w": 1200,
+  "h": 766,
+  "a": "KQuhen",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Xian_Huaqing_Palace_03.jpg"
+ },
+ "hq-see": {
+  "t": "Der See von Huaqing, 1996",
+  "w": 1200,
+  "h": 803,
+  "a": "G41rn8",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Huaqing_1996_118.jpg"
+ },
+ "hq-lied": {
+  "t": "Der Sommerpalast am Berg Li, wie ihn der Maler Yuan Jiang sich 1702 vorstellte",
+  "w": 728,
+  "h": 1200,
+  "a": "Yuan Jiang (袁江) activity :1680-1730.",
+  "l": "gemeinfrei",
+  "lu": null,
+  "s": "https://commons.wikimedia.org/wiki/File:Yuan_Jiang-At_Mount_Li_Escaping_the_Heat.jpg"
+ },
+ "hq-zimmer": {
+  "t": "Die Halle der fünf Zimmer",
+  "w": 1200,
+  "h": 800,
+  "a": "Larry Koester",
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Huaqing_Hot_Springs_-_Emperor_Xuanzong_of_Tang_Dynasty_(36)_(50439874556).jpg"
+ },
+ "hq-scheibe": {
+  "t": "Eine der durchschossenen Fensterscheiben",
+  "w": 761,
+  "h": 1200,
+  "a": "CEphoto, Uwe Aranas",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Lintong_Xian_China_Huaqing-Pool-10.jpg"
+ },
+ "hq-pavillon": {
+  "t": "Der Pavillon oben am Hang, 1962",
+  "w": 539,
+  "h": 702,
+  "a": "《人民画报》",
+  "l": "gemeinfrei",
+  "lu": null,
+  "s": "https://commons.wikimedia.org/wiki/File:1962-02_1962%E5%B9%B4_%E9%AA%8A%E5%B1%B1%E6%8D%89%E8%92%8B%E4%BA%AD.jpg"
+ },
+ "ql-weg": {
+  "t": "Der Heilige Weg führt zwischen zwei Wachtürmen auf den Berg zu",
+  "w": 1200,
+  "h": 900,
+  "a": "猫猫的日记本",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Qianling_Mausoleum_06_2013-08.JPG"
+ },
+ "ql-pferd": {
+  "t": "Geflügeltes Pferd am Weg",
+  "w": 900,
+  "h": 1200,
+  "a": "猫猫的日记本",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Qianling_Mausoleum_15_2013-08.JPG"
+ },
+ "ql-stein": {
+  "t": "Die Tafel ohne Inschrift",
+  "w": 900,
+  "h": 1200,
+  "a": "猫猫的日记本",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Qianling_Mausoleum_38_2013-08.JPG"
+ },
+ "ql-schrift": {
+  "t": "Acht Drachen schließen den Stein oben ab",
+  "w": 1200,
+  "h": 900,
+  "a": "猫猫的日记本",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Qianling_Mausoleum_41_2013-08.JPG"
+ },
+ "ql-gaeste": {
+  "t": "Die Gesandten ohne Köpfe",
+  "w": 900,
+  "h": 1200,
+  "a": "赵文博",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E5%85%AD%E5%8D%81%E4%B8%80%E8%95%83%E8%87%A3%EF%BC%88%E5%B1%80%E9%83%A8%EF%BC%89.JPG"
+ },
+ "ql-yongtai": {
+  "t": "Eine Seitennische im Grab der Prinzessin mit kleinen Tonfiguren",
+  "w": 1200,
+  "h": 800,
+  "a": "Gary Todd from Xinzheng, China",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Tomb_of_Princess_Yongtai_(9906341684).jpg"
+ },
+ "ql-damen": {
+  "t": "Hofdamen, Wandbild aus dem Grab der Yongtai, 706",
+  "w": 1092,
+  "h": 1200,
+  "a": "Anonymous mural painter of the Tang Dynasty",
+  "l": "gemeinfrei",
+  "lu": null,
+  "s": "https://commons.wikimedia.org/wiki/File:Court_Ladies_of_the_Tang.jpg"
+ },
+ "fm-pagode": {
+  "t": "Die wieder aufgebaute Pagode",
+  "w": 800,
+  "h": 1200,
+  "a": "Gary Todd from Xinzheng, China",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Famen_Temple_Pagoda_(9911107265).jpg"
+ },
+ "fm-kasten": {
+  "t": "Die Kästchen, die ineinandersteckten. Ganz vorn die kleinste Hülle",
+  "w": 594,
+  "h": 788,
+  "a": "G41rn8",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Famen_Si_May_2007_052.jpg"
+ },
+ "fm-tee": {
+  "t": "Die Teemühle aus vergoldetem Silber",
+  "w": 1200,
+  "h": 677,
+  "a": "G41rn8",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Famen_Si_May_2007_071.jpg"
+ },
+ "fm-mise": {
+  "t": "Mise-Schale aus der Kammer",
+  "w": 1200,
+  "h": 801,
+  "a": "Siyuwj",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Mise_ware_excavated_at_Famen_Temple,_2019-11-16_02.jpg"
+ },
+ "fm-halle": {
+  "t": "Die neue Halle von 2009 in Form gefalteter Hände",
+  "w": 1200,
+  "h": 900,
+  "a": "This illustration was made by Peter Potrowl. Please credit this with : © Peter P",
+  "l": "CC BY 3.0",
+  "lu": "https://creativecommons.org/licenses/by/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Famen_temple_7.jpg"
+ },
+ "wh-liubei": {
+  "t": "Liu Bei in seiner Halle",
+  "w": 800,
+  "h": 1200,
+  "a": "Rjmaomao",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Liu_Bei_statue_at_Wuhou_Ci.jpg"
+ },
+ "wh-tor": {
+  "t": "Vor der Halle des Liu Bei",
+  "w": 1200,
+  "h": 866,
+  "a": "Shizhao",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E6%B1%89%E6%98%AD%E7%83%88%E5%BA%99_2011.jpg"
+ },
+ "wh-zhuge": {
+  "t": "Zhuge Liang in seiner Halle",
+  "w": 807,
+  "h": 1200,
+  "a": "Gisling",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E6%88%90%E9%83%BD%E6%AD%A6%E4%BE%AF%E7%A5%A0%E8%AF%B8%E8%91%9B%E4%BA%AE%E5%A1%91%E5%83%8F.JPG"
+ },
+ "wh-halle": {
+  "t": "Die Halle des Zhuge Liang. Auf der Tafel steht: Sein Name füllt das Universum",
+  "w": 1200,
+  "h": 900,
+  "a": "PhiLiP",
+  "l": "gemeinfrei",
+  "lu": null,
+  "s": "https://commons.wikimedia.org/wiki/File:Zhugeliang_Temple.jpg"
+ },
+ "wh-hof": {
+  "t": "Durchgang im Wuhou-Tempel",
+  "w": 1200,
+  "h": 692,
+  "a": "Shizhao",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E6%AD%A6%E4%BE%AF%E7%A5%A0.jpg"
+ },
+ "wh-weg": {
+  "t": "Die rote Mauer mit dem Schatten des Bambus",
+  "w": 1200,
+  "h": 800,
+  "a": "JianEn Yu",
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E6%88%90%E9%83%BD%E6%AD%A6%E4%BE%AF%E7%A5%A0_%E7%BA%A2%E5%A2%99%E7%AB%B9%E5%BD%B1.jpg"
+ },
+ "wh-grab": {
+  "t": "Eingang zum Grab des Liu Bei",
+  "w": 1200,
+  "h": 800,
+  "a": "Morio",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Tomb_of_Liu_Bei_(Chengdu)_entrance_2016_June.jpg"
+ },
+ "wh-jinli": {
+  "t": "Die Gasse Jinli am Abend",
+  "w": 1200,
+  "h": 889,
+  "a": "Zairon",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Chengdu_Jinli-Stra%C3%9Fe_bei_Nacht_05.jpg"
+ },
+ "df-tor": {
+  "t": "Eingang zur Hütte des Du Fu",
+  "w": 1200,
+  "h": 800,
+  "a": "User:唐戈",
+  "l": "CC BY-SA 3.0",
+  "lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "s": "https://commons.wikimedia.org/wiki/File:Du_Fu_cao_tang.jpg"
+ },
+ "df-halle": {
+  "t": "Die Halle, in der man Du Fu verehrt",
+  "w": 1200,
+  "h": 711,
+  "a": "Daderot",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Gongbu_Shrine_-_Du_Fu_Thatched_Cottage_-_Chengdu,_Sichuan,_China_-_DSC04919.jpg"
+ },
+ "df-huette": {
+  "t": "Die nachgebaute Hütte",
+  "w": 1200,
+  "h": 698,
+  "a": "Daderot",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Cottage_-_Du_Fu_Thatched_Cottage_-_Chengdu,_Sichuan,_China_-_DSC04953.jpg"
+ },
+ "df-teich": {
+  "t": "Strohdächer am Teich",
+  "w": 800,
+  "h": 586,
+  "a": "本本一世",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Du_Fu_Thatched_Cottage_Garden.jpg"
+ },
+ "df-garten": {
+  "t": "Wandelgang im Garten",
+  "w": 1200,
+  "h": 800,
+  "a": "Daderot",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Corridor_-_Du_Fu_Thatched_Cottage_-_Chengdu,_Sichuan,_China_-_DSC04905.jpg"
+ },
+ "df-stein": {
+  "t": "Pavillon mit dem Stein, auf dem der Name der Hütte steht",
+  "w": 900,
+  "h": 1200,
+  "a": "Tyg728",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Shaoling_Thatched_Cottage_Tablet_Pavilion_20161121.jpg"
+ },
+ "qc-tor": {
+  "t": "Das Tor am Fuß des Qingcheng Shan",
+  "w": 1200,
+  "h": 901,
+  "a": "Kcx36",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%9F%8E%E5%B1%B1%E5%B1%B1%E9%97%A8_01.jpg"
+ },
+ "qc-weg": {
+  "t": "Wald am Weg nach oben",
+  "w": 1200,
+  "h": 800,
+  "a": "Einar Fredriksen",
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Mount_Qingcheng_Kina_2009_0172_(4141045809).jpg"
+ },
+ "qc-hoehle": {
+  "t": "Ein Kloster in einer Felshöhle am Qingcheng, 1928",
+  "w": 860,
+  "h": 1200,
+  "a": "unbekannt",
+  "l": "gemeinfrei",
+  "lu": null,
+  "s": "https://commons.wikimedia.org/wiki/File:%E9%83%BD%E6%B1%9F%E5%A0%B0%E9%9D%92%E5%9F%8E%E5%B1%B1%C2%B7%E6%9C%9D%E9%98%B3%E6%B4%9E.jpg"
+ },
+ "qc-ginkgo": {
+  "t": "Der alte Ginkgo, behängt mit roten Bändern",
+  "w": 1200,
+  "h": 900,
+  "a": "liuzusai刘祖赛",
+  "l": "CC BY 3.0",
+  "lu": "https://creativecommons.org/licenses/by/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:A6_%E9%9D%92%E5%9F%8E%E5%A4%A9%E4%B8%8B%E5%B9%BD_%E9%97%AE%E9%81%93%E9%9D%92%E5%9F%8E%E5%B1%B1_liuzusai_2012_%E4%B8%89%E5%8D%83%E5%B9%B4%E9%93%B6%E6%9D%8F%E6%A0%91_-_panoramio.jpg"
+ },
+ "qc-moench": {
+  "t": "Ein Tempelgebäude am Qingcheng Shan",
+  "w": 1200,
+  "h": 800,
+  "a": "xiquinhosilva",
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Mount_Qingcheng_(54531970274).jpg"
+ },
+ "qc-doumu": {
+  "t": "Doumu, die Göttin des Großen Wagens, in einem Tempel am Berg",
+  "w": 1200,
+  "h": 801,
+  "a": "Shuishouyue",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Statues_of_Doumu_-_Mount_Qingcheng.jpg"
+ },
+ "qc-gipfel": {
+  "t": "Blick vom Berg in den Dunst",
+  "w": 1200,
+  "h": 800,
+  "a": "Einar Fredriksen",
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Mount_Qingcheng_Kina_2009_0224_(4141063061).jpg"
  }
 };

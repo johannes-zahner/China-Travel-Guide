@@ -320,3 +320,71 @@ es-t-oolong | Tieguanyin2.jpg | Oolong aus Fujian, trocken und aufgegossen
 es-t-puer | Puer Tea.jpg | Pu-Erh in der Glastasse
 es-t-chrys | Chrysanthemum tea.JPG | Chrysanthementee
 es-t-bubble | Classic bubble tea.jpg | Milchtee mit Tapiokaperlen
+ym-see | 圆明园 福海 (60359218).jpeg | Der Fuhai, der größte See des Gartens, im Winter
+ym-labyrinth | Huanghuazhen, Old Summer Palace.jpg | Das nachgebaute Labyrinth mit dem Pavillon in der Mitte
+ym-stich | 圆明园铜版画册-3.jpg | Das Labyrinth auf einem Kupferstich vom Hof Qianlongs, um 1785
+ym-uhr | Yuanmingyuan haiyan.jpg | Der Wasserpalast Haiyantang mit den zwölf Tieren am Becken, Kupferstich, 1786
+ym-koepfe | Poly MGM Museum, December 24, 2024 104.jpg | Schwein und Affe, zwei der Bronzeköpfe vom Haiyantang, in einer Ausstellung in Macau
+ym-wasser | Yuanmingyuan Ruins of Dashuifa (20240708).jpg | Die Reste des großen Brunnens Dashuifa
+ym-saeulen | Ruins of Yuanyingguan 20130323.JPG | Säulen und Steinblöcke des Yuanyingguan über dem Brunnen
+mg-weg | The Spirit Way, Ming Tombs - panoramio.jpg | Der Heilige Weg mit knienden und stehenden Steintieren
+mg-elefant | Ming Shisanling (" Treize Tombeaux des Ming ") - A1200.jpg | Einer der Elefanten im Jahr 1913. Damals stand er auf freiem Feld
+mg-kamel | Heilige Allee - panoramio.jpg | Ein Kamel am Heiligen Weg
+mg-halle | 2016-05-16 Changling-Mausoleum Halle der Himmlischen Gunst anagoria 01.JPG | Die Halle der Himmlischen Gunst in Changling
+mg-saeulen | Statue of Yongle emperor inside Lingen gate at Changling tomb, Beijing.jpg | Kaiser Yongle in der Halle, dahinter die Säulen aus Nanmu-Holz
+mg-turm | Ming Shisanling (" Treize Tombeaux des Ming ") - A1220.jpg | Der Turm vor dem Grabhügel an einem der Ming-Gräber, 1913
+mg-gruft | Middle Chamber and Thrones (9864006554).jpg | Die mittlere Kammer unter Dingling mit den steinernen Thronen
+mg-krone | Ming Empress Crown a.jpg | Eine Phönixkrone der Ming-Kaiserinnen, gefunden in Dingling
+bh-krug | Pechino, parco beihai, tuancheng (cittadella circolare), vaso di giada Dà Yùhǎi, 1265, 03.jpg | Das große Jadegefäß von 1265. Drachen und Pferde schwimmen in den Wellen
+bh-runde | Round City of Beihai Park 20160822.jpg | Mauer und Hallen der Runden Stadt
+bh-insel | Beihai Park IMG 4408 Beihai Lake - Jade Island - white dagoba.jpg | Die Jadeinsel mit der Weißen Pagode, vom Ufer aus gesehen
+bh-blick | Beihai Park General view.jpg | Blick über den See auf die Insel
+bh-drachen | 20210921 Nine-dragon wall in the Beihai Park.jpg | Die Neun-Drachen-Mauer im Beihai-Park
+bh-dagoba | 北京妙应寺白塔2021 (3).jpg | Die Weiße Pagode im Miaoying-Tempel, von 1279
+bh-gasse | 晨曦中的白塔寺.jpg | Die Pagode am Morgen über den Dächern des Tempels
+dm-haus | 平城 大同博物馆 01.jpg | Das Museum von Datong
+dm-reiter | 平城 大同市博物馆之司马金龙墓俑群 03.jpg | Die Tonarmee aus dem Grab des Sima Jinlong
+dm-lack | Funerary panels, from the tomb of Sima Jinlong, 484 CE. Datong, Shanxi Province.jpg | Bemalte Lacktafeln vom Wandschirm des Sima Jinlong, vor 484
+dm-sockel | Northern Wei Stone Pillar Base, Tomb of Sima Jinlong, 484 AD (10100504063).jpg | Steinerner Sockel für einen Pfosten, aus demselben Grab
+dm-figuren | 平城 大同市博物馆之北魏各种彩绘陶俑.jpg | Bemalte Tonfiguren aus der Zeit der Nördlichen Wei
+dm-glas | 平城 大同市博物馆之半球形玻璃泡饰件.jpg | Kleine Glasschalen aus Gräbern der Nördlichen Wei
+dm-liao | 平城 大同市博物馆之雕花围栏仿木陶架.jpg | Ständer mit Geländer. Er sieht aus wie Holz und ist aus Ton
+hq-becken | Xian Huaqing Palace 03.jpg | Das Becken der Yang Guifei in Form einer Zierapfelblüte
+hq-see | Huaqing 1996 118.jpg | Der See von Huaqing, 1996
+hq-lied | Yuan Jiang-At Mount Li Escaping the Heat.jpg | Der Sommerpalast am Berg Li, wie ihn der Maler Yuan Jiang sich 1702 vorstellte
+hq-zimmer | Huaqing Hot Springs - Emperor Xuanzong of Tang Dynasty (36) (50439874556).jpg | Die Halle der fünf Zimmer
+hq-scheibe | Lintong Xian China Huaqing-Pool-10.jpg | Eine der durchschossenen Fensterscheiben
+hq-pavillon | 1962-02 1962年 骊山捉蒋亭.jpg | Der Pavillon oben am Hang, 1962
+ql-weg | Qianling Mausoleum 06 2013-08.JPG | Der Heilige Weg führt zwischen zwei Wachtürmen auf den Berg zu
+ql-pferd | Qianling Mausoleum 15 2013-08.JPG | Geflügeltes Pferd am Weg
+ql-stein | Qianling Mausoleum 38 2013-08.JPG | Die Tafel ohne Inschrift
+ql-schrift | Qianling Mausoleum 41 2013-08.JPG | Acht Drachen schließen den Stein oben ab
+ql-gaeste | 六十一蕃臣（局部）.JPG | Die Gesandten ohne Köpfe
+ql-yongtai | Tomb of Princess Yongtai (9906341684).jpg | Eine Seitennische im Grab der Prinzessin mit kleinen Tonfiguren
+ql-damen | Court Ladies of the Tang.jpg | Hofdamen, Wandbild aus dem Grab der Yongtai, 706
+fm-pagode | Famen Temple Pagoda (9911107265).jpg | Die wieder aufgebaute Pagode
+fm-kasten | Famen Si May 2007 052.jpg | Die Kästchen, die ineinandersteckten. Ganz vorn die kleinste Hülle
+fm-tee | Famen Si May 2007 071.jpg | Die Teemühle aus vergoldetem Silber
+fm-mise | Mise ware excavated at Famen Temple, 2019-11-16 02.jpg | Mise-Schale aus der Kammer
+fm-halle | Famen temple 7.jpg | Die neue Halle von 2009 in Form gefalteter Hände
+wh-liubei | Liu Bei statue at Wuhou Ci.jpg | Liu Bei in seiner Halle
+wh-tor | 汉昭烈庙 2011.jpg | Vor der Halle des Liu Bei
+wh-zhuge | 成都武侯祠诸葛亮塑像.JPG | Zhuge Liang in seiner Halle
+wh-halle | Zhugeliang Temple.jpg | Die Halle des Zhuge Liang. Auf der Tafel steht: Sein Name füllt das Universum
+wh-hof | 武侯祠.jpg | Durchgang im Wuhou-Tempel
+wh-weg | 成都武侯祠 红墙竹影.jpg | Die rote Mauer mit dem Schatten des Bambus
+wh-grab | Tomb of Liu Bei (Chengdu) entrance 2016 June.jpg | Eingang zum Grab des Liu Bei
+wh-jinli | Chengdu Jinli-Straße bei Nacht 05.jpg | Die Gasse Jinli am Abend
+df-tor | Du Fu cao tang.jpg | Eingang zur Hütte des Du Fu
+df-halle | Gongbu Shrine - Du Fu Thatched Cottage - Chengdu, Sichuan, China - DSC04919.jpg | Die Halle, in der man Du Fu verehrt
+df-huette | Cottage - Du Fu Thatched Cottage - Chengdu, Sichuan, China - DSC04953.jpg | Die nachgebaute Hütte
+df-teich | Du Fu Thatched Cottage Garden.jpg | Strohdächer am Teich
+df-garten | Corridor - Du Fu Thatched Cottage - Chengdu, Sichuan, China - DSC04905.jpg | Wandelgang im Garten
+df-stein | Shaoling Thatched Cottage Tablet Pavilion 20161121.jpg | Pavillon mit dem Stein, auf dem der Name der Hütte steht
+qc-tor | 青城山山门 01.jpg | Das Tor am Fuß des Qingcheng Shan
+qc-weg | Mount Qingcheng Kina 2009 0172 (4141045809).jpg | Wald am Weg nach oben
+qc-hoehle | 都江堰青城山·朝阳洞.jpg | Ein Kloster in einer Felshöhle am Qingcheng, 1928
+qc-ginkgo | A6 青城天下幽 问道青城山 liuzusai 2012 三千年银杏树 - panoramio.jpg | Der alte Ginkgo, behängt mit roten Bändern
+qc-moench | Mount Qingcheng (54531970274).jpg | Ein Tempelgebäude am Qingcheng Shan
+qc-doumu | Statues of Doumu - Mount Qingcheng.jpg | Doumu, die Göttin des Großen Wagens, in einem Tempel am Berg
+qc-gipfel | Mount Qingcheng Kina 2009 0224 (4141063061).jpg | Blick vom Berg in den Dunst

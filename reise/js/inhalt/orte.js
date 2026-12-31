@@ -3,8 +3,8 @@ RF.stadt({
   id: 'peking', n: 'Peking', hz: '北京', py: 'Běijīng', farbe: '#9b2a1c', stoff: 'Rot wie die Palastmauern', bild: 'vs-jingshan',
   k: 'Hauptstadt der Ming, der Qing und der Volksrepublik. Alles Wichtige liegt auf einer Linie.',
   orte: [
-    ['verbotene-stadt', 'Verbotene Stadt', '故宫'], ['himmelstempel', 'Himmelstempel mit Himmelsaltar', '天坛'], ['sommerpalast', 'Sommerpalast', '颐和园'],
-    ['grosse-mauer', 'Große Mauer', '长城'], ['mutianyu', 'Mutianyu, Schritt für Schritt', '慕田峪长城'], ['hutongs', 'Hutongs', '胡同'], ['tiananmen', 'Tian’anmen-Platz', '天安门广场'], ['lamatempel', 'Lamatempel und Konfuziustempel', '雍和宫'],
+    ['verbotene-stadt', 'Verbotene Stadt', '故宫'], ['himmelstempel', 'Himmelstempel mit Himmelsaltar', '天坛'], ['sommerpalast', 'Sommerpalast', '颐和园'], ['yuanmingyuan', 'Alter Sommerpalast', '圆明园'],
+    ['grosse-mauer', 'Große Mauer', '长城'], ['mutianyu', 'Mutianyu, Schritt für Schritt', '慕田峪长城'], ['ming-graeber', 'Ming-Gräber', '明十三陵'], ['hutongs', 'Hutongs', '胡同'], ['beihai', 'Beihai und die Weiße Pagode', '北海公园'], ['tiananmen', 'Tian’anmen-Platz', '天安门广场'], ['lamatempel', 'Lamatempel und Konfuziustempel', '雍和宫'],
   ],
   stationen: [{
     id: 'peking-ueberblick', n: 'Peking verstehen', hz: '北京', py: 'Běijīng', bild: ['vs-daecher'], wo: 'Zum Einstieg, am besten schon im Flugzeug.',
@@ -26,7 +26,7 @@ RF.stadt({
   ],
 });
 RF.stadt({ id: 'datong', n: 'Datong', hz: '大同', py: 'Dàtóng', farbe: '#8a6a3b', stoff: 'Sandstein wie die Buddhas von Yungang', bild: 'yu-buddha20', k: 'Hauptstadt eines Steppenvolks, das Buddhas in den Fels schlug.',
-  orte: [['yungang', 'Yungang-Grotten', '云冈石窟'], ['haengendes-kloster', 'Hängendes Kloster', '悬空寺'], ['datong-altstadt', 'Altstadt von Datong', '大同古城'], ['yingxian-pagode', 'Holzpagode von Yingxian', '应县木塔']],
+  orte: [['yungang', 'Yungang-Grotten', '云冈石窟'], ['haengendes-kloster', 'Hängendes Kloster', '悬空寺'], ['datong-altstadt', 'Altstadt von Datong', '大同古城'], ['datong-museum', 'Museum von Datong', '大同市博物馆'], ['yingxian-pagode', 'Holzpagode von Yingxian', '应县木塔']],
   stationen: [{
     id: 'datong-ueberblick', n: 'Datong verstehen', hz: '大同', py: 'Dàtóng', bild: ['da-luft'], wo: 'Im Zug von Peking, kurz hinter den Bergen.',
     t: [
@@ -47,7 +47,7 @@ RF.stadt({ id: 'datong', n: 'Datong', hz: '大同', py: 'Dàtóng', farbe: '#8a6
   ],
 });
 RF.stadt({ id: 'xian', n: 'Xi’an', hz: '西安', py: 'Xī’ān', farbe: '#7a4a35', stoff: 'Gebrannter Ton wie die Armee', bild: 'tk-reihe', k: 'Anfang der Seidenstraße und Hauptstadt von Qin, Han und Tang.',
-  orte: [['terrakotta-armee', 'Terrakotta-Armee', '兵马俑'], ['shaanxi-museum', 'Historisches Museum Shaanxi', '陕西历史博物馆'], ['muslimisches-viertel', 'Muslimisches Viertel', '回民街'], ['stadtmauer-xian', 'Stadtmauer', '西安城墙'], ['stelenwald', 'Stelenwald', '碑林'], ['wildganspagode', 'Große Wildganspagode', '大雁塔'], ['han-yangling', 'Han Yangling', '汉阳陵']],
+  orte: [['terrakotta-armee', 'Terrakotta-Armee', '兵马俑'], ['huaqing', 'Heiße Quellen von Huaqing', '华清宫'], ['shaanxi-museum', 'Historisches Museum Shaanxi', '陕西历史博物馆'], ['muslimisches-viertel', 'Muslimisches Viertel', '回民街'], ['stadtmauer-xian', 'Stadtmauer', '西安城墙'], ['stelenwald', 'Stelenwald', '碑林'], ['wildganspagode', 'Große Wildganspagode', '大雁塔'], ['han-yangling', 'Han Yangling', '汉阳陵'], ['qianling', 'Kaisergrab Qianling', '乾陵'], ['famen', 'Famen-Tempel', '法门寺']],
   stationen: [{
     id: 'xian-ueberblick', n: 'Xi’an verstehen', hz: '西安', py: 'Xī’ān', bild: ['sx-mauer'], wo: 'Auf dem Weg in die Stadt.',
     t: [
@@ -68,7 +68,7 @@ RF.stadt({ id: 'xian', n: 'Xi’an', hz: '西安', py: 'Xī’ān', farbe: '#7a4
   ],
 });
 RF.stadt({ id: 'chengdu', n: 'Chengdu', hz: '成都', py: 'Chéngdū', farbe: '#3d6b45', stoff: 'Grün wie Bambus und junger Tee', bild: 'te-heming', k: 'Tee, Pandas und die rätselhaftesten Bronzemasken der Welt.',
-  orte: [['pandas', 'Pandas', '大熊猫基地'], ['teehaeuser', 'Teehäuser', '茶馆'], ['mengdingshan', 'Teeberg Mengdingshan', '蒙顶山'], ['sanxingdui', 'Sanxingdui-Museum', '三星堆'], ['dujiangyan', 'Bewässerungswerk Dujiangyan', '都江堰']],
+  orte: [['pandas', 'Pandas', '大熊猫基地'], ['teehaeuser', 'Teehäuser', '茶馆'], ['wuhou', 'Wuhou-Tempel', '武侯祠'], ['dufu', 'Hütte des Du Fu', '杜甫草堂'], ['mengdingshan', 'Teeberg Mengdingshan', '蒙顶山'], ['sanxingdui', 'Sanxingdui-Museum', '三星堆'], ['dujiangyan', 'Bewässerungswerk Dujiangyan', '都江堰'], ['qingcheng', 'Qingcheng Shan', '青城山']],
   stationen: [{
     id: 'chengdu-ueberblick', n: 'Chengdu verstehen', hz: '成都', py: 'Chéngdū', bild: ['cd-stadt'], wo: 'Im Zug von Xi’an, nach den vielen Tunneln.',
     t: [
