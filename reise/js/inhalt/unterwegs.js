@@ -81,9 +81,6 @@ RF.fahrer = {
 
 /* Buchen: frei = Tage vorher, an denen der Verkauf beginnt; uhr = Stunde in China; rat = unser Rat, wo es keine feste Regel gibt; zu = Schließtage (1 = Montag) */
 RF.buchen = [
-  { id: 'zug1', n: 'Zug Peking–Datong', seite: 'zug', frei: 14, t: 'Über 12306 oder Trip.com. 12306 verkauft etwa zwei Wochen im Voraus.' },
-  { id: 'zug2', n: 'Zug Datong–Xi’an', seite: 'zug', frei: 14, t: 'Nur wenige direkte Züge am Tag. Diese Karte zuerst.' },
-  { id: 'zug3', n: 'Zug Xi’an–Chengdu', seite: 'zug', frei: 14, t: 'Fährt oft, am Wochenende trotzdem früh buchen.' },
   { id: 'verbotene-stadt', n: 'Verbotene Stadt', frei: 7, uhr: 20, zu: [1], t: 'Am schwersten zu bekommen. Halt die Reisepassnummern bereit.' },
   { id: 'tiananmen', n: 'Tian’anmen-Platz', frei: 7, zu: [1], zuText: 'Montags ist das Mao-Mausoleum zu. Der Platz selbst ist offen.', t: 'Kostenlos, aber nur mit Anmeldung. Nimm denselben Tag wie für die Verbotene Stadt.' },
   { id: 'himmelstempel', n: 'Himmelstempel', rat: 2, zu: [1], zuText: 'Montags sind die Hallen ganz oder zeitweise zu.', t: 'Kombikarte nehmen, sonst siehst du nur den Park.' },

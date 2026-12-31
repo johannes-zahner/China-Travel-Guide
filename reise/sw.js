@@ -1,7 +1,7 @@
 /* Offline-Betrieb für reise/ und die gemeinsamen Schriften in ../fonts/.
    Grundgerüst: zuerst Netz, sonst Speicher. Bilder und Ton: zuerst Speicher („Stadt herunterladen“ füllt ihn).
    Safari fragt Ton stückweise an (Range); darum schneiden wir gespeicherte Dateien hier selbst zu. */
-const KERN = 'reise-kern-7', MEDIEN = 'reise-medien';
+const KERN = 'reise-kern-8', MEDIEN = 'reise-medien';
 const GERUEST = ['./', 'index.html', 'css/reise.css', 'js/app.js', 'js/plaene.js', 'js/unterwegs.js', 'js/inhalt/unterwegs.js', 'js/inhalt/bilder.js', 'js/inhalt/orte.js', 'js/inhalt/ton.js', 'js/inhalt/verbotene-stadt.js', 'js/inhalt/himmelstempel.js', 'js/inhalt/sommerpalast.js', 'js/inhalt/grosse-mauer.js', 'js/inhalt/hutongs.js', 'js/inhalt/tiananmen.js', 'js/inhalt/lamatempel.js', 'js/inhalt/datong.js', 'js/inhalt/xian.js', 'js/inhalt/chengdu.js',
   '../fonts/alegreya.woff2', '../fonts/alegreya-sans.woff2', '../fonts/alegreya-sans-fett.woff2', '../fonts/zeichen.woff2'];
 self.addEventListener('install', e => e.waitUntil(caches.open(KERN).then(c => c.addAll(GERUEST)).then(() => self.skipWaiting())));

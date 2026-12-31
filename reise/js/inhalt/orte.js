@@ -20,8 +20,6 @@ RF.stadt({
     zeit: [['ereignis-kublai', 'Kublai Khan'], ['ereignis-yongle', 'Kaiser Yongle'], ['ereignis-mingfall', 'Das Jahr 1644']],
   }],
   tipps: [
-    ['Zeitplan', 'Vier bis fünf Tage. Tag 1: Tian’anmen-Platz, Verbotene Stadt, Kohlehügel. Tag 2: Große Mauer. Tag 3: Himmelstempel am Morgen, danach Lamatempel und Konfuziustempel. Tag 4: Sommerpalast, am Abend die Hutongs. Ein fünfter Tag ist Reserve für schlechtes Wetter oder ausverkaufte Karten.'],
-    ['Montags', 'Zu sind die Verbotene Stadt, das Mao-Mausoleum und der Konfuziustempel, dazu ganz oder teilweise die Hallen im Himmelstempel. Gut für den Montag: die Große Mauer, der Sommerpalast oder die Hutongs.'],
     ['Wetter im März', 'Tagsüber meist um 10 bis 15 Grad, nachts nahe null. Trocken und windig, manchmal mit Staub aus der Steppe. Nimm eine Jacke, Lippenpflege und eine Maske mit.'],
     ['Anfang März', 'Dann tagt der Nationale Volkskongress. Rund um den Tian’anmen-Platz gibt es mehr Kontrollen und kurzfristige Sperrungen. Plan dort etwas Luft ein.'],
     ['Essen', 'Peking-Ente mit dünnen Pfannkuchen, Zhajiangmian (Nudeln mit dunkler Sojabohnenpaste), Lammfeuertopf aus dem Kupferkessel und morgens Jianbing, ein gefüllter Crêpe von der Straße.'],
