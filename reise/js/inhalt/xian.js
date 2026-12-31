@@ -6,7 +6,7 @@ RF.ort({
   praktisch: { stand: '30. Dezember 2026', quelle: ['Ctrip, nicht amtlich bestätigt', 'https://gs.ctrip.com/html5/you/sight/Weinan908/1444.html'], z: [
     ['Geöffnet im März', 'Bis 15. März gelten die Winterzeiten: Einlass etwa 8:30 bis 16:30 Uhr. Ab 16. März ist länger geöffnet.'],
     ['Eintritt', 'Etwa 120 Yuan. Die Karte gilt auch für den Lishan-Garten am Grabhügel, ein Pendelbus verbindet beide.'],
-    ['Buchen', 'Vorher online mit Reisepass. Kauf nur über das offizielle Angebot des Museums oder bitte euer Hotel um Hilfe.'],
+    ['Buchen', 'Vorher online mit Reisepass. Kauf nur über das offizielle Angebot des Museums oder bitte dein Hotel um Hilfe.'],
     ['Weg', 'Rund 40 Kilometer östlich der Stadt. Mit Taxi oder Metro und Bus etwa eine bis anderthalb Stunden.'],
     ['Vorsicht', 'Rund um Bahnhof und Eingang werben falsche Führer und falsche Busse, oft mit einem Umweg über Verkaufsräume. Geh einfach weiter.'],
     ['Reihenfolge', 'Grube 1 zuerst, dann 3 und 2, danach die Bronzewagen und der Grabhügel im Lishan-Garten.'] ] },
@@ -81,13 +81,13 @@ RF.ort({
   dauer: '3–4 Stunden',
   praktisch: { stand: '30. Dezember 2026', quelle: ['Ctrip und Sina, nicht amtlich bestätigt', 'https://gs.ctrip.com/html5/you/sight/7/1446.html'], z: [
     ['Wichtig', 'Die Karten sind schnell weg. Neue Tage werden fünf Tage vorher freigegeben, zuletzt um 17 Uhr chinesischer Zeit.'],
-    ['Buchen', 'Mit Reisepass über den offiziellen WeChat-Auftritt des Museums. Bitte euer Hotel um Hilfe, falls es nicht klappt.'],
+    ['Buchen', 'Mit Reisepass über den offiziellen WeChat-Auftritt des Museums. Bitte dein Hotel um Hilfe, falls es nicht klappt.'],
     ['Geschlossen', 'Montags meist zu. Prüf das vorher.'],
     ['Schatzkammer', 'Die Sonderschau „Schätze der Großen Tang“ mit dem Fund von Hejiacun kostet meist extra. Sie lohnt sich.'],
     ['Zweites Haus', 'Das neue Qin-Han-Museum im Norden der Stadt gehört dazu. Einige Stücke aus Qin und Han stehen inzwischen dort. Karten dafür sind leichter zu bekommen.'],
     ['Ausweichplan', 'Ohne Karte: Das Xi’an-Museum neben der Kleinen Wildganspagode ist ruhiger und ebenfalls gut.'] ] },
   stationen: [
-    { id: 'sm-ueberblick', n: 'Warum gerade hier?', hz: '陕西', py: 'Shǎnxī', bild: ['sm-haus'], wo: 'Vor dem Gebäude oder in der Schlange.',
+    { id: 'sm-ueberblick', n: 'Warum gerade hier?', hz: '陕西', py: 'Shǎnxī', bild: ['sm-haus'], wo: 'Vor dem Gebäude oder in der Schlange. Tiger, Siegel, Lampe und Räuchergefäß stehen vielleicht im neuen Qin-Han-Museum. Frag am Eingang danach, bevor du suchst.',
       t: [
         'Dieses Haus sieht aus wie ein Palast der Tang-Zeit, ist aber von 1991. Die Architektin {Zhang Jinqiu|张锦秋|Zhāng Jǐnqiū} hat die weit ausladenden Dächer bewusst schlicht gehalten, in Grau und Weiß, ohne das kaiserliche Gelb.',
         'Drinnen liegen über eine Million Fundstücke. Das hat einen Grund. Mehr als tausend Jahre lang lag die Hauptstadt großer Dynastien hier in der Gegend, von den Westlichen Zhou über Qin und Han bis zu den Tang. Wo du in Xi’an auch gräbst, stößt du auf etwas Altes. Der Bau der U-Bahn dauerte deshalb länger als geplant. Ständig mussten die Archäologen kommen.',
@@ -96,7 +96,7 @@ RF.ort({
         'Der Rundgang folgt der Zeit. Zwing dich, am Anfang nicht zu trödeln. Die Tang kommen zum Schluss, und für sie brauchst du die meiste Kraft.' ],
       schau: 'Vergleich das Dach mit denen in Peking. Bei den Tang waren Dächer flacher und die Traufen länger.',
       f: [['Eröffnet', '1991'], ['Bestand', 'über 1 Million Stücke']], zeit: [['ereignis-changan', 'Chang’an, die Weltstadt'], ['ereignis-haojing', 'Das Ende der Westlichen Zhou']] },
-    { id: 'sm-tiger', n: 'Der halbe Tiger', hz: '杜虎符', py: 'Dù hǔfú', bild: ['sm-tiger'], wo: 'Bei den Qin. Das Stück kann auch im neuen Qin-Han-Museum stehen.',
+    { id: 'sm-tiger', n: 'Der halbe Tiger', hz: '杜虎符', py: 'Dù hǔfú', bild: ['sm-tiger'], wo: 'Bei den Qin.',
       t: [
         'Er ist kleiner als deine Hand, ein laufender Tiger aus Bronze, der Schwanz geringelt. Und er ist nur zur Hälfte da. Genau darum geht es.',
         'Mit diesem Ding konnte man eine Armee in Bewegung setzen. Die eine Hälfte behielt der König, die andere der General in seinem Lager. Wollte der König Truppen verlegen, schickte er einen Boten mit seinem halben Tiger. Passten beide Teile genau zusammen, galt der Befehl. Passten sie nicht, blieb die Armee, wo sie war.',
@@ -104,7 +104,7 @@ RF.ort({
         'Gefunden hat ihn in den 1970er-Jahren ein Junge beim Arbeiten auf dem Feld am Stadtrand. Eine Zeit lang war der Tiger ein Spielzeug. Vom Reiben kam irgendwann das Gold zum Vorschein, und erst da ahnte die Familie, dass er etwas Besonderes sein könnte. Der junge Mann brachte ihn ins Museum. Man erzählt, er habe dafür nur ein bisschen Geld für die Heimfahrt bekommen.' ],
       schau: 'Such die goldenen Zeichen. Sie laufen vom Rücken zum Bauch, in neun Spalten.',
       f: [['Länge', 'knapp 10 Zentimeter'], ['Inschrift', '40 Zeichen in Gold']], zeit: [['ereignis-shangyang', 'Shang Yang baut Qin um'], ['ereignis-changping', 'Die Kriege von Qin']] },
-    { id: 'sm-siegel', n: 'Das Siegel der Kaiserin', hz: '皇后之玺', py: 'Huánghòu zhī xǐ', bild: [], wo: 'Bei den Han. Auch dieses Stück kann im Qin-Han-Museum stehen.',
+    { id: 'sm-siegel', n: 'Das Siegel der Kaiserin', hz: '皇后之玺', py: 'Huánghòu zhī xǐ', bild: [], wo: 'Bei den Han.',
       t: [
         '1968 geht ein Junge aus der Schule nach Hause, an einem Wassergraben entlang. Im Schlamm blitzt etwas Weißes. Er zieht einen kleinen Würfel heraus, nicht einmal drei Zentimeter breit, obendrauf hockt ein Tier. Hübsch, denkt er. Zu Hause überlegt die Familie, die Zeichen abzuschleifen und seinen Namen einzuritzen.',
         'Zum Glück fährt der Vater erst mit dem Stück ins Museum nach Xi’an. Dort wird es sehr still. Auf der Unterseite steht: Siegel der Kaiserin. Es ist das einzige einer Kaiserin aus der Han-Zeit, das je gefunden wurde.',
@@ -147,12 +147,13 @@ RF.ort({
         'Riech erst einmal. Kreuzkümmel, Holzkohle, Lammfett, geröstete Walnüsse. So riecht sonst nichts in China, und das ist kein Zufall. Diese Gewürze kamen auf demselben Weg wie die Vorfahren der Menschen, die hier wohnen.',
         'Schon zur Tang-Zeit lebten Händler aus Persien, Arabien und Zentralasien in Chang’an. Viele weitere kamen unter den Mongolen im 13. Jahrhundert. Sie heirateten hier, lernten Chinesisch und blieben Muslime. Heute heißen ihre Nachkommen {Hui|回族|Huízú}. Es gibt über elf Millionen im ganzen Land, in diesem Viertel leben Zehntausende.',
         'Du erkennst sie an den weißen Kappen der Männer und den Kopftüchern vieler Frauen, sonst oft gar nicht. Sie sprechen den Dialekt von Xi’an. Um zehn kleine und größere Moscheen herum organisiert sich das Leben, jede mit ihrer Nachbarschaft.',
-        'Einfach war es nicht immer. Im 19. Jahrhundert gab es im Nordwesten einen Krieg zwischen Hui, Han und den Truppen der Qing, mit unzähligen Toten. Die Gemeinde innerhalb der Stadtmauer überlebte. In den letzten Jahren drängt der Staat darauf, Religion chinesischer zu machen. In vielen Orten verschwanden Kuppeln und arabische Schriftzüge. Peking spricht von Anpassung an die Gesellschaft, Kritiker von Druck auf den Glauben.' ],
+        'Einfach war es nicht immer. Im 19. Jahrhundert gab es im Nordwesten einen Krieg zwischen Hui, Han und den Truppen der Qing, mit unzähligen Toten. Die Gemeinde innerhalb der Stadtmauer überlebte. In den letzten Jahren drängt der Staat darauf, Religion chinesischer zu machen. In vielen Orten verschwanden Kuppeln und arabische Schriftzüge. Peking spricht von Anpassung an die Gesellschaft, Kritiker von Druck auf den Glauben.',
+      'Viel härter trifft es die Uiguren, ein anderes muslimisches Volk, weit im Westen in {Xinjiang|新疆|Xīnjiāng}. Dort sperrte der Staat ab 2017 sehr viele Menschen in Lager. Er nennt sie Ausbildungszentren. Das Menschenrechtsbüro der Vereinten Nationen sprach 2022 von möglichen Verbrechen gegen die Menschlichkeit. Sprich in China niemanden darauf an. Du brächtest ihn in Gefahr.' ],
       schau: 'Das Schild 清真, qīngzhēn, bedeutet halal. Wörtlich heißt es: rein und wahr.',
       f: [['Hui in China', 'über 11 Millionen'], ['Zeichen für halal', '清真']], zeit: [['ereignis-changan', 'Chang’an, die Weltstadt'], ['ereignis-kublai', 'Die Mongolen in China'], ['ereignis-talas', 'Die Schlacht am Talas']] },
     { id: 'mv-moschee', n: 'Die Große Moschee', hz: '清真大寺', py: 'Qīngzhēn Dàsì', bild: ['mv-moschee', 'mv-tor', 'mv-koran'], wo: 'In der schmalen Gasse Huajue Xiang, hinter den Souvenirständen.',
       t: [
-        'Auf einmal ist es still. Alte Bäume, geschwungene Dächer, Steintore. Bist du in einem Tempel gelandet? Nein, das ist eine Moschee, eine der ältesten und größten in China.',
+        'Auf einmal ist es still. Alte Bäume, geschwungene Dächer, Steintore. Du stehst in einer der ältesten und größten Moscheen Chinas.',
         'Such die Unterschiede. Ein chinesischer Tempel schaut nach Süden. Hier läuft alles von Osten nach Westen, denn im Westen liegt Mekka. Es gibt kein Räucherwerk und keine Götterfiguren. Und was ist mit dem Minarett? Es steht mitten im dritten Hof, ein achteckiger Holzturm mit drei Dächern. Er heißt Turm zur Prüfung des Herzens.',
         'Eine Steintafel nennt das Jahr 742 als Gründung. Forscher zweifeln daran, denn der Text der Tafel wurde wohl erst viel später verfasst. Sicher ist: Die heutige Anlage geht auf das Ende des 14. Jahrhunderts zurück, auf die Zeit des ersten Ming-Kaisers. Später wurde sie immer wieder erneuert.',
         'Fünf Höfe liegen hintereinander. Ganz am Ende steht die Gebetshalle mit einem Dach aus türkisblauen Ziegeln, Platz für rund tausend Menschen. An den Innenwänden ist auf großen Holztafeln der Koran eingeschnitzt, auf Arabisch und auf Chinesisch.',
@@ -193,7 +194,7 @@ RF.ort({
       t: [
         'Stell dir vor, du hast das äußere Tor erobert. Du stürmst mit deinen Leuten durch den Bogen, und dann stehst du hier, in einem ummauerten Hof. Vor dir das nächste Tor, verschlossen. Hinter dir fällt ein Gitter herunter. Und oben, rundherum, stehen Bogenschützen.',
         'Die Chinesen nannten das: eine Schildkröte im Krug fangen. Der Hof heißt {Wengcheng|瓮城|wèngchéng}, Krugstadt.',
-        'Gebaut wurde diese Mauer ab 1370, unter dem ersten Ming-Kaiser. Er folgte dem Rat eines Gelehrten: Baue hohe Mauern, lege Vorräte an, und nenne dich erst spät König. Teile standen auf den Fundamenten der Palaststadt der Tang. Die war übrigens viel größer. Das Chang’an von damals hatte eine Fläche, in die diese Altstadt etwa siebenmal passen würde.',
+        'Gebaut wurde diese Mauer ab 1370, unter dem ersten Ming-Kaiser. Er folgte dem Rat eines Gelehrten: Baue hohe Mauern, lege Vorräte an, und nenne dich erst spät König. Teile standen auf den Fundamenten der Kaiserstadt der Tang, in der die Ämter lagen. Die war übrigens viel größer. Das Chang’an von damals hatte eine Fläche, in die diese Altstadt etwa siebenmal passen würde.',
         'Die schwerste Prüfung kam spät. 1926 belagerte ein Kriegsherr die Stadt acht Monate lang. Die Mauer hielt, aber drinnen starben Zehntausende, die meisten an Hunger. In den Dreißigerjahren gruben die Bewohner Schutzräume in den Wall, gegen japanische Bomben. In den Fünfzigern wollte man ihn wie in Peking abreißen. Einige hartnäckige Beamte und Fachleute schrieben Briefe bis hinauf zur Regierung, und sie bekamen recht.' ],
       schau: 'Schau an den Torbögen nach oben. Du siehst die Schlitze, durch die das Fallgitter herunterkam.',
       f: [['Baubeginn', '1370'], ['Höhe', '12 Meter'], ['Breite am Fuß', '15 bis 18 Meter']], zeit: [['ereignis-minggr', 'Vom Bettelmönch zum Kaiser'], ['ereignis-warlords', 'Die Zeit der Warlords']] },
@@ -235,12 +236,12 @@ RF.ort({
         'Der Turm neigt sich übrigens, um rund einen Meter. Man hatte zu viel Grundwasser abgepumpt. Inzwischen richtet er sich ganz langsam wieder auf.' ],
       schau: 'Am Südeingang stehen zwei Steintafeln mit Texten von Tang-Kaisern. Die Schrift gehört zu den berühmtesten Chinas.',
       f: [['Gebaut', '652, erneuert um 704'], ['Höhe', '64 Meter'], ['Welterbe', 'seit 2014']], zeit: [['ereignis-pruefung', 'Die Beamtenprüfung'], ['ereignis-wuzetian', 'Wu Zetian']] },
-    { id: 'wp-klein', n: 'Die Kleine Wildganspagode', hz: '小雁塔', py: 'Xiǎo Yàn Tǎ', bild: ['wp-klein'], wo: 'Etwa drei Kilometer nordwestlich, in einem ruhigen Park. Oder du hörst es auf der Lichterstraße.',
+    { id: 'wp-klein', n: 'Die Kleine Wildganspagode', hz: '小雁塔', py: 'Xiǎo Yàn Tǎ', bild: ['wp-klein'], wo: 'Etwa drei Kilometer nordwestlich, in einem ruhigen Park. Am besten an einem anderen Tag oder auf dem Weg zurück ins Zentrum.',
       t: [
-        'Wenn dir an der Großen Pagode zu viel los ist, fahr zur kleinen Schwester. Dort ist es ruhig, alte Schnurbäume stehen im Hof, und daneben liegt das Xi’an-Museum.',
+        'Zum Schluss die kleine Schwester. Dort ist es ruhig, alte Schnurbäume stehen im Hof, und daneben liegt das Xi’an-Museum.',
         'Sie wurde um 707 gebaut, für die Schriften eines anderen Mönchs. {Yijing|义净|Yìjìng} fuhr nicht durch die Wüste nach Indien, sondern mit dem Schiff. Ihre Form ist ganz anders, schlank und leicht gebogen, mit vielen dicht gestapelten Dächern. Früher waren es fünfzehn. Die oberen zwei sind 1556 bei einem der schlimmsten Erdbeben der Geschichte heruntergefallen. Man schätzt, dass damals über 800.000 Menschen in der Region starben.',
         'Über die Pagode erzählt man etwas Merkwürdiges. Ein Beben soll sie 1487 von oben bis unten gespalten haben. Einige Jahrzehnte später kam das nächste, und über Nacht schloss sich der Riss wieder. Das steht so auf einer Inschrift am Tor. Fachleute vermuten, dass das halbkugelförmige Fundament aus gestampfter Erde hilft. Es wirkt wie ein Stehaufmännchen.',
-        'Abends lohnt sich das Gegenteil von Ruhe. Südlich der Großen Pagode liegt Datang Buye Cheng, die Stadt ohne Nacht. Hunderttausend Lampen, Tänzerinnen, dazu junge Leute in Gewändern der Tang-Zeit. Das ist reine Kulisse. Aber wer sich gerade für fünfzig Yuan in eine Hofdame verwandelt hat, hat sichtlich Spaß daran.' ],
+        'Im Glockenturm hängt eine eiserne Glocke von 1192, dreieinhalb Meter hoch und rund acht Tonnen schwer. Früher schlugen die Mönche sie jeden Morgen. Der Klang über der Stadt galt als eine der acht Sehenswürdigkeiten der ganzen Gegend. Frag am Turm, ob du sie anschlagen darfst.' ],
       schau: 'Such am oberen Ende der kleinen Pagode die Bruchkante, an der die Spitze fehlt.',
       f: [['Gebaut', 'um 707'], ['Höhe', '43 Meter'], ['Stockwerke', 'einst 15, heute 13']], zeit: [['ereignis-changan', 'Chang’an, die Weltstadt'], ['ereignis-faxian', 'Pilger nach Indien']] },
   ],

@@ -1,5 +1,5 @@
 /* Weitere Stationen: Terrakotta-Armee mit Lishan-Garten, Historisches Museum Shaanxi. */
-RF.mehr('terrakotta-armee', ['tk-fund', 'tk-grube1', 'tk-gesichter', 'tk-restaurierung', 'tk-gruben23', 'tk-pferde', 'tk-farbe', 'tk-waffen', 'tk-huegel', 'tk-steinpanzer', 'tk-akrobaten', 'tk-arbeiter', 'tk-kaiser'], [
+RF.mehr('terrakotta-armee', ['tk-fund', 'tk-grube1', 'tk-gesichter', 'tk-restaurierung', 'tk-gruben23', 'tk-pferde', 'tk-farbe', 'tk-waffen', 'tk-huegel', 'tk-arbeiter', 'tk-steinpanzer', 'tk-akrobaten', 'tk-kaiser'], [
   { id: 'tk-restaurierung', n: 'Das Krankenhaus der Krieger', hz: '修复', py: 'xiūfù', bild: ['tk-restaurierung'], ep: 'han vr', wo: 'Ganz hinten in Grube 1, wo Figuren mit Bändern und Klammern stehen.',
     t: [
       'Am Ende der großen Halle sieht es aus wie auf einer Krankenstation. Krieger ohne Kopf warten in einer Reihe. Einer trägt ein Band um die Brust, ein anderer hat ein Klebeschild am Knie. Jeder bekommt eine Nummer und eine Akte.',
@@ -39,11 +39,11 @@ RF.mehr('terrakotta-armee', ['tk-fund', 'tk-grube1', 'tk-gesichter', 'tk-restaur
       '1999 kamen hier Gestalten aus der Erde, die niemand erwartet hatte. Sie tragen weder Helm noch Panzer, sondern nur einen kurzen Rock. Der Oberkörper ist nackt. Einer hat einen Bauch wie ein Ringer und Arme wie Baumstämme. Ein anderer ist dünn und sehnig, hebt einen Finger, als ließe er einen Teller kreisen. Es sind Artisten. Zuerst waren es elf, inzwischen kennt man über dreißig.',
       'Kunsthistoriker waren aus dem Häuschen. Muskeln, Rippen, ein durchgedrücktes Knie: So genau hatte in China noch nie jemand einen nackten Körper geformt, und lange danach tat es auch keiner mehr. Einige vermuten sogar, dass griechische Vorbilder auf Umwegen bis hierher gelangt sind. Bewiesen ist das nicht.',
       'Einer der Riesen ist besonders rätselhaft. Mit Kopf wäre er deutlich über zwei Meter groß gewesen.',
-      'In einer anderen Grube stehen zwölf ganz andere Männer. Sie haben runde Gesichter und die Hände in die Ärmel gesteckt. Am Gürtel hängen ein kleines Messer und ein Schleifstein. Damit schabten Schreiber Fehler von ihren Bambusstreifen. Es war der Radiergummi der Antike. Diese Männer sind Beamte.',
+      'In einer anderen Grube stehen zwölf ganz andere Männer. Vier lenkten Wagen. Die anderen acht haben runde Gesichter und die Hände in die Ärmel gesteckt. Am Gürtel hängen ein kleines Messer und ein Schleifstein. Damit schabten Schreiber Fehler von ihren Bambusstreifen. Es war der Radiergummi der Antike. Diese acht sind Beamte.',
       'So setzt sich das Bild zusammen. Unter der Erde liegt kein Heerlager, sondern ein ganzer Hof: Artisten, Stallburschen, Beamte, Musiker mit bronzenen Kranichen. Der Kaiser wollte nicht nur bewacht werden. Er wollte weiterleben wie bisher, mit Verwaltung und Abendprogramm.',
     ],
     schau: 'Vergleich die Bäuche. Die Krieger sind alle in Form, die Artisten nicht. Hier durfte ein Bildhauer endlich einen echten Menschen zeigen.',
-    f: [['Entdeckt', '1999'], ['Artisten', 'über 30 Figuren'], ['Beamte', '12 Figuren in Grube K0006']],
+    f: [['Entdeckt', '1999'], ['Artisten', 'über 30 Figuren'], ['Beamte', '8 von 12 Figuren in Grube K0006']],
     zeit: [['ereignis-terrakotta', 'Die Terrakotta-Armee'], ['ereignis-einigung', 'Die Einigung Chinas']] },
   { id: 'tk-arbeiter', n: 'Die Namen der Baumeister', hz: '修陵人', py: 'xiūlíng rén', bild: ['tk-arbeiter'], ep: 'han', wo: 'Auf dem Weg rund um den Grabhügel, an der Westseite.',
     t: [
@@ -88,12 +88,12 @@ RF.mehr('shaanxi-museum', ['sm-ueberblick', 'sm-urzeit', 'sm-bronze', 'sm-tiger'
       'Es ist das neunte oder achte Jahrhundert vor Christus. Reiter und Wagenkämpfer aus dem Norden, die {Xianyun|玁狁|Xiǎnyǔn}, überfallen das Land der Zhou und verschleppen die Bewohner einer Stadt. Der König schickt einen Feldherrn, und der schickt {Duoyou|多友|Duōyǒu}. In einer Reihe schneller Gefechte jagt Duoyou die Angreifer, erbeutet über hundert Streitwagen und bringt die Verschleppten nach Hause. Zur Belohnung bekommt er Jade, Glocken und viel Bronze. Aus der Bronze lässt er diesen Kessel gießen, damit seine Nachkommen es nie vergessen.',
       'So funktionierte Ruhm bei den Zhou. Man schrieb ihn nicht in ein Buch, sondern in das Geschirr für die Ahnen. Wenn die Familie opferte, lasen die Toten beim Essen gewissermaßen mit.',
       'Bronze war damals so kostbar wie heute ein Haus. Und die Gegend um Xi’an ist voll davon. Als 771 vor Christus Feinde die Hauptstadt stürmten, vergruben viele Familien ihre Schätze und flohen nach Osten. Sie wollten bald zurückkommen. Bis heute stoßen Bauern beim Pflügen auf ihre Verstecke.',
-      'Geh dann noch zu dem kleinen Ochsen aus Bronze. Er ist ein Weingefäß, und seine Zunge ist die Tülle. Auf dem Deckel, der auf seinem Rücken sitzt, schleicht ein Tiger. Der Ochse hat ihn noch nicht bemerkt.',
+      'Geh dann noch zu dem kleinen Ochsen aus Bronze. Er ist ein Weingefäß, und seine Zunge ist die Tülle. Auf dem Deckel, der auf seinem Rücken sitzt, schleicht ein Tiger.',
     ],
     schau: 'Geh nah an die Kesselwand und such das Zeichen für Wagen. Es ist fast noch ein Bild: zwei Räder und eine Achse.',
     f: [['Gefunden', '1980 bei Xi’an'], ['Inschrift', 'rund 280 Zeichen'], ['Thema', 'Sieg über die Xianyun']],
     zeit: [['ereignis-haojing', 'Der Fall von Haojing'], ['ereignis-bronzeguss', 'Die Kunst des Bronzegusses'], ['ereignis-muye', 'Der Aufstieg der Zhou']] },
-  { id: 'sm-lampe', n: 'Die Gans, die Rauch schluckt', hz: '雁鱼铜灯', py: 'Yàn yú tóng dēng', bild: ['sm-lampe'], ep: 'han', wo: 'In der Abteilung der Han. Das Stück kann auch im neuen Qin-Han-Museum stehen.',
+  { id: 'sm-lampe', n: 'Die Gans, die Rauch schluckt', hz: '雁鱼铜灯', py: 'Yàn yú tóng dēng', bild: ['sm-lampe'], ep: 'han', wo: 'In der Abteilung der Han.',
     t: [
       'Eine Wildgans dreht den Kopf nach hinten und hat einen dicken Fisch im Schnabel. Das allein wäre schon ein hübsches Stück. Aber es ist eine Lampe, und zwar eine erstaunlich kluge.',
       'Unter dem Fisch sitzt eine kleine Schale auf dem Rücken der Gans. Darin brannte ein Docht in Tierfett. So etwas stinkt und rußt. Also baute jemand vor zweitausend Jahren eine Abzugshaube. Der Rauch steigt in den hohlen Bauch des Fisches, zieht durch den Hals der Gans hinunter und landet in ihrem Körper. Der war mit Wasser gefüllt. Dort setzte sich der Ruß ab, und die Zimmerdecke blieb sauber.',
@@ -104,7 +104,7 @@ RF.mehr('shaanxi-museum', ['sm-ueberblick', 'sm-urzeit', 'sm-bronze', 'sm-tiger'
     schau: 'Such die zwei verschiebbaren Schirme um die Flammenschale. An einem sitzt ein kleiner Griff.',
     f: [['Höhe', 'knapp 54 Zentimeter'], ['Gefunden', '1985 in Shenmu'], ['Trick', 'Rauch wird in Wasser geleitet']],
     zeit: [['ereignis-mawangdui', 'Leben und Tod bei den Han'], ['ereignis-heqin', 'Die Han und die Steppe']] },
-  { id: 'sm-raeucher', n: 'Bambus aus Gold für eine Prinzessin', hz: '鎏金银竹节铜熏炉', py: 'Liújīn yín zhújié tóng xūnlú', bild: ['sm-raeucher'], ep: 'han', wo: 'In der Abteilung der Han, ein schlankes Räuchergefäß auf hohem Stiel. Auch dieses Stück kann im Qin-Han-Museum stehen.',
+  { id: 'sm-raeucher', n: 'Bambus aus Gold für eine Prinzessin', hz: '鎏金银竹节铜熏炉', py: 'Liújīn yín zhújié tóng xūnlú', bild: ['sm-raeucher'], ep: 'han', wo: 'In der Abteilung der Han, ein schlankes Räuchergefäß auf hohem Stiel.',
     t: [
       'Stell dir einen Stängel Bambus vor, der aus dem Maul zweier Drachen wächst. Oben tragen drei weitere Drachen eine Schale, und auf der Schale steht ein Berg. Alles ist vergoldet und versilbert, fast sechzig Zentimeter hoch.',
       'Im Inneren glühte Räucherwerk. Der Deckel ist durchbrochen, und der Rauch zog zwischen den Gipfeln heraus wie Morgennebel. Gemeint sind die Inseln der Unsterblichen im Ostmeer. Man saß also im Palast, atmete Duft aus fernen Ländern und schaute dabei auf das Paradies.',
@@ -118,7 +118,7 @@ RF.mehr('shaanxi-museum', ['sm-ueberblick', 'sm-urzeit', 'sm-bronze', 'sm-tiger'
   { id: 'sm-wandbilder', n: 'Polo unter der Erde', hz: '唐墓壁画', py: 'Táng mù bìhuà', bild: ['sm-damen', 'sm-yongtai'], ep: 'tang', wo: 'In der Halle der Tang-Wandmalereien. Eigene teure Karte, nur wenige Besucher gleichzeitig.',
     t: [
       'Zwanzig Reiter jagen über eine Wand. Vorn dreht sich einer im vollen Galopp nach hinten und holt mit dem Schläger aus. Der Ball ist kaum größer als eine Kirsche. So sah Polo um 706 aus, der Lieblingssport am Hof. Kaiser spielten mit, Generäle brachen sich das Genick, und manche Damen waren berüchtigt für ihren Schuss.',
-      'Diese Bilder waren nie für uns gedacht. Sie schmückten die Rampe, die tief hinab in ein Grab führt. Der Tote darin war Prinz {Li Xian|李贤|Lǐ Xián}, der Sohn von Wu Zetian, der einzigen Kaiserin Chinas. Seine Mutter verdächtigte ihn des Verrats und zwang ihn, sich das Leben zu nehmen. Zwei Jahrzehnte später, nach ihrem Tod, holte man ihn heim und malte ihm ein Leben, wie er es geliebt hatte. Jagd, Polo, Besucher aus fernen Ländern.',
+      'Diese Bilder waren nie für uns gedacht. Sie schmückten die Rampe, die tief hinab in ein Grab führt. Der Tote darin war Prinz {Li Xian|李贤|Lǐ Xián}, der Sohn von Wu Zetian, der einzigen Frau, die in China je selbst den Kaisertitel trug. Seine Mutter verdächtigte ihn des Verrats und zwang ihn, sich das Leben zu nehmen. Zwei Jahrzehnte später, nach ihrem Tod, holte man ihn heim und malte ihm ein Leben, wie er es geliebt hatte. Jagd, Polo, Besucher aus fernen Ländern.',
       'Such die Gesandten. Einer hat einen kahlen Kopf, eine große Nase und kommt vielleicht aus dem oströmischen Reich. Ein anderer mit Federn am Hut stammt aus Korea. Sie stehen da und warten, dass jemand sie anmeldet. Diplomatie war schon damals vor allem Warten.',
       'Daneben gibt es die berühmten Hofdamen aus dem Grab der Prinzessin {Yongtai|永泰|Yǒngtài}. Sie wurde siebzehn. Neun Frauen gehen mit Kerze, Schale und Fächer durch den Abend. Eine hat sich umgedreht, als hätte sie etwas gehört.',
       'Im Museum hängen die Originale, von den Grabwänden gelöst. Darum ist es dunkel, kühl und teuer. Aber näher kommst du der Tang-Zeit nirgends.',

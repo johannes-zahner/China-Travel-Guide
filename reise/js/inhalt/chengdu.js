@@ -62,7 +62,7 @@ RF.ort({
         'Such dir einen freien Stuhl. Niemand weist dir einen Platz zu. Bestell eine Schale Tee, lehn dich zurück und tu eine Weile gar nichts. Damit bist du schon mittendrin.',
         'Ein altes Wort sagt: Chengdu ist ein großes Teehaus, und jedes Teehaus ist ein kleines Chengdu. 1909 zählte die Polizei 454 Teehäuser in der Stadt, fast eines pro Straße. Jeden Tag gingen Zehntausende hin. Der Grund war praktisch. Zu Hause war es eng, Brennholz war teuer, und das Grundwasser schmeckte salzig. Das Teehaus holte gutes Wasser aus dem Fluss und hatte den ganzen Tag ein Feuer an.',
         'Hier wurde alles erledigt. Man suchte Arbeit, verkaufte Schweine, verheiratete Kinder, hörte Geschichtenerzählern zu. Bei Streit setzten sich beide Seiten an einen Tisch, die Nachbarn hörten zu, und wer im Unrecht war, bezahlte den Tee für alle.',
-        'Das Heming-Teehaus gibt es seit den 1920er-Jahren. Damals trafen sich hier vor allem Lehrer. Zweimal im Jahr wurde das spannend, denn ihre Verträge liefen nur ein Semester. Wer eine Stelle suchte, kam zum Tee und wartete auf ein Angebot. Die Leute nannten das die Schlacht der sechs Monate.' ],
+        'Das Heming-Teehaus gibt es seit den 1920er-Jahren. Damals trafen sich hier vor allem Lehrer. Zweimal im Jahr wurde das spannend, denn ihre Verträge liefen nur ein Semester. Wer eine Stelle suchte, kam zum Tee und wartete auf ein Angebot. Die Leute nannten das die Schlacht des sechsten und des zwölften Monats.' ],
       schau: 'Achte auf die Kellner mit den Kannen. Gute Leute füllen eine Schale im Vorbeigehen, ohne einen Tropfen zu verschütten.',
       f: [['Teehäuser 1909', '454'], ['Heming', 'seit den 1920er-Jahren']], zeit: [['ereignis-tee', 'Das Buch vom Tee']] },
     { id: 'te-schale', n: 'Himmel, Mensch und Erde', hz: '盖碗茶', py: 'gàiwǎnchá', bild: ['te-gaiwan'], wo: 'Wenn deine Deckelschale vor dir steht.',
@@ -203,14 +203,14 @@ RF.ort({
     ['Geöffnet', 'Etwa 8 bis 18 Uhr, im Winterhalbjahr teils kürzer.'],
     ['Eintritt', '80 Yuan, vorher online mit Reisepass.'],
     ['Weg', 'Mit dem Schnellzug ab Chengdu in gut einer halben Stunde nach Dujiangyan oder Lidui Gongyuan.'],
-    ['Rundgang', 'Vom Lidui-Park am Flaschenhals entlang zum Fischmaul, über die Hängebrücke und hinauf zum Tempel der Zwei Könige.'],
+    ['Rundgang', 'Lass dich mit dem Taxi zum oberen Eingang am Qinyan-Turm bringen. Von dort geht es bergab: Tempel, Hängebrücke, Fischmaul, Flaschenhals. Kommst du mit dem Zug und zu Fuß, beginnst du unten im Lidui-Park. Dann geh die Stationen einfach rückwärts.'],
     ['Wasserfest', 'Rund um das Totenfest Anfang April wird die jährliche Öffnung des Wassers gefeiert.'],
     ['Verbinden', 'Der daoistische Berg Qingcheng liegt gleich nebenan. Beides an einem Tag ist möglich, aber eng.'] ] },
   stationen: [
     { id: 'dj-fischmaul', n: 'Das Fischmaul', hz: '鱼嘴', py: 'Yúzuǐ', bild: ['dj-ueberblick', 'dj-fischmaul'], wo: 'An der Spitze der Insel, wo sich der Fluss teilt.',
       t: [
         'Vor dir teilt sich ein Fluss, und das ist die ganze Sensation. Links und rechts strömt der {Min|岷江|Mínjiāng} an einer langen Insel vorbei. Ihre Spitze sieht aus wie das Maul eines Fischs. Dieses Bauwerk hat aus Sichuan die Kornkammer Chinas gemacht.',
-        'Um 256 v. Chr. kam ein neuer Gouverneur hierher, {Li Bing|李冰|Lǐ Bīng}. Der Fluss schoss jedes Frühjahr aus den Bergen und überschwemmte die Ebene. Danach fehlte im Sommer das Wasser. Einen Damm wollte er nicht bauen, denn die Boote der Armee sollten weiterfahren können. Also teilte er den Fluss.',
+        'Um 256 v. Chr. kam ein neuer Gouverneur hierher, {Li Bing|李冰|Lǐ Bīng}. Im Sommer schoss der Fluss aus den Bergen und überschwemmte die Ebene. Im Frühjahr, wenn die Felder Wasser brauchten, fehlte es. Einen Damm wollte er nicht bauen, denn die Boote der Armee sollten weiterfahren können. Also teilte er den Fluss.',
         'Der innere Arm ist tief und schmal, der äußere breit und flach. Bei Niedrigwasser fließt der größere Teil, ungefähr sechs Zehntel, in den tiefen inneren Arm und weiter auf die Felder. Bei Hochwasser kehrt sich das um. Dann rauscht das meiste durch den breiten äußeren Arm davon. Kein Tor, kein Motor, niemand muss etwas umstellen. Der Fluss regelt sich selbst.',
         'Gebaut wurde das mit Körben aus Bambus, zehn Meter lang und mit Steinen gefüllt. Solche Körbe geben nach, wenn das Wasser drückt, und brechen nicht. Heute besteht vieles aus Beton. Der Plan ist aber noch derselbe.' ],
       schau: 'Vergleich die Farbe des Wassers links und rechts und schau, auf welcher Seite mehr Kies liegt.',
@@ -219,7 +219,7 @@ RF.ort({
       t: [
         'Das Wasser presst sich durch eine Lücke im Fels, etwa zwanzig Meter breit. Früher war hier keine Lücke. Der Hügel, auf dem der kleine Tempel steht, war der Ausläufer eines Bergs, und der versperrte dem Wasser den Weg in die Ebene.',
         'Sprengstoff gab es nicht, und die Werkzeuge waren schwach. Li Bing ließ Holz auf dem Felsen aufschichten und anzünden. War der Stein glühend heiß, goss man kaltes Wasser darüber, und er platzte. Das wiederholte man, der Überlieferung nach acht Jahre lang. Die Lücke heißt {Baopingkou|宝瓶口|Bǎopíngkǒu}, Öffnung der kostbaren Flasche.',
-        'Wie bei einer Flasche passt nur eine bestimmte Menge hindurch. Kommt zu viel, staut sich das Wasser davor und läuft seitlich über eine niedrige Schwelle zurück in den äußeren Arm. Dabei entsteht ein Wirbel, der Sand und sogar große Steine mit hinausträgt. Diese Schwelle heißt fliegender Sand, und genau das macht sie.',
+        'Wie bei einer Flasche passt nur eine bestimmte Menge hindurch. Kommt zu viel, staut sich das Wasser davor und läuft seitlich über eine niedrige Schwelle zurück in den äußeren Arm. Die Schwelle heißt fliegender Sand, weil dabei auch Sand und Steine mit hinausfliegen.',
         'Trotzdem muss man jeden Winter nachhelfen. Früher legte man einen Arm trocken und schaufelte den Schlamm heraus. Li Bing soll eiserne Balken vergraben haben, damit jeder wusste, wie tief. Dahinter beginnt ein Netz aus Tausenden Kanälen, und jeder teilt sich wieder, bis das Wasser in einem Reisfeld ankommt.' ],
       schau: 'Such am Felsen die eingeritzten Markierungen. Mit ihnen las man schon früh den Wasserstand ab.',
       f: [['Breite', 'etwa 20 Meter'], ['Bauzeit', 'der Überlieferung nach 8 Jahre']], zeit: [['ereignis-dujiangyan', 'Dujiangyan'], ['ereignis-yu', 'Yu bändigt die Flut']] },
@@ -227,7 +227,7 @@ RF.ort({
       t: [
         'Es gibt nicht viele Tempel für Wasserbauingenieure. Dieser ehrt {Li Bing|李冰|Lǐ Bīng} und seinen Sohn {Erlang|二郎|Èrláng}. Den Sohn hat vermutlich die Legende erfunden. Er soll einen Drachen besiegt und unten im Wasser angekettet haben, und seitdem war Ruhe.',
         'An den Wänden stehen die Betriebsregeln, eingemeißelt in Stein. Die wichtigste hat nur sechs Schriftzeichen: Grab das Flussbett tief, bau die Schwelle niedrig. Das heißt: Räum lieber jedes Jahr den Schlamm weg, statt immer höhere Mauern zu bauen. Der große Drei-Schluchten-Damm am Jangtse folgt genau der entgegengesetzten Idee.',
-        '1974 zog man aus dem Fluss eine Steinfigur, fast drei Meter hoch. Auf den Ärmeln steht, dass sie Li Bing zeigt und im Jahr 168 aufgestellt wurde. Sie diente auch als Pegel. Das Wasser sollte nie unter die Füße sinken und nie über die Schultern steigen.',
+        '1974 zog man aus dem Fluss eine Steinfigur, fast drei Meter hoch. Auf den Ärmeln steht, dass sie Li Bing zeigt und im Jahr 168 aufgestellt wurde. Du triffst sie unten im kleinen Tempel am Flaschenhals.',
         'Am 12. Mai 2008 bebte hier die Erde. Rund 87.000 Menschen in Sichuan starben oder blieben vermisst, viele davon Kinder in eingestürzten Schulen. Auch in der Stadt Dujiangyan war es schlimm, und der Tempel stürzte zu großen Teilen ein. Man baute ihn mit alten Balken wieder auf. Das Fischmaul bekam nur Risse. Das Wasser floss weiter.' ],
       schau: 'Geh über die Anlan-Brücke, wenn du sicher auf den Beinen bist. Sie schwankt spürbar, und von der Mitte siehst du die ganze Anlage.',
       f: [['Regel', 'Bett tief, Schwelle niedrig'], ['Li-Bing-Figur', 'aus dem Jahr 168']], zeit: [['ereignis-dujiangyan', 'Dujiangyan'], ['ereignis-dreischluchten', 'Der Drei-Schluchten-Damm']] },

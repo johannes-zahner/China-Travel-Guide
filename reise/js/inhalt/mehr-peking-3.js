@@ -1,12 +1,12 @@
 /* Weitere Stationen: Hutongs, Große Mauer und als eigener Ort der Mauerabschnitt Mutianyu. */
-RF.mehr('hutongs', ['hu-ueberblick', 'hu-trommelturm', 'hu-yandai', 'hu-shichahai', 'hu-tauben', 'hu-qingling', 'hu-gong', 'hu-meilanfang', 'hu-essen', 'hu-hofhaus', 'hu-nanluoguxiang', 'hu-juer'], [
+RF.mehr('hutongs', ['hu-ueberblick', 'hu-nanluoguxiang', 'hu-juer', 'hu-hofhaus', 'hu-trommelturm', 'hu-yandai', 'hu-shichahai', 'hu-tauben', 'hu-qingling', 'hu-gong', 'hu-meilanfang', 'hu-essen'], [
   { id: 'hu-yandai', n: 'Die Pfeifengasse', hz: '烟袋斜街', py: 'Yāndài Xiéjiē', bild: ['hu-yandai'], ep: 'yuan qing', wo: 'In der schrägen Gasse zwischen Trommelturm und Silberbarrenbrücke.',
     t: [
       'Fast alle Gassen Pekings laufen brav nach Himmelsrichtung. Diese hier geht schräg. Sie ist gut zweihundertdreißig Meter lang und folgt dem Weg, den die Leute ohnehin nahmen: vom Trommelturm auf kürzestem Weg zum Wasser. In der Mongolenzeit hieß sie nach dem Amt, das hier den Fischfang auf den Seen beaufsichtigte.',
       'Ihren heutigen Namen, {Yandai Xiejie|烟袋斜街|Yāndài Xiéjiē}, also Schräge Pfeifengasse, bekam sie in der Qing-Zeit. Damals rauchte halb Peking, vor allem die Mandschu, Männer wie Frauen. Ihre Pfeifen hatten lange dünne Rohre und winzige Köpfe. Je länger das Rohr, desto vornehmer, denn dann brauchte man jemanden, der einem Feuer gab.',
       'Hier saß ein Pfeifenladen neben dem anderen. Einer hängte statt eines Schildes eine hölzerne Pfeife von anderthalb Metern über die Tür. Ein anderer durfte die Wasserpfeife der Kaiserinwitwe Cixi reinigen und erwähnte das vermutlich in jedem zweiten Satz. Wenn du genau hinschaust, hat sogar die Gasse selbst die Form einer Pfeife. Der lange gerade Teil ist das Rohr, und am Ende knickt sie ab wie der Kopf.',
       'Nach dem Ende des Kaiserreichs wurden die Käufer arm. Statt Pfeifen gab es nun Antiquitäten, oft aus dem Besitz der Familien, die früher Pfeifen gekauft hatten.',
-      'Heute verkauft man Andenken, Seidenkissen und Joghurt im Tontopf. Mitten in der Gasse steht ein kleiner daoistischer Tempel aus der Ming-Zeit, {Guangfuguan|广福观|Guǎngfúguàn}. Viele Leute laufen daran vorbei. Mach du es besser.',
+      'Heute verkauft man Andenken, Seidenkissen und Joghurt im Tontopf. Mitten in der Gasse steht ein kleiner daoistischer Tempel aus der Ming-Zeit, {Guangfuguan|广福观|Guǎngfúguàn}. Geh ruhig hinein.',
     ],
     schau: 'Kauf dir einen Joghurt im Tongefäß. Man trinkt ihn mit dem Strohhalm und gibt den Topf danach zurück.',
     f: [['Länge', '232 Meter'], ['Name', 'nach den Pfeifenläden der Qing-Zeit'], ['Früher', 'Amt für den Fischfang']],
@@ -35,7 +35,7 @@ RF.mehr('hutongs', ['hu-ueberblick', 'hu-trommelturm', 'hu-yandai', 'hu-shichaha
     zeit: [['ereignis-republik', 'Die Republik'], ['ereignis-taiwan49', 'Taiwan 1949'], ['ereignis-gruendung', 'Die Gründung der Volksrepublik']] },
   { id: 'hu-gong', n: 'Im Haus des Glücks', hz: '恭王府', py: 'Gōng wángfǔ', bild: ['hu-gong', 'hu-gong-garten'], ep: 'qing vr', wo: 'In der Residenz des Prinzen Gong, westlich der Seen.',
     t: [
-      'Der Erste, dem dieses Haus gehörte, war Heshen, und sein Ende kennst du vielleicht schon von der Station am See. Hier siehst du, wofür er das Geld ausgab.',
+      'Der Erste, dem dieses Haus gehörte, war Heshen, der reichste und wohl auch der bestechlichste Minister seiner Zeit. Hier siehst du, wofür er das Geld ausgab.',
       'Die Anlage ist so groß wie mehrere Fußballfelder. Ganz hinten zieht sich ein zweistöckiges Haus quer über das Grundstück, hundertsechzig Meter lang. Man erzählt, Heshen habe es mit Schätzen gefüllt. Jedes Fenster auf der Rückseite hat eine andere Form, eines wie ein Fächer, eines wie ein Pfirsich. Angeblich wusste er so auch nachts, hinter welchem Fenster die Perlen lagen und hinter welchem das Gold.',
       'Im Garten warten die Besucher vor einer kleinen Höhle. Drinnen steht eine Steintafel mit einem einzigen Zeichen: {Fu|福|fú}, Glück. Kaiser Kangxi hat es selbst geschrieben, zum Geburtstag seiner Großmutter. Kenner finden darin auch die Zeichen für Kinder, Felder, Talent und langes Leben versteckt. Wer es berührt, nimmt etwas davon mit. Es liegt inzwischen hinter Glas, aber die Leute berühren eben das Glas.',
       'Später wohnte hier {Prinz Gong|恭亲王|Gōng qīnwáng}. 1860, als der Kaiser vor den Truppen Englands und Frankreichs geflohen war, musste er mit siebenundzwanzig den Frieden unterschreiben. Er lernte daraus, dass China Fremdsprachen, Fabriken und ein Außenministerium brauchte.',
@@ -71,11 +71,11 @@ RF.mehr('hutongs', ['hu-ueberblick', 'hu-trommelturm', 'hu-yandai', 'hu-shichaha
       'Weiße Wände, graue Ziegeldächer, Bäume in den Höfen, aber drei Stockwerke hoch. Hier stimmt etwas nicht mit dem Hutong. Oder es stimmt endlich.',
       'In den 1980er-Jahren stand die Altstadt vor einer hässlichen Wahl. Die alten Höfe waren baufällig und überfüllt. In diesem hier teilten sich vierundvierzig Familien einen Wasserhahn, und nach starkem Regen stand das Wasser in den Zimmern. Man konnte alles abreißen und Hochhäuser bauen. Oder man ließ es, wie es war, und nannte die Armut Tradition.',
       'Der Architekt {Wu Liangyong|吴良镛|Wú Liángyōng} wollte beides nicht. Er war ein Mitarbeiter jenes Liang Sicheng, der vergeblich um die Stadtmauer gekämpft hatte. Wu sagte, eine alte Stadt sei wie ein Lebewesen. Man müsse sie flicken wie ein Kleid, nicht austauschen. Also entwarf er Häuser, die sich wieder um Höfe legen. Jede Wohnung bekam Küche und Bad. Alte Bäume blieben stehen, und der Weg vom einen Hof in den nächsten ist verwinkelt wie früher.',
-      '1992 bekam das Projekt einen Preis der Architekten Asiens, 1993 einen der Vereinten Nationen. Fachleute kamen von überall her, um es sich anzusehen.',
+      '1992 bekam das Projekt einen Preis der Architekten Asiens, 1993 den World Habitat Award, einen der wichtigsten Preise für Wohnungsbau. Fachleute kamen von überall her, um es sich anzusehen.',
       'Ein Ende gut, alles gut wurde es trotzdem nicht ganz. Nur ein Teil der früheren Bewohner konnte sich den Kauf leisten. Und gebaut wurde nach diesem Vorbild in Peking kaum noch. Hochhäuser brachten mehr Geld. So blieb die Gasse, was sie heute ist: eine sehr gute Idee, durch die man in zehn Minuten hindurchspaziert ist.',
     ],
     schau: 'Vergleich die Dachkanten der neuen Häuser mit denen der alten Höfe nebenan. Der Architekt hat ihre Linien aufgenommen.',
-    f: [['Gebaut', 'ab 1989'], ['Architekt', 'Wu Liangyong'], ['Auszeichnung', 'Preis der Vereinten Nationen 1993']],
+    f: [['Gebaut', 'ab 1989'], ['Architekt', 'Wu Liangyong'], ['Auszeichnung', 'World Habitat Award 1993']],
     zeit: [['ereignis-reform', 'Reform und Öffnung'], ['ereignis-olympia', 'Olympia 2008']] },
 ]);
 RF.mehr('grosse-mauer', ['gm-ueberblick', 'gm-turm', 'gm-bau', 'gm-badaling', 'gm-juyongguan', 'gm-jiankou', 'gm-mutianyu', 'gm-simatai', 'gm-jinshanling'], [
@@ -107,10 +107,11 @@ RF.ort({
   k: 'Der Rundgang für deinen Tag auf der Mauer: von der Talstation bis zum letzten offenen Turm und wieder hinunter.',
   dauer: '3–4 Stunden',
   praktisch: { stand: '31. Dezember 2026', quelle: ['Eigene Zusammenstellung, vor der Fahrt prüfen', 'https://de.wikipedia.org/wiki/Mutianyu'], z: [
-    ['Wann dieser Rundgang passt', 'Wenn ihr euch für Mutianyu entscheidet. Die Übersicht aller Abschnitte steht unter „Große Mauer“.'],
+    ['Wann dieser Rundgang passt', 'Wenn du dich für Mutianyu entscheidest. Die Übersicht aller Abschnitte steht unter „Große Mauer“.'],
     ['Hinauf', 'Seilbahn zu Turm 14 oder Sessellift zu Turm 6. Es sind zwei verschiedene Betreiber, die Karten gelten nur für die jeweilige Bahn.'],
     ['Mein Weg', 'Seilbahn hinauf, zu Turm 20 und zurück, dann bergab bis Turm 6, zuletzt mit der Rodelbahn ins Tal. Dafür brauchst du zwei Karten.'],
     ['Preise', 'Zuletzt: Eintritt 40 Yuan, Pendelbus 15 Yuan, Seilbahn 100 Yuan einfach. Bis 15. März ab 8 Uhr geöffnet, danach ab 7:30 Uhr.'],
+    ['Weg', 'Am einfachsten mit einem Wagen für den ganzen Tag, je nach Verkehr anderthalb bis zwei Stunden. Vereinbar die Rückfahrt gleich mit. Billiger ist der Bus 916 (快) ab Dongzhimen bis Huairou und dort weiter mit H23 oder H24. Rechne dafür mit zweieinhalb bis drei Stunden und prüf die Linien am Vortag in einer Karten-App.'],
     ['Früh da sein', 'Die ersten zwei Stunden sind die schönsten. Ab elf Uhr kommen die Reisebusse.'],
     ['Oben', 'Kaum Schatten, kein Lokal, nur einzelne Verkäufer. Wasser und etwas Süßes mitnehmen. Toiletten gibt es unten.'],
   ] },
@@ -143,7 +144,7 @@ RF.ort({
         'Solche Parolen entstanden Ende der 1960er-Jahre in ganz China. Soldaten, Schüler und Bauern schleppten Steine auf die Berge und strichen sie weiß. Es ging darum, Treue zu zeigen, und zwar möglichst groß. Wer nicht mitmachte, fiel auf. Und auffallen wollte damals niemand.',
         'Der Mauer selbst ging es in dieser Zeit schlecht. Sie galt als Werk der Kaiser, also als Werk der Unterdrücker. Vielerorts holte man sich Ziegel für Ställe, Straßen und Kasernen. An einigen Stellen sprengte man sogar. Nicht weit von hier wurde ein Stück für den Bau eines Staudamms abgetragen.',
         'Die Wende kam 1984. Deng Xiaoping schrieb einen Satz, der seither auf Tafeln und T-Shirts steht: Liebt unser China, baut unsere Mauer wieder auf. Plötzlich spendeten Schulklassen ihr Taschengeld. Aus dem Symbol der Tyrannei wurde ein Symbol der Nation, und das innerhalb von zwanzig Jahren.',
-        'So stehst du hier zwischen zwei Botschaften. Unter deinen Füßen eine Mauer, die sagt: Bleibt draußen. Gegenüber ein Hang, der sagt: Macht mit. Die Steine sind dieselben.',
+        'So stehst du hier zwischen zwei Botschaften. Unter deinen Füßen eine Mauer, die sagt: Bleibt draußen. Gegenüber ein Hang, der sagt: Macht mit.',
       ],
       schau: 'Achte auf den Übergang von glatten neuen zu abgetretenen alten Stufen. So erkennst du, was in den 1980er-Jahren ergänzt wurde.',
       f: [['Die Schriftzeichen', 'aus der Zeit der Kulturrevolution'], ['Dengs Aufruf', '1984'], ['Restauriert', 'ab 1983']],

@@ -7,6 +7,7 @@ RF.ort({
     ['Eintritt', '20 Yuan bis 31. März, danach mehr. Der Turm des Buddhistischen Wohlgeruchs kostet 10 Yuan extra, der Theaterhof 5 Yuan.'],
     ['Buchen', 'Vorab online mit Reisepass, möglichst ein paar Tage vorher.'],
     ['Weg', 'U-Bahn-Linie 4, Station Beigongmen (Nordtor). Oder zum Osttor, dort beginnt dieser Rundgang.'],
+    ['Weniger Zeit?', 'In drei Stunden schaffst du die Stationen 1 bis 9. Danach vom Turm hinunter und am See zurück zum Osttor.'],
     ['Tipp', 'Im März ist es am See windig und kühl. Ende des Monats blühen am Westdamm die ersten Pfirsichbäume.'] ] },
   stationen: [
     { id: 'sp-ueberblick', n: 'Zweimal zerstört, zweimal aufgebaut', hz: '颐和园', py: 'Yíhéyuán', bild: ['sp-huegel'], x: 86, y: 30, wo: 'Am Osttor.',
@@ -43,7 +44,7 @@ RF.ort({
         'Cixi ließ sich übrigens hinauftragen.' ],
       schau: 'Such am Horizont die Pagode auf dem Jadequellenberg. Sie steht mehrere Kilometer entfernt und gehört doch zum Bild.',
       f: [['Höhe', '41 Meter'], ['Kunstgriff', 'geliehene Landschaft']], zeit: [['ereignis-buddhismus', 'Der Buddhismus kommt nach China']] },
-    { id: 'sp-marmorboot', n: 'Das Marmorboot', hz: '石舫', py: 'Shífǎng', bild: ['sp-marmorboot'], x: 31, y: 27, wo: 'Am westlichen Ende des Langen Korridors.',
+    { id: 'sp-marmorboot', n: 'Das Marmorboot', hz: '石舫', py: 'Shífǎng', bild: ['sp-marmorboot'], x: 31, y: 27, wo: 'Am westlichen Ende des Langen Korridors. Vom Nordtor gehst du am Kanal entlang nach Westen und um den Hügel herum.',
       t: [
         'Ein Schiff, das nicht schwimmen kann, in einem Garten, der eine Flotte gekostet haben soll. Kein Ort in Peking ist so voller Ironie.',
         'Der steinerne Rumpf stammt aus der Zeit Qianlongs. Dahinter steckt ein alter Satz: Das Wasser trägt das Boot, und das Wasser kann es auch umwerfen. Das Boot ist der Herrscher, das Wasser ist das Volk. Ein Boot aus Stein kippt nicht. So sicher fühlte sich Qianlong.',
@@ -52,9 +53,9 @@ RF.ort({
         'Dass die Marine allein wegen dieses Bootes verlor, stimmt so nicht. Aber als Bild ist es unschlagbar.' ],
       schau: 'Schau dir die Schaufelräder an der Seite an. Auch sie sind aus Stein.',
       f: [['Länge', '36 Meter'], ['Rumpf', '1755'], ['Aufbau', '1893']], zeit: [['ereignis-japan95', 'Die Niederlage gegen Japan'], ['ereignis-selbst', 'Die Selbststärkung']] },
-    { id: 'sp-bruecke', n: 'Siebzehn-Bogen-Brücke', hz: '十七孔桥', py: 'Shíqīkǒng Qiáo', bild: ['sp-bruecke'], x: 68, y: 66, wo: 'Am Ostufer nach Süden, etwa zwanzig Minuten vom Osttor.',
+    { id: 'sp-bruecke', n: 'Siebzehn-Bogen-Brücke', hz: '十七孔桥', py: 'Shíqīkǒng Qiáo', bild: ['sp-bruecke'], x: 68, y: 66, wo: 'Am Ostufer. Vom Südende des Damms gehst du am Ufer weiter, vom Osttor sind es etwa zwanzig Minuten nach Süden.',
       t: [
-        'Die Brücke spannt sich wie ein Regenbogen zur Insel hinüber, hundertfünfzig Meter lang. Zähl die Bögen: Von beiden Seiten ist der größte der neunte. Neun ist die Zahl des Kaisers, du kennst sie schon vom Himmelsaltar.',
+        'Die Brücke spannt sich wie ein Regenbogen zur Insel hinüber, hundertfünfzig Meter lang. Zähl die Bögen: Von beiden Seiten ist der größte der neunte. Neun ist die Zahl des Kaisers. Am Himmelsaltar lässt sich sogar die Zahl der Steinplatten durch neun teilen.',
         'Auf den Pfosten sitzen über fünfhundert kleine Löwen, und jeder sieht anders aus. Manche kratzen sich, manche tragen Junge, manche schauen dir direkt ins Gesicht.',
         'Am Ufer neben der Brücke liegt ein Ochse aus Bronze, fast lebensgroß. Er schaut aufs Wasser, seit 1755. Nach einer alten Vorstellung beherrscht der Ochse die Fluten. Er sollte den See beruhigen und die Stadt vor Hochwasser schützen. Das war durchaus praktisch gemeint: Der See lag höher als große Teile Pekings, und am Tier konnte man angeblich sehen, wie hoch das Wasser stand.',
         'Rund um die Wintersonnenwende passiert hier etwas Besonderes. Dann scheint die tiefe Abendsonne genau durch alle siebzehn Bögen und färbt sie von innen golden. Hunderte Fotografen warten darauf in der Kälte. Im März hast du dieses Licht nicht, dafür Platz am Geländer. Und wenn abends die Sonne hinter den Westbergen verschwindet, ist es auch so schön genug.' ],

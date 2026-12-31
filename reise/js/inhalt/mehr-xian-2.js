@@ -28,7 +28,7 @@ RF.mehr('muslimisches-viertel', ['mv-ueberblick', 'mv-hof', 'mv-suesses', 'mv-mo
       'Als Erstes hörst du es. Zwei Männer schlagen abwechselnd mit schweren Holzhämmern auf einen Klumpen aus Zucker und Nüssen, im Takt und haarscharf an den Fingern vorbei. So entsteht Erdnusskrokant, dünn und mürbe. Es wäre auch leiser gegangen, aber dann wärst du nicht stehen geblieben.',
       'Dann der {Spiegelkuchen|镜糕|jìnggāo}. In winzigen Holzformen wird Klebreismehl gedämpft, auf einen Stab gesteckt und in Rosenzucker gewälzt. Man isst ihn heiß im Gehen. Und die Haufen dunkler Sirup und Bohnen im Topf heißen {Zenggao|甑糕|zènggāo}, Klebreis mit Datteln, stundenlang gegart. Den gibt es morgens, und mittags ist er weg.',
       'Vieles auf den Tischen ist weit gereist. Der Granatapfel kam über die Seidenstraße, ebenso Walnuss, Sesam, Gurke, Koriander und Traube. Die Chinesen schrieben das alles gern dem Gesandten {Zhang Qian|张骞|Zhāng Qiān} zu, so als hätte ein einziger Mann einen ganzen Gemüseladen nach Hause getragen. Tatsächlich waren es viele namenlose Händler über viele Jahrhunderte.',
-      'Beim Schlendern merkst du es bald. Die Metzger hängen ihre Lämmer in die Gasse, Schulkinder kaufen sich ein Fladenbrot, Großmütter prüfen Datteln mit den Fingern. Das hier ist kein Freilichtmuseum. Es ist ein Mittwoch.',
+      'Beim Schlendern merkst du es bald. Die Metzger hängen ihre Lämmer in die Gasse, Schulkinder kaufen sich ein Fladenbrot, Großmütter prüfen Datteln mit den Fingern. Das hier ist kein Freilichtmuseum, hier kaufen die Leute fürs Abendessen ein.',
     ],
     schau: 'Achte auf die frisch gepressten Granatäpfel. Die Früchte aus Lintong, gleich bei der Terrakotta-Armee, gelten als die besten Chinas. Im März stammen sie aus dem Lager.',
     f: [['Probieren', 'Spiegelkuchen, Erdnusskrokant, Zenggao'], ['Beste Zeit für Zenggao', 'morgens'], ['Aus dem Westen', 'Granatapfel, Walnuss, Sesam, Traube']],
@@ -56,13 +56,13 @@ RF.mehr('muslimisches-viertel', ['mv-ueberblick', 'mv-hof', 'mv-suesses', 'mv-mo
     f: [['Gegründet', '1387, hier seit 1433'], ['Große Halle', 'von 1723'], ['Zuständig für', 'die Toten der Stadt']],
     zeit: [['ereignis-gaixia', 'Liu Bang besiegt Xiang Yu'], ['ereignis-krieg37', 'Der Krieg gegen Japan'], ['epoche-ming', 'Die Ming']] },
 ]);
-RF.mehr('stadtmauer-xian', ['sx-tor', 'sx-rad', 'sx-shuyuan', 'sx-stelen', 'sx-ecke', 'sx-westtor', 'sx-lama', 'sx-osttor', 'sx-1936'], [
-  { id: 'sx-shuyuan', n: 'Die Straße der Pinsel', hz: '书院门', py: 'Shūyuàn mén', bild: ['sx-shuyuan'], ep: 'ming qing vr', wo: 'Innen an der Mauer, vom Südtor nach Osten in Richtung Stelenwald.',
+RF.mehr('stadtmauer-xian', ['sx-tor', 'sx-rad', 'sx-ecke', 'sx-westtor', 'sx-lama', 'sx-osttor', 'sx-1936', 'sx-shuyuan', 'sx-stelen'], [
+  { id: 'sx-shuyuan', n: 'Die Straße der Pinsel', hz: '书院门', py: 'Shūyuàn mén', bild: ['sx-shuyuan'], ep: 'ming qing vr', wo: 'Unten in der Stadt, innen an der Mauer: vom Südtor nach Osten. Von hier ist es nicht weit zum Stelenwald.',
     t: [
       'Hinter dem Südtor beginnt eine Straße, in der alles nach Tusche riecht. Pinsel so dünn wie eine Wimper und so dick wie ein Besen, Reibsteine, Siegel, Fächer. Alte Herren sitzen vor ihren Läden und schreiben, und man darf zuschauen.',
       '{Shuyuanmen|书院门|Shūyuàn mén} heißt Tor der Akademie. Gegründet wurde die Schule von {Feng Congwu|冯从吾|Féng Cóngwú}, einem Beamten mit gefährlich geradem Rückgrat. Er schrieb Kaiser {Wanli|万历|Wànlì} eine Eingabe, in der stand: Majestät trinken jeden Tag, und danach werden Diener totgeschlagen. Der Kaiser wollte ihn öffentlich verprügeln lassen. Nur weil gerade die Kaiserinmutter Geburtstag hatte, kam er davon.',
       'Feng ging nach Hause und unterrichtete. Es kamen so viele Zuhörer, dass man ihm 1609 eine Akademie baute, die {Guanzhong-Akademie|关中书院|Guānzhōng shūyuàn}. Sie wurde die wichtigste Schule des Nordwestens. Am Ende seines Lebens ließ ein mächtiger Hofeunuch sie zerstören, und Feng starb vor Gram. Später baute man sie wieder auf. Heute lernen dort angehende Lehrer.',
-      'Die Straße selbst ist neuer, als sie tut. 1990 riss man die alten Häuser ab und baute altmodische hin. Ein kleiner Trost ist die Pagode am westlichen Eingang. Sie stammt noch aus der Tang-Zeit.',
+      'Die Straße selbst ist neuer, als sie tut. 1990 riss man die alten Häuser ab und baute altmodische hin. Ein kleiner Trost ist die Pagode am westlichen Eingang. Ihre Vorgängerin stand in der Tang-Zeit an einer anderen Stelle der Stadt. Diese hier bauten die Ming 1451.',
       'Wenn du etwas mitnehmen willst, lass dir einen Namensstempel schneiden. Der Steinschneider sucht dir passende Zeichen für deinen Namen, und in einer halben Stunde gibt es dich auf Chinesisch. Frag vorher, was die Zeichen bedeuten.',
     ],
     schau: 'Beobachte einen Kalligrafen und achte auf seinen Atem. Einen langen Strich zieht er in einem Zug, ohne Luft zu holen.',
@@ -72,7 +72,7 @@ RF.mehr('stadtmauer-xian', ['sx-tor', 'sx-rad', 'sx-shuyuan', 'sx-stelen', 'sx-e
     t: [
       'Halt hier kurz an. Drei Ecken dieser Mauer sind eckig, wie es sich gehört. Diese eine ist rund. Warum?',
       'Darüber streitet die Stadt seit Generationen. Die Romantiker sagen: Es ist ein Zeichen des Respekts. Hier wohnte ein Weiser, oder hier lebten Ausländer aus dem Westen, und man wollte ihnen keine spitze Kante zeigen. Andere erzählen von Baumeistern, die sich beim Kaiser entschuldigten, weil nur der Himmel vollkommen sei. Und in jeder Stadtführung hörst du eine neue Fassung.',
-      'Die Archäologen haben eine langweiligere Antwort, und sie ist die schönere. Als die Ming ab 1370 bauten, nahmen sie, was schon da stand. An dieser Stelle verlief die Mauer der alten Palaststadt, die im Kern noch aus der Tang-Zeit stammte. Bei einem Umbau unter den Mongolen hatte sie runde Ecken bekommen. Im Osten und Norden erweiterten die Ming die Stadt und bauten neue, eckige Ecken. Hier ließen sie die alte einfach stehen.',
+      'Die Archäologen haben eine langweiligere Antwort, und sie ist die schönere. Als die Ming ab 1370 bauten, nahmen sie, was schon da stand. An dieser Stelle verlief die Mauer der alten Kaiserstadt, die im Kern noch aus der Tang-Zeit stammte. Bei einem Umbau unter den Mongolen hatte sie runde Ecken bekommen. Im Osten und Norden erweiterten die Ming die Stadt und bauten neue, eckige Ecken. Hier ließen sie die alte einfach stehen.',
       'Du stehst also auf dem einzigen Winkel, an dem man noch sieht, wie die Stadt vor den Ming aussah. Eine Mauer erinnert sich an ihre Vorgängerin.',
       'Von hier hast du außerdem einen guten Blick in zwei Richtungen. Nach Osten läuft die Südmauer schnurgerade auf das Südtor zu, nach Norden die Westmauer zum Tor, durch das die Karawanen zogen. Wer rundherum fährt, hat an dieser Stelle die ruhigste Strecke. Die meisten Leihräder drehen schon nach dem ersten Kilometer wieder um.',
     ],
@@ -90,7 +90,7 @@ RF.mehr('stadtmauer-xian', ['sx-tor', 'sx-rad', 'sx-shuyuan', 'sx-stelen', 'sx-e
     schau: 'Schau bei Sonnenuntergang durch die Schießscharten nach Westen. Dann liegt die Straße genau im Gegenlicht.',
     f: [['Name', 'Tor des sicheren Friedens'], ['Heutiges Tor', 'aus der Ming-Zeit'], ['Weidenzweig', 'Zeichen des Abschieds']],
     zeit: [['ereignis-zhangqian', 'Die Seidenstraße'], ['ereignis-dunhuang', 'Die Höhlen von Dunhuang'], ['ereignis-libai', 'Dichter der Tang']] },
-  { id: 'sx-lama', n: 'Die Butterlampen im Nordwesten', hz: '广仁寺', py: 'Guǎngrén sì', bild: ['sx-lama'], ep: 'tang qing', wo: 'In der Nordwestecke, direkt innen an der Mauer.',
+  { id: 'sx-lama', n: 'Die Butterlampen im Nordwesten', hz: '广仁寺', py: 'Guǎngrén sì', bild: ['sx-lama'], ep: 'tang qing', wo: 'Unten in der Stadt, in der Nordwestecke direkt innen an der Mauer.',
     t: [
       'In den stillsten Winkel der Altstadt verirrt sich kaum eine Reisegruppe. Dabei steht dort der einzige tibetische Tempel der ganzen Provinz, in dem noch Mönche leben.',
       'Kaiser {Kangxi|康熙|Kāngxī} ließ das {Kloster der Weiten Güte|广仁寺|Guǎngrén sì} ab 1703 bauen, als er durch den Westen reiste. Es war eine Herberge mit Hintergedanken. Hohe Lamas aus Tibet und Qinghai kamen auf dem Weg nach Peking hier vorbei, manchmal mit Hunderten Begleitern. Sie sollten sich willkommen fühlen und merken, wer der Gastgeber war.',
@@ -107,12 +107,12 @@ RF.mehr('stadtmauer-xian', ['sx-tor', 'sx-rad', 'sx-shuyuan', 'sx-stelen', 'sx-e
       'Er stammte aus dem armen Norden dieser Provinz. In jenen Jahren wurde es kälter, die Ernten fielen aus, Heuschrecken fraßen den Rest. Der Staat musste sparen und schloss Poststationen. Damit verlor Li seine Arbeit. Man könnte sagen, die Ming-Dynastie stürzte über eine Entlassung.',
       'Sein Versprechen an die Bauern war kurz: keine Steuern, wenn der König Li kommt. Als er die Stadt eingenommen hatte, blickte er der Legende nach zu der Tafel über dem Tor hinauf. {Changle|长乐|Chánglè} steht da, ewige Freude. Ein Begleiter spottete: Wenn der Kaiser sich ewig freut, freut sich das Volk eben nicht. Daraufhin sollen die Soldaten das Tor angezündet haben.',
       'Li machte Xi’an zu seiner Hauptstadt und zog im Frühjahr weiter nach Peking. Dort erhängte sich der letzte Ming-Kaiser an einem Baum. Li saß zweiundvierzig Tage in der Verbotenen Stadt. Dann kamen die Mandschu, und er floh auf demselben Weg zurück, den er gekommen war.',
-      'Fast dreihundert Jahre später saß in den Torbauten eine Schule für Offiziere. Ihr Chef war ein junger General aus der Mandschurei, der eigentlich Rebellen bekämpfen sollte und es sich dann anders überlegte. Seine Geschichte hörst du an der nächsten Station. Das Tor hat offenbar einen schlechten Einfluss.',
+      'Fast dreihundert Jahre später saß in den Torbauten eine Schule für Offiziere. Ihr Chef war ein junger General aus der Mandschurei, der eigentlich Rebellen bekämpfen sollte und es sich dann anders überlegte. Seine Geschichte hörst du an der nächsten Station.',
     ],
     schau: 'Vergleich den schweren Torturm innen mit dem Pfeilturm davor. Der vordere hat lauter kleine Fenster zum Schießen.',
     f: [['Name', 'Tor der ewigen Freude'], ['Li Zicheng', 'nahm die Stadt 1643 ein'], ['In Peking', 'hielt er sich 42 Tage']],
     zeit: [['ereignis-mingfall', 'Das Jahr 1644'], ['ereignis-xian1936', 'Der Zwischenfall von Xi’an']] },
-  { id: 'sx-1936', n: 'Eine Entführung ändert den Krieg', hz: '张学良公馆', py: 'Zhāng Xuéliáng gōngguǎn', bild: ['sx-1936', 'sx-zhang'], ep: 'republik', wo: 'In der Residenz von Zhang Xueliang, Jianguo Lu 69, innerhalb der Mauer im Südosten. Etwa 9 bis 17 Uhr.',
+  { id: 'sx-1936', n: 'Eine Entführung ändert den Krieg', hz: '张学良公馆', py: 'Zhāng Xuéliáng gōngguǎn', bild: ['sx-1936', 'sx-zhang'], ep: 'republik', wo: 'Unten in der Stadt, in der Residenz von Zhang Xueliang, Jianguo Lu 69 im Südosten. Etwa 9 bis 17 Uhr.',
     t: [
       'Drei westliche Villen in einem Garten. In einer davon entschied sich im Dezember 1936, wie das moderne China aussehen würde.',
       'Hier wohnte {Zhang Xueliang|张学良|Zhāng Xuéliáng}, der Junge Marschall, fünfunddreißig Jahre alt, Pilot, Tänzer und früher morphiumsüchtig. Die Japaner hatten seinen Vater ermordet und ihm seine Heimat genommen, die Mandschurei. Er wollte gegen sie kämpfen. Sein Chef {Chiang Kai-shek|蒋介石|Jiǎng Jièshí} befahl ihm, stattdessen die Kommunisten zu jagen.',
@@ -124,14 +124,14 @@ RF.mehr('stadtmauer-xian', ['sx-tor', 'sx-rad', 'sx-shuyuan', 'sx-stelen', 'sx-e
     f: [['Entführung', '12. bis 25. Dezember 1936'], ['Folge', 'gemeinsamer Kampf gegen Japan'], ['Zhang Xueliang', '1901 bis 2001']],
     zeit: [['ereignis-xian1936', 'Der Zwischenfall von Xi’an'], ['ereignis-mandschurei', 'Der Überfall auf die Mandschurei'], ['ereignis-langermarsch', 'Der Lange Marsch']] },
 ]);
-RF.mehr('wildganspagode', ['wp-xuanzang', 'wp-tempel', 'wp-stelen', 'wp-turm', 'wp-sanzang', 'wp-klein', 'wp-lichter', 'wp-qujiang', 'wp-qinglong'], [
+RF.mehr('wildganspagode', ['wp-xuanzang', 'wp-tempel', 'wp-stelen', 'wp-turm', 'wp-sanzang', 'wp-lichter', 'wp-qujiang', 'wp-qinglong', 'wp-klein'], [
   { id: 'wp-tempel', n: 'Ein Tempel für die Mutter', hz: '大慈恩寺', py: 'Dà Cí’ēn sì', bild: ['wp-tempel'], ep: 'tang', wo: 'Hinter dem Südeingang, zwischen Glockenturm und Trommelturm.',
     t: [
       'Die meisten sehen nur die Pagode und laufen geradeaus auf sie zu. Dabei stehst du schon mitten in der eigentlichen Geschichte. Der Turm gehört zu einem Tempel, und der Tempel gehört zu einem Sohn, der seine Mutter vermisste.',
       '648 war {Li Zhi|李治|Lǐ Zhì} noch Kronprinz. Seine Mutter war gestorben, als er acht war. Er ließ ihr zu Ehren ein Kloster bauen und nannte es {Tempel der Großen Mutterliebe|大慈恩寺|Dà Cí’ēn sì}. Man erzählt, er habe es so ausgerichtet, dass er vom Palast aus herüberschauen konnte. Morgens und abends verneigte er sich in diese Richtung.',
       'Es war eines der größten Klöster der Hauptstadt, mit rund eintausendneunhundert Räumen in über einem Dutzend Höfen. Berühmte Maler schmückten die Wände. Was du heute siehst, ist nur ein kleiner Rest, vielleicht ein Siebtel der alten Fläche. Die Hallen stammen aus der Ming- und Qing-Zeit.',
       'Bei der Einweihung holte man Xuanzang mit einem Umzug ab. Fünfzehnhundert Wagen voller Banner, dazu Musiker, Mönche und Beamte. Der Kaiser stand oben auf dem Tor und schaute mit einem Weihrauchgefäß in der Hand zu. Der fromme Mann, der jahrelang allein durch die Wüste gelaufen war, fand das vermutlich etwas laut.',
-      'Der Prinz wurde später Kaiser Gaozong. Heute kennt man ihn vor allem wegen seiner Frau. Sie hieß Wu Zetian und nahm ihm nach und nach die Regierung aus der Hand. Eine starke Mutter und eine noch stärkere Frau: Er hatte es nicht ganz leicht.',
+      'Der Prinz wurde später Kaiser Gaozong. Heute kennt man ihn vor allem wegen seiner Frau. Sie hieß Wu Zetian und nahm ihm nach und nach die Regierung aus der Hand.',
     ],
     schau: 'Im Frühling blühen im Tempelhof Magnolien und Pfingstrosen. In der Tang-Zeit kam die halbe Stadt nur wegen der Blumen hierher.',
     f: [['Gegründet', '648'], ['Früher', 'rund 1.900 Räume'], ['Heutige Hallen', 'Ming- und Qing-Zeit']],
@@ -164,7 +164,7 @@ RF.mehr('wildganspagode', ['wp-xuanzang', 'wp-tempel', 'wp-stelen', 'wp-turm', '
       'Der Witz ist, dass es im alten Chang’an genau umgekehrt war. Bei Sonnenuntergang schlug die Trommel vierhundertmal, dann sechshundertmal. Danach schlossen die Tore der hundertacht Wohnviertel. Wer noch auf der Hauptstraße erwischt wurde, bekam zwanzig Stockhiebe. Die Weltstadt lag jede Nacht im Dunkeln.',
       'Mit einer Ausnahme. Rund um den fünfzehnten Tag des ersten Mondmonats, zum {Laternenfest|元宵节|Yuánxiāo jié}, hob der Kaiser die Sperre für drei Nächte auf. Dann gab es kein Halten mehr. 713 stand vor einem Stadttor ein Lichterbaum, sechzig Meter hoch, mit fünfzigtausend Lampen. Darunter tanzten tausend Frauen. So eng war es auf den Straßen, dass manche Leute, wie ein Zeitgenosse schrieb, ein Stück weit getragen wurden, ohne die Füße zu bewegen.',
       'Diese Straße macht aus der Ausnahme den Normalfall. Hier ist jeden Abend Laternenfest.',
-      'Viele Besucher tragen {Hanfu|汉服|Hànfú}, Gewänder nach alten Vorbildern, mit hohen Frisuren und gemalten Blüten auf der Stirn. Vor zwanzig Jahren hätte man sie ausgelacht. Heute ist das eine Bewegung von Millionen, die meisten jung. Und sie tragen dazu Turnschuhe. Man sieht ja nur beim Tanzen darunter.',
+      'Viele Besucher tragen {Hanfu|汉服|Hànfú}, Gewänder nach alten Vorbildern, mit hohen Frisuren und gemalten Blüten auf der Stirn. Vor zwanzig Jahren hätte man sie ausgelacht. Heute ist das eine Bewegung von Millionen, die meisten jung. Und sie tragen dazu Turnschuhe.',
     ],
     schau: 'Achte auf die Blüte zwischen den Augenbrauen. Dieses Schönheitszeichen siehst du genauso auf den Grabfiguren im Museum.',
     f: [['Länge', 'rund 2.100 Meter'], ['Eintritt', 'frei'], ['Beste Zeit', 'unter der Woche nach 19 Uhr']],

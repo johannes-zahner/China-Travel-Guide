@@ -44,7 +44,8 @@ RF.fahrer = {
     ['grosse-mauer', 'Große Mauer, Badaling', '八达岭长城', '延庆区八达岭镇', 'Schneller geht es mit dem Zug bis Badaling Changcheng.'],
     ['grosse-mauer', 'Große Mauer, Jinshanling', '金山岭长城', '河北省承德市滦平县', 'Liegt in der Nachbarprovinz. Nur mit Fahrer für den ganzen Tag.'],
     ['grosse-mauer', 'Große Mauer, Simatai', '司马台长城', '密云区古北水镇', 'Der Zugang läuft über die Wasserstadt Gubei.'],
-    ['hutongs', 'Trommelturm', '鼓楼', '东城区钟楼湾', 'Guter Anfang für die Hutongs. Danach geht es zu Fuß weiter.'],
+    ['hutongs', 'Nanluoguxiang', '南锣鼓巷', '东城区地安门东大街', 'Hier beginnt der Rundgang.'],
+    ['hutongs', 'Trommelturm', '鼓楼', '东城区钟楼湾', 'Mitten im Rundgang, wenn du die Gassen davor auslassen willst.'],
     ['tiananmen', 'Qianmen, südlich vom Platz', '前门大街', '东城区', 'Am Platz selbst darf kein Auto halten. Von Süden sind es wenige Minuten zu Fuß. Einfacher ist die U-Bahn.'],
     ['lamatempel', 'Lamatempel', '雍和宫', '东城区雍和宫大街12号', 'Der Konfuziustempel liegt in der Gasse gegenüber.'],
     ['tiananmen', 'Dashilan', '大栅栏', '西城区前门大街', 'Zu Fuß von Qianmen aus nur wenige Minuten.'],
@@ -83,8 +84,39 @@ RF.fahrer = {
     ['teehaeuser', 'Wangjianglou-Park', '望江楼公园', '武侯区望江路30号', 'Am Fluss, neben der Universität.'],
     ['mengdingshan', 'Teeberg Mengdingshan', '蒙顶山景区', '雅安市名山区', 'Rund 120 Kilometer. Nur mit Fahrer für den ganzen Tag oder ab Bahnhof Mingshan.'],
     ['sanxingdui', 'Sanxingdui-Museum', '三星堆博物馆', '广汉市西安路133号', 'Rund 40 Kilometer. Oder mit dem Zug bis Guanghan Bei.'],
-    ['dujiangyan', 'Dujiangyan, Lidui-Park', '都江堰景区离堆公园', '都江堰市公园路', 'Hier beginnt der Rundgang am Flaschenhals.'],
+    ['dujiangyan', 'Dujiangyan, oben am Qinyan-Turm', '都江堰景区秦堰楼', '都江堰市', 'Hier beginnt der Rundgang. Von oben geht es bergab.'],
+    ['dujiangyan', 'Dujiangyan, Lidui-Park', '都江堰景区离堆公园', '都江堰市公园路', 'Der untere Eingang am Flaschenhals. Von hier gehst du den Rundgang rückwärts.'],
     ['', 'Bahnhof Chengdu Ost', '成都东站', '成华区', 'Hier kommen die meisten Züge aus Xi’an an.']
+  ]
+};
+
+/* Wenn etwas schiefgeht: Nummern [Nummer, Name, Hinweis], Karten [Zeichen, Pinyin, Deutsch], Fälle [Frage, Rat] */
+RF.hilfe = {
+  notruf: [['120', 'Rettungswagen', 'Wenn es schlimm ist, ist ein Taxi ins Krankenhaus oft schneller.'], ['110', 'Polizei', 'Auch bei Diebstahl und Streit mit Taxifahrern.'], ['119', 'Feuerwehr', '']],
+  karten: [
+    ['我需要医生。', 'Wǒ xūyào yīshēng.', 'Ich brauche einen Arzt.'],
+    ['请帮我叫救护车。', 'Qǐng bāng wǒ jiào jiùhùchē.', 'Bitte rufen Sie mir einen Rettungswagen.'],
+    ['我的护照丢了。', 'Wǒ de hùzhào diū le.', 'Ich habe meinen Reisepass verloren.'],
+    ['我迷路了，请帮帮我。', 'Wǒ mílù le, qǐng bāngbang wǒ.', 'Ich habe mich verlaufen. Bitte helfen Sie mir.'],
+    ['请帮我打电话给酒店。', 'Qǐng bāng wǒ dǎ diànhuà gěi jiǔdiàn.', 'Bitte rufen Sie für mich im Hotel an.'],
+    ['我不会说中文。', 'Wǒ bú huì shuō Zhōngwén.', 'Ich spreche kein Chinesisch.'],
+    ['我对花生严重过敏，吃了会有生命危险。请不要放花生和花生油。', 'Wǒ duì huāshēng yánzhòng guòmǐn, chī le huì yǒu shēngmìng wēixiǎn. Qǐng bú yào fàng huāshēng hé huāshēngyóu.', 'Ich bin schwer allergisch gegen Erdnüsse, Lebensgefahr. Bitte keine Erdnüsse und kein Erdnussöl.'],
+    ['我对坚果严重过敏，吃了会有生命危险。', 'Wǒ duì jiānguǒ yánzhòng guòmǐn, chī le huì yǒu shēngmìng wēixiǎn.', 'Ich bin schwer allergisch gegen Nüsse, Lebensgefahr.'],
+    ['我对虾、蟹和贝类严重过敏。', 'Wǒ duì xiā, xiè hé bèilèi yánzhòng guòmǐn.', 'Ich bin schwer allergisch gegen Garnelen, Krebse und Muscheln.'],
+    ['我不吃肉，也不要肉汤和猪油。', 'Wǒ bù chī ròu, yě bú yào ròutāng hé zhūyóu.', 'Ich esse kein Fleisch, bitte auch keine Fleischbrühe und kein Schmalz.'],
+    ['请打表。', 'Qǐng dǎ biǎo.', 'Bitte schalten Sie das Taxameter ein.'],
+    ['请在这里等我。', 'Qǐng zài zhèlǐ děng wǒ.', 'Bitte warten Sie hier auf mich.']
+  ],
+  faelle: [
+    ['Reisepass weg', 'Geh zuerst zur Polizei und lass dir den Verlust bescheinigen. Ruf dann die Botschaft oder das Konsulat an. Bevor du ausreisen darfst, muss auch die chinesische Ausländerbehörde zustimmen. Das dauert meist mehrere Tage. Ein Foto vom Pass und vom Einreisestempel auf dem Handy hilft sehr.'],
+    ['Krank', 'In den großen Städten haben die großen Krankenhäuser oft eine internationale Abteilung. Dein Hotel weiß, welche. Nimm den Reisepass mit. Du zahlst meist vorher und bekommst Belege für deine Versicherung.'],
+    ['Zahlung klappt nicht', 'Versuch es mit der anderen App, also WeChat statt Alipay oder umgekehrt. Bargeld müssen Geschäfte annehmen. Hab immer ein paar kleine Scheine dabei.'],
+    ['Verlaufen', 'Zeig einem Taxifahrer dein Hotel. Du trägst es bei jeder Stadt unter „Dem Fahrer zeigen“ ein.']
+  ],
+  vertretung: [
+    ['+86 10 8532 9000', 'Deutsche Botschaft Peking', 'Auch zuständig für Datong und Xi’an. Dongzhimenwai Dajie 17, Chaoyang.'],
+    ['+86 28 8528 0800', 'Deutsches Generalkonsulat Chengdu', 'Western Tower, 25. Stock, Renmin Nan Lu 4. Abschnitt 19.'],
+    ['+86 10 8532 9202', 'Bereitschaftsdienst für ganz China', 'Nur für Deutsche in echten Notfällen, außerhalb der Bürozeiten.']
   ]
 };
 
@@ -92,6 +124,9 @@ RF.fahrer = {
 RF.buchen = [
   { id: 'verbotene-stadt', n: 'Verbotene Stadt', frei: 7, uhr: 20, zu: [1], t: 'Am schwersten zu bekommen. Halt die Reisepassnummern bereit.' },
   { id: 'tiananmen', n: 'Tian’anmen-Platz', frei: 7, zu: [1], zuText: 'Montags ist das Mao-Mausoleum zu. Der Platz selbst ist offen.', t: 'Kostenlos, aber nur mit Anmeldung. Nimm denselben Tag wie für die Verbotene Stadt.' },
+  { id: 'mausoleum', seite: 'ti-mitte', n: 'Mao-Mausoleum', frei: 6, zu: [1], t: 'Kostenlos, aber mit eigener Anmeldung. Nur vormittags.' },
+  { id: 'nationalmuseum', seite: 'ti-museum', n: 'Nationalmuseum', frei: 7, uhr: 17, zu: [1], t: 'Kostenlos, aber nur mit Anmeldung und Reisepass. Oft schnell weg.' },
+  { id: 'prinz-gong', seite: 'hu-gong', n: 'Residenz des Prinzen Gong', rat: 5, zu: [1], t: 'Bei den Hutongs. An Wochenenden sehr gefragt.' },
   { id: 'himmelstempel', n: 'Himmelstempel', rat: 2, zu: [1], zuText: 'Montags sind die Hallen ganz oder zeitweise zu.', t: 'Kombikarte nehmen, sonst siehst du nur den Park.' },
   { id: 'sommerpalast', n: 'Sommerpalast', rat: 3, t: 'Online mit Reisepass.' },
   { id: 'lamatempel', n: 'Lamatempel und Konfuziustempel', rat: 3, zu: [1], zuText: 'Montags ist der Konfuziustempel zu.', t: 'Zwei getrennte Karten.' },

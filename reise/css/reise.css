@@ -51,15 +51,15 @@ dl { margin: 0; display: grid; gap: 14px } dt { font: 600 16px var(--ui); color:
 /* Station */
 .galerie { padding: 0; background: var(--stadt) } .galerie > div { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; max-width: 720px; scrollbar-width: none }
 figure { margin: 0; flex: 0 0 100%; scroll-snap-align: start; position: relative; color: #fff } figure:not(:only-child) { flex-basis: 92% }
-figure img { width: 100%; height: min(78vw, 430px); object-fit: cover } figure.hoch img { object-fit: contain; background: #0003 }
+figure img { width: 100%; height: min(78vw, 430px, 60vh); object-fit: cover } figure.hoch img { object-fit: contain; background: #0003 }
 figcaption { font: 15px/1.35 var(--ui); padding: 10px var(--rand) 12px }
-.stationskopf { padding-block: 24px 6px } .stationskopf .sprich { color: var(--tinte2) } .wo { font: 16px/1.4 var(--ui); color: var(--tinte2); margin: 12px 0 18px }
+.stationskopf { padding-block: 24px 6px } .stationskopf .sprich { color: var(--tinte2) } .wo { font: 16px/1.4 var(--ui); color: var(--tinte2); margin-block: 12px 18px }
 .lesetext p { padding: 8px 12px; margin-inline: -12px; border-radius: 6px; transition: background .25s } .lesetext p + p { margin-top: 6px } .lesetext p.jetzt { background: #fbeec9 }
 .lesetext button.name { font: inherit; min-height: 0; min-width: 0; padding: 0; border-radius: 2px; text-decoration: underline dotted var(--stadtschrift) 2px; text-underline-offset: 4px }
 .schau { background: var(--stadt); color: #fff; padding-block: 22px } .schau h2 { font-size: 21px; margin-bottom: 6px }
 .fakten { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)) }
 .zeitlinks { display: grid } .zeitlinks a { min-height: 48px; display: flex; align-items: center; justify-content: space-between } .zeitlinks a + a { border-top: 1px solid var(--linie) }
-.weiter { display: grid; grid-template-columns: 1fr 1fr; gap: 12px } .weiter a { text-decoration: none; min-height: 56px; line-height: 1.25; padding: 6px 0 } .weiter small { display: block; font: 15px var(--ui); color: var(--tinte2) } .weiter a:last-child { text-align: right; grid-column: 2 }
+.weiter { display: grid; grid-template-columns: 1fr 1fr; gap: 12px } .weiter a { text-decoration: none; min-height: 56px; line-height: 1.25; padding: 6px 0 } .weiter small { display: block; font: 15px var(--ui); color: var(--tinte2) } .weiter span { display: block; font: 15px/1.35 var(--ui); color: var(--tinte2); margin-top: 4px } .weiter a:last-child { text-align: right; grid-column: 2 }
 
 /* Lageplan */
 .plan { width: 100%; max-width: 480px !important; display: block; font-variant-numeric: lining-nums } .plan .wasser { fill: #a9cbd6 } .plan .wasser2 { fill: none; stroke: #7fb0c0; stroke-width: 1.2 }
@@ -95,7 +95,7 @@ label { font: 16px/1.4 var(--ui); display: block } textarea, input[type=date] { 
 .auskunft .wann { font: 16px/1.4 var(--ui); margin-top: 10px } .warnung { font: 700 16px/1.4 var(--ui); color: #b3261e; margin-top: 10px } .buchungen .fertig h3 a::after, .buchungen .fertig h3:not(:has(a))::after { content: " ✓" }
 .naechste { list-style: none; padding: 0; margin: 10px 0 0 } .naechste li { display: flex; justify-content: space-between; gap: 14px; padding: 9px 0; border-top: 1px solid var(--linie); font: 16px/1.35 var(--ui) } .naechste span { text-align: right; flex: none } .naechste .jetzt span { color: #b3261e; font-weight: 700 }
 #gross { width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; border: 0; padding: max(18px, env(safe-area-inset-top)) var(--rand) calc(16px + env(safe-area-inset-bottom)); background: #fff; color: #000 } #gross[open] { display: grid; grid-template-rows: 1fr auto; gap: 16px } #gross::backdrop { background: #fff }
-.zettel { align-content: center; overflow: auto; font-family: 'China Zeichen', 'PingFang SC', 'Songti SC', serif } .zettel .hz { font-size: min(calc((100vw - 36px) / var(--z)), 24vh); line-height: 1.16; font-weight: 700; margin-block: 14px; overflow-wrap: anywhere; white-space: pre-line } .zettel .satz { font-size: 24px } .zettel .adr { font-size: 28px; line-height: 1.3; margin-bottom: 14px }
+.zettel { align-content: safe center; overflow: auto; font-family: 'China Zeichen', 'PingFang SC', 'Songti SC', serif } .zettel .hz { font-size: min(calc((100vw - 36px) / var(--z)), 24vh); line-height: 1.16; font-weight: 700; margin-block: 14px; overflow-wrap: anywhere; white-space: pre-line } .zettel .satz { font-size: 24px } .zettel .adr { font-size: 28px; line-height: 1.3; margin-bottom: 14px }
 #gross .unten p { font: 17px/1.35 var(--ui); margin-bottom: 10px } #gross .unten small { display: block; font-size: 15px; color: #555 } #gross .unten div { display: grid; grid-template-columns: 1fr 1fr; gap: 10px } #gross .unten button { min-height: 56px; font-size: 18px; box-shadow: inset 0 0 0 2px #000 } #gross .voll { background: #000; color: #fff }
 
 /* Spieler */

@@ -10,13 +10,13 @@ RF.stadt({
     id: 'peking-ueberblick', n: 'Peking verstehen', hz: '北京', py: 'Běijīng', bild: ['vs-daecher'], wo: 'Zum Einstieg, am besten schon im Flugzeug.',
     t: [
       'Der Name {Peking|北京|Běijīng} bedeutet schlicht nördliche Hauptstadt. Das klingt selbstverständlich, ist es aber nicht. Die Stadt liegt am Rand: kein großer Fluss, trockene Winter, im Frühjahr Staub aus der Steppe. Bis zur Großen Mauer ist es kaum eine Autostunde. Wer China von hier aus regiert, sitzt direkt hinter der Tür zum Norden.',
-      'Genau deshalb wurde Peking Hauptstadt. Die mächtigsten Gegner Chinas kamen aus der Steppe, und zweimal zogen sie selbst hier ein. Im 13. Jahrhundert baute der Mongole {Kublai Khan|忽必烈|Hūbìliè} an dieser Stelle seine Residenz. Die Ming vertrieben die Mongolen und regierten zunächst in Nanjing, bis Kaiser Yongle die Hauptstadt um 1420 hierher zurückholte. 1644 kamen die Mandschu, wieder ein Volk aus dem Norden. Sie übernahmen den Palast fast unverändert.',
+      'Genau deshalb wurde Peking Hauptstadt. Die mächtigsten Gegner Chinas kamen aus der Steppe, und mehrmals zogen sie selbst hier ein. Im 13. Jahrhundert baute der Mongole {Kublai Khan|忽必烈|Hūbìliè} an dieser Stelle seine Residenz. Die Ming vertrieben die Mongolen und regierten zunächst in Nanjing, bis Kaiser Yongle die Hauptstadt um 1420 hierher zurückholte. 1644 kamen die Mandschu, wieder ein Volk aus dem Norden. Sie übernahmen den Palast fast unverändert.',
       'Am besten verstehst du Peking als Schachtel in einer Schachtel. Innen der Palast. Darum die Kaiserstadt mit Seen, Speichern und Werkstätten. Darum die Wohnstadt mit ihren grauen Gassen, den {Hutongs|胡同|hútòng}. Und außen eine gewaltige Stadtmauer. Die Mauer wurde im 20. Jahrhundert größtenteils abgerissen, unter ihr fährt heute die U-Bahn-Linie 2. An ihren Stationen erkennst du die alten Tore. Alles, was auf „men“ endet, war eines, denn „men“ heißt Tor.',
       'Mitten hindurch läuft von Süden nach Norden die Zentralachse, knapp acht Kilometer lang. Auf ihr liegen der {Tian’anmen|天安门|Tiān’ānmén}-Platz, die Verbotene Stadt, der Kohlehügel und der Trommelturm. Der Himmelstempel liegt gleich daneben.',
       'Heute leben hier rund zweiundzwanzig Millionen Menschen. Zwischen sechsspurigen Straßen und Glastürmen wirkt die Stadt manchmal abweisend. Dann bieg einfach in eine Gasse ein. Nach fünfzig Metern hörst du Vögel in Käfigen, jemand schält Knoblauch, und zwei alte Herren streiten über einen Schachzug.',
     ],
     schau: 'Nimm als Kompass die Mittelachse: Fast jede Sehenswürdigkeit liegt auf ihr, östlich oder westlich davon.',
-    f: [['Einwohner', 'rund 22 Millionen'], ['Hauptstadt', 'mit Unterbrechungen seit dem 13. Jahrhundert']],
+    f: [['Einwohner', 'rund 22 Millionen'], ['Hauptstadt', 'mit Unterbrechungen seit 1153']],
     zeit: [['ereignis-kublai', 'Kublai Khan'], ['ereignis-yongle', 'Kaiser Yongle'], ['ereignis-mingfall', 'Das Jahr 1644']],
   }],
   tipps: [
@@ -73,7 +73,7 @@ RF.stadt({ id: 'chengdu', n: 'Chengdu', hz: '成都', py: 'Chéngdū', farbe: '#
     id: 'chengdu-ueberblick', n: 'Chengdu verstehen', hz: '成都', py: 'Chéngdū', bild: ['cd-stadt'], wo: 'Im Zug von Xi’an, nach den vielen Tunneln.',
     t: [
       'Drei bis vier Stunden braucht der Schnellzug von Xi’an, und er fährt fast nur durch Berge. Der Dichter {Li Bai|李白|Lǐ Bái} schrieb über diesen Weg, er sei schwerer als der Aufstieg in den blauen Himmel. Genau das ist der Schlüssel zu {Chengdu|成都|Chéngdū}. Ringsum Gebirge, in der Mitte eine fruchtbare Ebene. Man kam schwer hinein, und wer drin war, hatte es gut.',
-      'Hier entstand vor über dreitausend Jahren eine eigene Kultur, von der im Norden kaum jemand wusste. Du triffst sie in Sanxingdui. 316 v. Chr. eroberte Qin das Land und baute kurz darauf das Bewässerungswerk von Dujiangyan. Seitdem heißt Sichuan das Land des Überflusses.',
+      'Hier entstand vor über dreitausend Jahren eine eigene Kultur, von der im Norden kaum jemand wusste. Du triffst sie in Sanxingdui. 316 v. Chr. eroberte Qin das Land und baute zwei Generationen später das Bewässerungswerk von Dujiangyan. Seitdem heißt Sichuan das Land des Überflusses.',
       'Wenn im Norden alles zusammenbrach, floh man hierher. Im 3. Jahrhundert regierte {Liu Bei|刘备|Liú Bèi} hier eines der Drei Reiche. 756 kam der Tang-Kaiser auf der Flucht vor den Rebellen, und wenig später der Dichter {Du Fu|杜甫|Dù Fǔ}, der sich hier eine Hütte mit Strohdach baute. Und um das Jahr 1000 druckten Händler in dieser Stadt das erste Papiergeld der Welt.',
       'Heute wohnen hier über zwanzig Millionen Menschen. Trotzdem sagt man: Komm als junger Mensch nicht nach Chengdu, sonst willst du nie wieder weg. Das Essen ist scharf, der Tee ist heiß, und Eile gilt als schlechtes Benehmen.',
     ],

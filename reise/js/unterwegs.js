@@ -1,4 +1,4 @@
-/* Seiten für unterwegs: #buchen, #zug, #fahrer-<stadt>, #essen-<stadt>, #tee-<stadt>. Dazu die Großanzeige und der Epochenstreifen.
+/* Seiten für unterwegs: #buchen, #zug, #hilfe, #fahrer-<stadt>, #essen-<stadt>, #tee-<stadt>. Dazu die Großanzeige und der Epochenstreifen.
    Inhalte: js/inhalt/unterwegs.js. app.js ruft RF.seite(id, h) auf; h enthält die Bausteine esc, sprich, merk, bild. */
 {
   const TAG = 864e5, stadtVon = (id) => RF.staedte.find((s) => s.id === id);
@@ -28,7 +28,7 @@
       block('', `<ul class="wahlen">${RF.speisen[s.id].map(speise).join('')}</ul>`) +
       block('Überall und nie scharf', `<ul class="wahlen">${RF.speisen.ueberall.map(speise).join('')}</ul>`) +
       block('Zeichen erkennen', `<p>Diese Zeichen stehen auf jeder Karte. Steht nur 肉 (ròu, Fleisch) da, ist fast immer Schwein gemeint.</p><div class="zeichenliste">${RF.zeichen.map(([hz, py, d]) => `<button type="button" data-sprich="${hz}" aria-label="${esc(d)}, ${esc(py)} anhören"><span class="zeichen" lang="zh-CN">${hz}</span><b>${esc(d)}</b><small>${esc(py)}</small></button>`).join('')}</div>`) +
-      block('', '<p class="hinweis">Rezepte ändern sich von Küche zu Küche. „Ohne Fleisch“ heißt hier: kein Fleisch im Gericht selbst. Brühe oder Schmalz können trotzdem drin sein. Wer eine Allergie hat, zeigt dem Personal besser eine übersetzte Karte.</p>') +
+      block('', '<p class="hinweis">Rezepte ändern sich von Küche zu Küche. „Ohne Fleisch“ heißt hier: kein Fleisch im Gericht selbst. Brühe oder Schmalz können trotzdem drin sein. Bei einer Allergie zeig dem Personal die passende Karte unter <a href="#hilfe">Wenn etwas schiefgeht</a>.</p>') +
       block('Dazu', links([['tee-' + s.id, 'Tee', `Was man in ${s.n} trinkt`]]));
   }
 
@@ -48,6 +48,16 @@
   /* ---- Schnellzug und U-Bahn ---- */
   const schritte = (l) => `<ol class="schritte">${l.map(([n, t, ...z]) => `<li><h3>${esc(n)}</h3><p>${esc(t)}</p>${z.length ? `<div class="schilder">${z.map(([hz, py, d]) => `<button type="button" data-sprich="${hz}" aria-label="${esc(d)}, ${esc(py)} anhören"><span class="zeichen" lang="zh-CN">${hz}</span><small>${esc(d)}</small></button>`).join('')}</div>` : ''}</li>`).join('')}</ol>`;
   const zug = () => titel('Schnellzug und U-Bahn', 'Je fünf Schritte, mit den Schildern, die du suchst.') + block('Mit dem Schnellzug', schritte(RF.fahren.zug)) + block('Mit der U-Bahn', schritte(RF.fahren.metro) + '<p class="hinweis">Stand: November 2026. Für Datong haben wir keine sicheren Angaben zur U-Bahn-Zahlung gefunden; ein Taxi ist dort einfacher.</p>');
+
+  /* ---- Wenn etwas schiefgeht ---- */
+  function hilfe() {
+    const H = RF.hilfe, anruf = (l) => `<ul class="liste weg">${l.map(([nr, n, k]) => `<li><a href="tel:${nr.replace(/\s/g, '')}"><span>${esc(n)}<small>${esc(k)}</small></span><b>${esc(nr)}</b></a></li>`).join('')}</ul>`;
+    return titel('Wenn etwas schiefgeht', 'Tipp auf eine Nummer, um anzurufen. Die Karten kannst du zeigen, auch ohne Internet.') +
+      block('Notruf', anruf(H.notruf) + '<p class="hinweis">Dort spricht oft niemand Englisch. Bitte jemanden neben dir, für dich zu sprechen, und zeig eine der Karten.</p>') +
+      block('Zum Zeigen', `<ul class="wahlen">${H.karten.map(([hz, py, n]) => `<li><button type="button" class="wahl" data-gross="${gross({ n, hz, py, vor: '', nach: '' })}"><b>${esc(n)}</b><span class="zeichen" lang="zh-CN">${esc(hz)}</span></button></li>`).join('')}</ul>`) +
+      block('Was tun?', `<dl>${H.faelle.map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl>`) +
+      block('Botschaft und Konsulat', anruf(H.vertretung) + '<p class="hinweis">Stand: Dezember 2026. Quelle: <a href="https://www.auswaertiges-amt.de/de/service/laender/china-node/china-200470">Auswärtiges Amt</a></p>');
+  }
 
   /* ---- Buchungskalender ---- */
   const fmt = (o) => new Intl.DateTimeFormat('de-DE', o);
@@ -94,7 +104,7 @@
   function zeigGross(o) {
     const lang = o.hz.length;
     feld.innerHTML = `<div class="zettel" lang="zh-CN">${o.b ? bild(o.b) : ''}${o.vor ? `<p class="satz">${esc(o.vor)}</p>` : ''}<p class="hz" style="--z:${lang <= 4 ? 4.4 : lang <= 6 ? 6.3 : lang <= 16 ? 5.3 : 9}">${esc(o.hz)}</p>${o.wo ? `<p class="adr">${esc(o.wo)}</p>` : ''}${o.nach ? `<p class="satz">${esc(o.nach)}</p>` : ''}</div>
-      <div class="unten"><p>${esc(o.n)}${o.py ? ', ' + esc(o.py) : ''}${o.b ? `<small>Bild: ${esc(RF.bilder[o.b].t)}</small>` : ''}</p><div><button type="button" data-sprich="${esc(o.vor + o.hz)}">Vorlesen</button><button type="button" class="voll" data-gross-zu>Schließen</button></div></div>`;
+      <div class="unten"><p>${esc(o.n)}${o.py ? (/[.!?]$/.test(o.n) ? ' ' : ', ') + esc(o.py) : ''}${o.b ? `<small>Bild: ${esc(RF.bilder[o.b].t)}</small>` : ''}</p><div><button type="button" data-sprich="${esc(o.vor + o.hz)}">Vorlesen</button><button type="button" class="voll" data-gross-zu>Schließen</button></div></div>`;
     feld.showModal(); navigator.wakeLock?.request('screen').then((w) => { feld.open ? wach = w : w.release(); }).catch(() => {});
   }
   feld.addEventListener('close', () => { wach?.release(); wach = null; window.speechSynthesis?.cancel(); });
@@ -116,13 +126,14 @@
 
   /* ---- Links dorthin ---- */
   const links = (l) => `<ul class="liste weg">${l.map(([a, n, k]) => `<li><a href="#${a}"><span>${esc(n)}<small>${esc(k)}</small></span><span aria-hidden="true">→</span></a></li>`).join('')}</ul>`;
-  RF.unterwegsStart = () => block('Für unterwegs', links([['buchen', 'Buchungskalender', 'Was du wann reservieren musst'], ['zug', 'Schnellzug und U-Bahn', 'In je fünf Schritten']]));
-  RF.unterwegsStadt = (s) => block('Für unterwegs', links([['fahrer-' + s.id, 'Dem Fahrer zeigen', 'Alle Ziele groß auf Chinesisch'], ['essen-' + s.id, 'Speisekarte', 'Was du hier essen solltest'], ['tee-' + s.id, 'Tee', 'Was man hier trinkt'], ['zug', 'Schnellzug und U-Bahn', 'In je fünf Schritten']]));
+  RF.unterwegsStart = () => block('Für unterwegs', links([['buchen', 'Buchungskalender', 'Was du wann reservieren musst'], ['zug', 'Schnellzug und U-Bahn', 'In je fünf Schritten'], ['hilfe', 'Wenn etwas schiefgeht', 'Notruf, Botschaft und Karten zum Zeigen']]));
+  RF.unterwegsStadt = (s) => block('Für unterwegs', links([['fahrer-' + s.id, 'Dem Fahrer zeigen', 'Alle Ziele groß auf Chinesisch'], ['essen-' + s.id, 'Speisekarte', 'Was du hier essen solltest'], ['tee-' + s.id, 'Tee', 'Was man hier trinkt'], ['zug', 'Schnellzug und U-Bahn', 'In je fünf Schritten'], ['hilfe', 'Wenn etwas schiefgeht', 'Notruf, Botschaft und Karten zum Zeigen']]));
 
   RF.start = (h) => { ({ esc, sprich, merk, bild } = h); };
   RF.seite = (id) => {
     const [, a, sid] = /^(fahrer|essen|tee)-(\w+)$/.exec(id) || [], s = stadtVon(sid);
     if (id === 'buchen') return { n: 'Buchungskalender', hoch: ['Alle Städte', ''], html: buchen };
+    if (id === 'hilfe') return { n: 'Wenn etwas schiefgeht', hoch: ['Alle Städte', ''], html: hilfe };
     if (id === 'zug') return { n: 'Schnellzug und U-Bahn', hoch: ['Alle Städte', ''], html: zug };
     if (s) return { n: a === 'fahrer' ? 'Dem Fahrer zeigen' : `${a === 'tee' ? 'Tee' : 'Essen'} in ${s.n}`, hoch: [s.n, s.id], stadt: s, html: () => ({ fahrer, essen, tee })[a](s) };
     return null;

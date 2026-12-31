@@ -2,11 +2,11 @@
 import json, re, subprocess, pathlib
 WURZEL = pathlib.Path(__file__).resolve().parent.parent
 
-def inhalte():
+def inhalte(wurzel=WURZEL):
     """Alle Stationen aus js/inhalt/*.js als [(id, [Absätze])], gelesen mit node."""
     js = """const fs=require('fs'),d=process.argv[1];const RF={r:[],stadt(s){(s.stationen||[]).forEach(x=>this.r.push([x.id,x.t]))},ort(o){o.stationen.forEach(x=>this.r.push([x.id,x.t]))},mehr(id,reihe,neue){neue.forEach(x=>this.r.push([x.id,x.t]))}};
     for(const f of fs.readdirSync(d).sort())if(!['ton.js','bilder.js'].includes(f))new Function('RF',fs.readFileSync(d+'/'+f,'utf8'))(RF);console.log(JSON.stringify(RF.r))"""
-    return json.loads(subprocess.check_output(['node', '-e', js, str(WURZEL / 'js/inhalt')]))
+    return json.loads(subprocess.check_output(['node', '-e', js, str(wurzel / 'js/inhalt')]))
 
 E = ['null','ein','zwei','drei','vier','fünf','sechs','sieben','acht','neun','zehn','elf','zwölf','dreizehn','vierzehn','fünfzehn','sechzehn','siebzehn','achtzehn','neunzehn']
 Z = ['','','zwanzig','dreißig','vierzig','fünfzig','sechzig','siebzig','achtzig','neunzig']

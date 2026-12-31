@@ -1,8 +1,9 @@
 """Erzeugt audio/<station>.mp3 und js/inhalt/ton.js (Dauer, Größe, Beginn jedes Absatzes).
    Aufruf: python werkzeug/ton.py [Station …]   Nur geänderte Texte werden neu gesprochen.
+   ALT=<Ordner einer früheren Fassung von reise/> davor: unveränderte Absätze kommen aus deren Aufnahmen, das geht viel schneller.
    Braucht einen Mac mit Apple-Chip, Python 3.12 und: pip install mlx-audio lameenc soundfile
    Stimme: Serena aus Qwen3-TTS (Apache 2.0). Whisper hört jeden Absatz gegen; bei Abweichungen wird neu gesprochen."""
-import difflib, hashlib, json, re, sys, tempfile, warnings
+import difflib, hashlib, json, os, pathlib, re, sys, tempfile, warnings
 warnings.filterwarnings('ignore')
 import numpy as np, lameenc, soundfile as sf, mlx.core as mx
 from mlx_audio.tts.utils import load_model as lade_stimme
@@ -36,7 +37,17 @@ def vergleich(soll, ist, egal):
         if not any(w in egal or w.rstrip('s') in egal for w in a[i:j]) or y - x > j - i + 3: fehler += max(j - i, y - x)
     return 1 - fehler / max(len(a), 1), diff
 
+def frueher(ordner):
+    """Absätze aus früheren Aufnahmen: {Station: {Sprechtext: Tonspur}}"""
+    o = pathlib.Path(ordner); ton = json.loads((o / 'js/inhalt/ton.js').read_text().split('=', 1)[1].rstrip(' ;\n')); texte = dict(inhalte(o))
+    def hol(k):
+        if k not in ton or not (o / f'audio/{k}.mp3').exists(): return {}
+        a, r = sf.read(o / f'audio/{k}.mp3', dtype='float32'); m = ton[k]['m'] + [ton[k]['d'] + PAUSE - .5]
+        return {glatt(t): rand_weg(a[int(max(0, m[i] - .1) * r):int((m[i + 1] - .35) * r)], r) for i, t in enumerate(texte[k])}
+    return hol
+
 if __name__ == '__main__':
+    hol = frueher(os.environ['ALT']) if os.environ.get('ALT') else lambda k: {}
     datei = WURZEL / 'js/inhalt/ton.js'; alt = json.loads(datei.read_text().split('=', 1)[1].rstrip(' ;\n')) if datei.exists() else {}
     alle = inhalte(); neu = {k: alt[k] for k, _ in alle if k in alt}; egal = namen(alle); offen = []
     for k, t in alle:
@@ -45,10 +56,10 @@ if __name__ == '__main__':
         offen.append((k, t, h))
     if offen: stimme, ohr = lade_stimme(STIMME), lade_ohr(OHR)
     for k, absaetze, h in offen:
-        teile, marken, n = [], [], 0
+        teile, marken, n, da = [], [], 0, hol(k)
         for i, t in enumerate(absaetze):
             best = (-1, None, [])
-            for v in range(VERSUCHE):
+            for v in range(VERSUCHE if glatt(t) not in da else 0):
                 mx.random.seed(1000 * v + i)
                 aus = list(stimme.generate(text=glatt(t), voice=SPRECHER, lang_code='german', instruct=ART, verbose=False)); r = aus[0].sample_rate
                 a = rand_weg(np.concatenate([np.array(x.audio, np.float32) for x in aus]), r)
@@ -56,7 +67,8 @@ if __name__ == '__main__':
                 g, d = vergleich(t, ist, egal)
                 if g > best[0]: best = (g, a, d)
                 if g >= GUT: break
-            g, a, d = best; print(f'  {k} {i + 1}: {g:.2f}, Versuch {v + 1}', ' | '.join(d), flush=True)
+            if glatt(t) in da: a, r = da[glatt(t)], 24000
+            else: g, a, d = best; print(f'  {k} {i + 1}: {g:.2f}, Versuch {v + 1}', ' | '.join(d), flush=True)
             vor = int((PAUSE if teile else .25) * r); teile += [np.zeros(vor, np.float32), a]; n += vor; marken.append(round(n / r, 2)); n += len(a)
         teile.append(np.zeros(int(.6 * r), np.float32)); n += int(.6 * r)
         ziel = WURZEL / 'audio' / f'{k}.mp3'; mp3(np.concatenate(teile), r, ziel)

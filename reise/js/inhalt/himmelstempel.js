@@ -11,7 +11,7 @@ RF.ort({
   stationen: [
     { id: 'ht-ueberblick', n: 'Der Sohn des Himmels', hz: '天坛', py: 'Tiāntán', bild: ['ht-luft'], x: 90, y: 38, wo: 'Am Osttor oder unterwegs dorthin.',
       t: [
-        'Einmal im Jahr geschah in Peking etwas Unerhörtes: Der Kaiser kniete nieder. Vor ihm knieten sonst alle. Hier aber war er nur ein Sohn, der seinem Vater Bericht erstattete. Der Vater war der Himmel.',
+        'Zur Wintersonnenwende geschah in Peking etwas, das kein Untertan sehen durfte: Der Kaiser kniete unter freiem Himmel nieder. Vor ihm knieten sonst alle. Hier aber war er nur ein Sohn, der seinem Vater Bericht erstattete. Der Vater war der Himmel.',
         'Seine Macht hing an dieser Beziehung. Der Himmel hatte ihm das Mandat gegeben, zu herrschen, und der Himmel konnte es ihm wieder nehmen. Dürre, Hochwasser und Erdbeben galten als Warnungen. Also opferte der Kaiser jedes Jahr zur Wintersonnenwende, wenn die Tage wieder länger werden, und bat im Frühjahr um eine gute Ernte.',
         'Kaiser Yongle ließ die Anlage um 1420 bauen, zur selben Zeit wie die Verbotene Stadt. Sie ist fast viermal so groß wie der Palast. Der Himmel brauchte eben mehr Platz als sein Sohn.',
         'Am Tag vor dem Opfer zog der Kaiser mit Tausenden Begleitern durch die Stadt hierher. Zuschauen war verboten. Die Pekinger mussten Türen und Fenster schließen und still sein.',
@@ -40,7 +40,7 @@ RF.ort({
         'Hier fand das große Opfer der Wintersonnenwende statt, noch vor Sonnenaufgang. Es war bitterkalt, Fackeln brannten, Musiker spielten auf Glocken und Klangsteinen. Der Kaiser hatte drei Tage gefastet: kein Fleisch, kein Wein, keine Frauen, keine Gerichtsurteile. Er stieg die Stufen hinauf, kniete nieder und brachte Seide, Jade und ein Rind dar.',
         'Jetzt zähl. Neun gilt als höchste einstellige Zahl und gehört dem Himmel. Um den runden Stein in der Mitte liegen neun Platten, im nächsten Ring achtzehn, dann siebenundzwanzig, und immer so weiter bis einundachtzig. Auch die Stufen und die Pfosten der Geländer sind Vielfache von neun.',
         'Stell dich auf den Stein in der Mitte und sprich. Deine Stimme klingt für dich plötzlich voller, weil die Geländer den Schall zurückwerfen. Der Kaiser muss das Gefühl gehabt haben, dass jemand antwortet.',
-        'Das letzte Mal opferte hier 1914 Yuan Shikai, der General, der Kaiser werden wollte. Er soll im gepanzerten Auto gekommen sein. Geholfen hat es ihm nicht.' ],
+        'Das letzte Mal opferte hier 1914 Yuan Shikai, der General, der Kaiser werden wollte. Er soll im gepanzerten Auto gekommen sein. Seitdem ist der Altar leer.' ],
       schau: 'Am Mittelstein steht meist eine Schlange für Fotos. Warte kurz, bis niemand spricht, und probier den Klang aus.',
       f: [['Angelegt', '1530, vergrößert 1749'], ['Zahl des Himmels', '9'], ['Letztes Opfer', '1914']], zeit: [['ereignis-republik', 'Das Ende des Kaiserreichs']] },
     { id: 'ht-park', n: 'Der Park am Morgen', hz: '公园', py: 'gōngyuán', bild: ['ht-park'], x: 76, y: 34, wo: 'Unter den Bäumen und im langen Wandelgang zwischen Osttor und Halle.',

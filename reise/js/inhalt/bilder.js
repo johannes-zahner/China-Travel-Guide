@@ -163,7 +163,7 @@ RF.bilder = {
   "s": "https://commons.wikimedia.org/wiki/File:%E6%95%85%E5%AE%AB%E5%BE%A1%E8%8A%B1%E5%9B%AD_-_panoramio.jpg"
  },
  "vs-puyi": {
-  "t": "Puyi und seine Frau Wanrong in der Verbotenen Stadt",
+  "t": "Puyi, seine Frau Wanrong und ihr Bruder Runqi in der Verbotenen Stadt",
   "w": 1080,
   "h": 821,
   "a": "unbekannt",
@@ -1522,7 +1522,7 @@ RF.bilder = {
   "s": "https://commons.wikimedia.org/wiki/File:Xue_Tao_statue_-_Wangjianglou_Park_-_Chengdu,_China_-_DSC05899.jpg"
  },
  "md-sorten": {
-  "t": "Dieselbe Pflanze, verschieden verarbeitet: zwei grüne Tees und ein gelber, hier aus Korea",
+  "t": "Dieselbe Pflanze, verschieden verarbeitet: zwei grüne Tees und ein Hwangcha, alle aus Korea",
   "w": 409,
   "h": 249,
   "a": "장미의 뜰",

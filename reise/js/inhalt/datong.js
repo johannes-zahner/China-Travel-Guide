@@ -9,12 +9,12 @@ RF.ort({
     ['Buchen', 'Vorher online, bis zu sieben Tage im Voraus. Karten für denselben Tag gibt es online nicht mehr.'],
     ['Weg', 'Etwa 16 Kilometer westlich der Stadt, am einfachsten mit dem Taxi.'],
     ['Mitnehmen', 'Eine warme Jacke und eine kleine Taschenlampe. Leuchte damit aber nicht direkt auf bemalte Flächen.'],
-    ['Reihenfolge', 'Die Höhlen 5 und 6 sind die prächtigsten und am vollsten. Komm früh und geh zuerst dorthin.'] ] },
+    ['Reihenfolge', 'Der Rundgang folgt den Höhlen von Osten nach Westen. Ist es schon voll, geh gleich zu den Höhlen 5 und 6, den prächtigsten, und hör die ersten Stationen später.'] ] },
   stationen: [
     { id: 'yu-ueberblick', n: 'Ein Kaiser bereut', hz: '云冈', py: 'Yúngāng', bild: ['yu-fels', 'yu-wand'], wo: 'Auf dem Weg vom Eingang zu den Höhlen.',
       t: [
         'Diese Höhlen beginnen mit einem Verbrechen. Im 5. Jahrhundert herrschte über Nordchina ein Volk aus der Steppe, die {Tuoba|拓跋|Tuòbá}. Ihre Dynastie nannte sich Nördliche Wei, und ihre Hauptstadt lag hier, im heutigen Datong. 446 befahl ihr Kaiser, den Buddhismus auszurotten. Klöster brannten, Mönche wurden getötet.',
-        'Sechs Jahre später war dieser Kaiser tot, und sein Enkel machte alles rückgängig. Ein Mönch namens {Tan Yao|昙曜|Tán Yào} hatte die Verfolgung im Versteck überlebt. Um 460 machte er dem jungen Herrscher einen Vorschlag: Bauen wir den Buddhismus so, dass ihn niemand mehr verbrennen kann. Aus Stein.',
+        'Sechs Jahre später war dieser Kaiser tot, und sein Enkel machte alles rückgängig. Ein Mönch namens {Tanyao|昙曜|Tányào} hatte die Verfolgung im Versteck überlebt. Um 460 machte er dem jungen Herrscher einen Vorschlag: Bauen wir den Buddhismus so, dass ihn niemand mehr verbrennen kann. Aus Stein.',
         'Es heißt, vierzigtausend Menschen hätten an den Grotten gearbeitet. In gut sechzig Jahren entstanden fünfundvierzig große Höhlen und über zweihundert kleinere Nischen. Die kleinste Figur ist nur zwei Zentimeter hoch, die größte siebzehn Meter.',
         'Der Glaube war ein Import. Er kam aus Indien über die Seidenstraße, und die Steinmetze brachten ihre Vorbilder mit. Darum begegnen dir hier Götter mit Dreizack, Säulen wie in Griechenland und Gesichter, die nicht chinesisch aussehen. Du siehst dabei zu, wie eine Weltreligion eine neue Heimat findet.' ],
       schau: 'Die Höhlen sind von Osten nach Westen nummeriert, nicht nach Alter. Die ältesten sind die Nummern 16 bis 20.',
@@ -43,7 +43,7 @@ RF.ort({
         'Auch die Farben täuschen dich ein wenig. Das kräftige Blau, Rot und Gold in diesen Höhlen stammt aus späteren Übermalungen. Wie es ursprünglich aussah, versuchen Forscher mit Laserscans herauszufinden. 2020 ging sogar eine Kopie von Höhle 12 auf Reisen, in Originalgröße und in Teilen aus dem Drucker.' ],
       schau: 'Such die Figur, die mit den Fingern schnippt statt ein Instrument zu halten. Sie wird gern die Dirigentin genannt.',
       f: [['Dargestellte Instrumente', 'mehrere Hundert']], zeit: [['ereignis-zhangqian', 'Zhang Qian und die Seidenstraße']] },
-    { id: 'yu-tanyao', n: 'Höhlen 16 bis 20: fünf Kaiser als Buddhas', hz: '昙曜五窟', py: 'Tán Yào wǔ kū', bild: ['yu-buddha20', 'yu-buddha20b'], wo: 'Im westlichen Teil. Höhle 20 ist die mit dem Buddha im Freien.',
+    { id: 'yu-tanyao', n: 'Höhlen 16 bis 20: fünf Kaiser als Buddhas', hz: '昙曜五窟', py: 'Tányào wǔ kū', bild: ['yu-buddha20', 'yu-buddha20b'], wo: 'Im westlichen Teil. Höhle 20 ist die mit dem Buddha im Freien.',
       t: [
         'Das ist das Gesicht von Yungang. Hier, in Höhle 20, sitzt ein fast vierzehn Meter hoher Buddha mitten im Tageslicht. Geplant war das nicht. Die vordere Felswand stürzte schon früh ein, und seitdem schaut er hinaus ins Land.',
         'Sieh dir das Gesicht genau an: breite Wangen, schmale Nase, ein feiner Schnurrbart und ein Lächeln, das kaum zu fassen ist. So stellte man sich in Indien und Zentralasien einen Erleuchteten vor. Seine Schultern sind die eines Herrschers.',
@@ -80,7 +80,7 @@ RF.ort({
         'Die Stangen sind gar nicht der Trick. Viele von ihnen tragen kaum Gewicht, und man erzählt, dass die frühesten Bauten ganz ohne sie auskamen. Angeblich fügte man sie hinzu, weil sich niemand hinauftraute. Das eigentliche Geheimnis steckt im Berg. Tief in den Fels sind waagerechte Löcher geschlagen, in denen kräftige Holzbalken sitzen. Der größte Teil jedes Balkens liegt unsichtbar im Stein, nur das Ende schaut heraus und trägt den Boden. Wie eine Schublade, die man nur ein Stück herauszieht.',
         'Auch die Lage ist klug gewählt. Die Wand wölbt sich nach innen, sodass der Fels wie ein Dach vor Regen und Steinschlag schützt. Die Sonne kommt nur wenige Stunden am Tag hin und bleicht das Holz kaum aus. Und wenn unten der Fluss über die Ufer trat, saßen die Mönche trocken.',
         'Warum überhaupt so weit oben? Nach der Überlieferung wünschte man sich einen Ort, an dem man weder Hahn noch Hund hört.' ],
-      schau: 'Such am Felsen unterhalb des Klosters die großen Schriftzeichen 壮观, großartig. Sie werden dem Dichter Li Bai zugeschrieben. Das erste hat einen Punkt zu viel, weil es ihm ein bisschen großartiger als großartig vorkam.',
+      schau: 'Such am Felsen unterhalb des Klosters die zwei großen roten Schriftzeichen. Was an ihnen nicht stimmt, hörst du gleich.',
       f: [['Gegründet', '491'], ['Berg', 'Heng Shan, einer der fünf heiligen Berge']], zeit: [['ereignis-libai', 'Der Dichter Li Bai'], ['epoche-teilung', 'Zeit der Teilung']] },
     { id: 'hk-steg', n: 'Auf den Stegen', hz: '栈道', py: 'zhàndào', bild: ['hk-steg', 'hk-oben'], wo: 'Oben im Kloster. Hör diese Station vor dem Aufstieg, oben brauchst du beide Hände.',
       t: [
@@ -94,7 +94,7 @@ RF.ort({
     { id: 'hk-drei', n: 'Drei Lehrer in einem Raum', hz: '三教殿', py: 'Sānjiàodiàn', bild: ['hk-halle'], wo: 'In der Halle der Drei Religionen, ziemlich weit oben.',
       t: [
         'In einer der höchsten Hallen sitzen drei Männer nebeneinander, die sich nie begegnet sind. In der Mitte der Buddha, links und rechts von ihm {Laozi|老子|Lǎozǐ} und Konfuzius. Eine Religion aus Indien und zwei Lehren aus China, unter einem Dach von wenigen Quadratmetern.',
-        'In Europa wäre das schwer vorstellbar gewesen. Dort führte man über solche Unterschiede Kriege. In China gab es zwar auch Verfolgungen, wie du in Yungang gehört hast. Im Alltag aber nahmen die Menschen von allem etwas. Man sagt: In der Amtsstube ist ein Chinese Konfuzianer, im Garten Daoist, und wenn es ans Sterben geht, Buddhist.',
+        'In Europa wäre das schwer vorstellbar gewesen. Dort führte man über solche Unterschiede Kriege. In China gab es zwar auch Verfolgungen, unter anderem hier im Norden im 5. Jahrhundert. Im Alltag aber nahmen die Menschen von allem etwas. Man sagt: In der Amtsstube ist ein Chinese Konfuzianer, im Garten Daoist, und wenn es ans Sterben geht, Buddhist.',
         'Die drei beantworten verschiedene Fragen. Konfuzius fragt: Wie verhalte ich mich richtig gegenüber anderen? Laozi fragt: Wie lebe ich im Einklang mit der Natur, ohne mich ständig anzustrengen? Und der Buddha fragt: Wie werde ich frei vom Leiden?',
         'Es gibt noch eine praktische Erklärung. Das Kloster lag an einer alten Straße, und ein weiteres Gasthaus gab es weit und breit nicht. Reisende aller Überzeugungen sollten sich hier willkommen fühlen und etwas spenden. Toleranz war auch ein gutes Geschäftsmodell.' ],
       schau: 'Vergleich die drei Haltungen: der Buddha gelassen, Laozi mit weißem Bart, Konfuzius ernst wie ein Lehrer vor der Klasse.',
@@ -139,7 +139,7 @@ RF.ort({
       t: [
         'Vielleicht hast du in der Verbotenen Stadt schon eine Mauer mit neun Drachen gesehen. Jetzt kommt die große Schwester. Diese hier ist über fünfundvierzig Meter lang und acht Meter hoch, damit ist sie deutlich größer und fast vierhundert Jahre älter.',
         'Sie gehörte zu einem Palast. {Zhu Gui|朱桂|Zhū Guì} war der dreizehnte Sohn des ersten Ming-Kaisers. Sein Vater schickte die Söhne an die Grenzen, damit sie das Reich schützten. Zhu Gui bekam Datong und galt als schwieriger Mensch. Man erzählt, er sei eifersüchtig gewesen, weil ein Bruder in Peking lebte, also ließ er sich etwas Prächtigeres bauen als alle anderen.',
-        'Der Palast brannte am Ende der Ming-Zeit vollständig nieder. Übrig blieb nur diese Wand. Sie stand dem Tor gegenüber und sollte böse Geister abhalten, denn die können, wie du weißt, nur geradeaus.',
+        'Der Palast brannte am Ende der Ming-Zeit vollständig nieder. Übrig blieb nur diese Wand. Sie stand dem Tor gegenüber und sollte böse Geister abhalten, denn die können angeblich nur geradeaus.',
         'Die Drachen bestehen aus mehreren Hundert glasierten Kacheln. Zähl an einer Pfote die Krallen. Es sind vier, nicht fünf. Fünf standen nur dem Kaiser zu, und so weit ging der Mut des Prinzen dann doch nicht.',
         'Davor liegt ein schmales Wasserbecken. Wenn der Wind darüberstreicht, bewegen sich die Drachen im Spiegelbild.' ],
       schau: 'Kein Drache ist wie der andere. Achte auf Farbe, Blickrichtung und darauf, welcher am wütendsten aussieht.',

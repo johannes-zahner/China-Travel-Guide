@@ -1,5 +1,5 @@
 /* Weitere Stationen: Pandas, Teehäuser und Klöster in Chengdu, Teeberg Mengding. */
-RF.mehr('pandas', ['pa-station', 'pa-vorfahr', 'pa-bambus', 'pa-sprache', 'pa-pfleger', 'pa-babys', 'pa-rot', 'pa-star', 'pa-wildnis'], [
+RF.mehr('pandas', ['pa-station', 'pa-bambus', 'pa-sprache', 'pa-pfleger', 'pa-babys', 'pa-rot', 'pa-star', 'pa-vorfahr', 'pa-wildnis'], [
   { id: 'pa-vorfahr', n: 'Das Tier, das Eisen fraß', hz: '食铁兽', py: 'shítiěshòu', bild: ['pa-vorfahr'], ep: 'frueh han qing', wo: 'Im Pandamuseum auf dem Gelände. Gut für die Mittagszeit, wenn draußen alle schlafen.',
     t: [
       'Fang mit einem Zahn an. Vor etwa acht Millionen Jahren lebte im Süden Chinas ein kleiner Bär, der schon ein bisschen Bambus kaute. Vor zwei Millionen Jahren war daraus ein Panda geworden, aber nur so groß wie ein kräftiger Hund. Zur Zeit der Mammuts lief er bis in die Gegend von Peking herum, und nach Süden bis Vietnam. Der Panda in den Bergen ist also ein Flüchtling. Er lebt dort, wo die Menschen keine Felder anlegen konnten.',
@@ -16,7 +16,7 @@ RF.mehr('pandas', ['pa-station', 'pa-vorfahr', 'pa-bambus', 'pa-sprache', 'pa-pf
       'Forscher in Sichuan haben jahrelang Mikrofone in Gehege gehalten und die Laute sortiert. Sie zählten dreizehn verschiedene. Ein Junges ruft ungefähr „gi gi“, wenn es Hunger hat, „wau wau“, wenn ihm etwas nicht passt, und „ku ku“, wenn alles schön ist. Erwachsene bellen, wenn sie wütend sind, und schnauben, wenn jemand zu nahe kommt. Männchen auf Brautschau blöken wie ein Lamm. Antwortet das Weibchen mit Zwitschern, ist das ein gutes Zeichen.',
       'Den größten Teil sagen sie einander aber mit Gerüchen. Pandas leben allein und treffen sich selten. Also hinterlassen sie Nachrichten an Bäumen, wie an einem schwarzen Brett. Sie reiben ihr Hinterteil an der Rinde oder heben das Bein. Manche Männchen machen dafür sogar einen Handstand. Je höher die Marke, desto größer wirkt der Absender.',
       'Ein anderer Panda kommt Tage später vorbei, schnuppert und weiß Bescheid: Wer war das, wie alt, Mann oder Frau, und ist sie gerade zu haben? Weibchen sind ja nur wenige Tage im Jahr interessiert.',
-      'Diese Tage liegen meist zwischen März und Mai. Es kann also sein, dass du mitten in die Liebeszeit gerätst. Sei rücksichtsvoll und starr nicht. Obwohl, die anderen starren alle.',
+      'Diese Tage liegen meist zwischen März und Mai. Es kann also sein, dass du mitten in die Liebeszeit gerätst. Sei rücksichtsvoll und starr nicht.',
     ],
     schau: 'Achte auf dunkle, glatt geriebene Stellen an Bäumen und Pfosten. Das ist ihr schwarzes Brett.',
     f: [['Erforschte Laute', '13'], ['Paarungszeit', 'etwa März bis Mai'], ['Lebensweise', 'Einzelgänger']],
@@ -93,7 +93,7 @@ RF.mehr('teehaeuser', ['te-ankommen', 'te-schale', 'te-ohren', 'te-politik', 'te
     t: [
       'Links Gucci, rechts Hermès, dazwischen ein Mönch mit einem Besen. In China gibt es wenige Orte, an denen zwei Welten so dicht nebeneinander wohnen.',
       '756 war die Welt der Tang untergegangen. Der General An Lushan hatte die Hauptstadt erobert. Kaiser {Xuanzong|玄宗|Xuánzōng} war mit wenigen Getreuen über die Berge nach Chengdu geflohen. Unterwegs hatten seine eigenen Soldaten den Tod seiner geliebten {Yang Guifei|杨贵妃|Yáng Guìfēi} erzwungen. Hier sah der alte Mann, wie ein Mönch auf der Straße Reisbrei an Hungernde verteilte und für das Land betete. Er schenkte ihm Land und schrieb eigenhändig den Namen für ein Kloster: {Große Güte|大慈|Dàcí}.',
-      'Es wurde riesig. Sechsundneunzig Höfe soll es gehabt haben und Tausende Wandbilder. Während im Norden Krieg herrschte, flohen die besten Maler nach Chengdu und arbeiteten hier. Der Dichter {Su Shi|苏轼|Sū Shì} kam zweihundert Jahre später und nannte die Bilder unübertroffen.',
+      'Es wurde riesig. Sechsundneunzig Höfe soll es gehabt haben und Tausende Wandbilder. Während im Norden Krieg herrschte, flohen die besten Maler nach Chengdu und arbeiteten hier. Der Dichter {Su Shi|苏轼|Sū Shì} kam im 11. Jahrhundert und nannte die Bilder unübertroffen.',
       'Vor den Toren fanden Märkte statt, für Seide, für Arznei, für Laternen. Kirche und Shopping lagen hier also schon in der Song-Zeit nebeneinander. Taikoo Li ist im Grunde sehr traditionell.',
       'Von den Bildern ist nichts geblieben. 1435 brannte fast alles nieder, und später kam noch der Krieg. Heutige Hallen sind aus der Qing-Zeit. Das Kloster behauptet auch, hier sei Xuanzang Mönch geworden. Dass es in Chengdu war, stimmt. In welchem Kloster, darüber streiten die Gelehrten.',
     ],
@@ -152,7 +152,7 @@ RF.mehr('mengdingshan', ['md-berg', 'md-sorten', 'md-kanne', 'md-ernte', 'md-tia
       'Teetrinken und Buddhismus sind in China zusammen groß geworden. Wer stundenlang meditiert, schläft leicht ein. Tee hält wach und macht nicht betrunken. Eine Legende erzählt das drastischer. Dem Mönch {Bodhidharma|达摩|Dámó} fielen beim Meditieren die Augen zu. Vor Wut schnitt er sich die Lider ab und warf sie auf den Boden. Daraus wuchs der erste Teestrauch.',
       'Auf dem Mengding hatten die Klöster das Geschäft genau aufgeteilt. Die einen pflegten die Büsche, andere durften pflücken. Wieder andere rösteten und rollten, und einer prüfte am Ende die Qualität. So konnte niemand schummeln, denn jeder war auf die anderen angewiesen. Man könnte es ein sehr frommes Kartell nennen.',
       'Der Name von {Wu Lizhen|吴理真|Wú Lǐzhēn}, dem legendären ersten Teepflanzer, ist auch hier überall. Er soll an diesem Platz in einer Hütte gelebt haben. Seine Statue sitzt in der Halle, in der man in einem gewöhnlichen Tempel den Buddha erwartet.',
-      'Wenn irgendwo ein Tisch frei ist, bleib. Es gibt schlechtere Orte, um eine Stunde auf besseres Wetter zu warten. Es wird vermutlich nicht besser.',
+      'Wenn irgendwo ein Tisch frei ist, bleib. Es gibt schlechtere Orte, um eine Stunde auf besseres Wetter zu warten.',
     ],
     schau: 'Schau an den Ginkgostämmen hoch. Auf der feuchten Rinde wachsen Moose, Farne und manchmal ein ganzer kleiner Garten.',
     f: [['Name', 'Der Himmel ist das Dach'], ['Bäume', 'alte Ginkgos'], ['Arbeitsteilung', 'pflanzen, pflücken, herstellen, prüfen']],
