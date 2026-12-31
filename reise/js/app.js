@@ -184,7 +184,12 @@
     } catch { if ($('ladestand')) $('ladestand').textContent = `Nach ${n} von ${f.length} Dateien abgebrochen. Prüf die Verbindung und tipp noch einmal, es geht an derselben Stelle weiter.`; }
     k.disabled = false;
   }
-  if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    const vorher = navigator.serviceWorker.controller;
+    navigator.serviceWorker.register('sw.js').then(r => addEventListener('visibilitychange', () => { if (!document.hidden) r.update().catch(() => {}); })).catch(() => {});
+    // Neue Fassung geladen: Seite neu öffnen, aber nie mitten in einer Station.
+    navigator.serviceWorker.addEventListener('controllerchange', () => { if (!vorher) return; const neu = () => location.reload(); if (ton.paused) neu(); else ton.addEventListener('pause', neu, { once: true }); });
+  }
 
   addEventListener('hashchange', zeig); zeig();
 }
