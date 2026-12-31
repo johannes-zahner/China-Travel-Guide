@@ -35,7 +35,10 @@
 <script>
 /* Sammelstelle für alle Inhalte. Inhaltsdateien rufen RF.stadt und RF.ort auf. */
 const RF = { staedte: [], orte: {}, bilder: {}, ton: {}, hinweise: null,
-  stadt(s) { this.staedte.push(s); }, ort(o) { this.orte[o.id] = o; } };
+  stadt(s) { this.staedte.push(s); }, ort(o) { this.orte[o.id] = o; },
+  /* Weitere Stationen für einen Ort (mehr-*.js): reihe ist die Reihenfolge des Rundgangs. Was dort fehlt, kommt ans Ende. */
+  mehr(id, reihe, neue) { const o = this.orte[id]; if (!o) return; const alle = [...o.stationen, ...neue], platz = x => { const i = reihe.indexOf(x.id); return i < 0 ? 999 : i; };
+    o.stationen = alle.sort((a, b) => platz(a) - platz(b)); } };
 </script>
 <script src="js/inhalt/bilder.js"></script>
 <script src="js/inhalt/orte.js"></script>
@@ -49,6 +52,14 @@ const RF = { staedte: [], orte: {}, bilder: {}, ton: {}, hinweise: null,
 <script src="js/inhalt/datong.js"></script>
 <script src="js/inhalt/xian.js"></script>
 <script src="js/inhalt/chengdu.js"></script>
+<script src="js/inhalt/mehr-peking-1.js"></script>
+<script src="js/inhalt/mehr-peking-2.js"></script>
+<script src="js/inhalt/mehr-peking-3.js"></script>
+<script src="js/inhalt/mehr-datong.js"></script>
+<script src="js/inhalt/mehr-xian-1.js"></script>
+<script src="js/inhalt/mehr-xian-2.js"></script>
+<script src="js/inhalt/mehr-chengdu-1.js"></script>
+<script src="js/inhalt/mehr-chengdu-2.js"></script>
 <script src="js/inhalt/unterwegs.js"></script>
 <script src="js/inhalt/ton.js"></script>
 <script src="js/plaene.js"></script>

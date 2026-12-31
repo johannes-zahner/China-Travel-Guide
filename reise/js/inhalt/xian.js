@@ -78,7 +78,7 @@ RF.ort({
 RF.ort({
   id: 'shaanxi-museum', stadt: 'xian', n: 'Historisches Museum Shaanxi', hz: '陕西历史博物馆', py: 'Shǎnxī Lìshǐ Bówùguǎn', bild: 'sm-pferd',
   k: 'Tausend Jahre Hauptstadt in einem Haus. Die besten Stücke fanden Bauern, Bauarbeiter und Schulkinder.',
-  dauer: '3 Stunden',
+  dauer: '3–4 Stunden',
   praktisch: { stand: '30. Dezember 2026', quelle: ['Ctrip und Sina, nicht amtlich bestätigt', 'https://gs.ctrip.com/html5/you/sight/7/1446.html'], z: [
     ['Wichtig', 'Die Karten sind schnell weg. Neue Tage werden fünf Tage vorher freigegeben, zuletzt um 17 Uhr chinesischer Zeit.'],
     ['Buchen', 'Mit Reisepass über den offiziellen WeChat-Auftritt des Museums. Bitte euer Hotel um Hilfe, falls es nicht klappt.'],
@@ -181,7 +181,7 @@ RF.ort({
 RF.ort({
   id: 'stadtmauer-xian', stadt: 'xian', n: 'Stadtmauer von Xi’an', hz: '西安城墙', py: 'Xī’ān Chéngqiáng', bild: 'sx-mauer',
   k: 'Fast vierzehn Kilometer rundherum, und oben fährst du mit dem Fahrrad.',
-  dauer: '2–3 Stunden, mit Stelenwald einen halben Tag',
+  dauer: '2–3 Stunden auf der Mauer, mit allen Stationen einen ganzen Tag',
   praktisch: { stand: '30. Dezember 2026', quelle: ['Trip.com und Reiseportale, nicht amtlich bestätigt', 'https://gs.ctrip.com/html5/you/sight/xian7/1449.html'], z: [
     ['Geöffnet', 'Etwa 8 bis 22 Uhr, am Südtor. Andere Aufgänge schließen teils früher oder sind zeitweise zu.'],
     ['Eintritt', 'Zuletzt etwa 54 Yuan. Prüf den Preis vor Ort.'],
@@ -210,7 +210,7 @@ RF.ort({
 RF.ort({
   id: 'wildganspagode', stadt: 'xian', n: 'Große Wildganspagode', hz: '大雁塔', py: 'Dà Yàn Tǎ', bild: 'wp-turm',
   k: 'Ein Mönch läuft bis Indien und zurück, und dieser Turm bewahrt sein Gepäck auf.',
-  dauer: '2 Stunden, abends mehr',
+  dauer: '2–3 Stunden, mit der Umgebung einen ganzen Tag',
   praktisch: { stand: '30. Dezember 2026', quelle: ['Reiseportale, nicht amtlich bestätigt', 'https://www.wanderinchina.com/zh/destinations/xian/giant-wild-goose-pagoda/'], z: [
     ['Geöffnet', 'Tempel Daci’en etwa 8 bis 17:30 Uhr, je nach Saison.'],
     ['Eintritt', 'Der Tempel kostet Eintritt, das Besteigen des Turms noch einmal extra.'],

@@ -140,3 +140,130 @@ yl-gruben | 2011 Han Yang Ling, Tomb of Han Jingdi 50.jpg | Tonfiguren, erst hal
 yl-tiere | Xian-Yangling-44-Tiere und Menschen-2012-gje.jpg | Tiere und Diener für das Jenseits
 yl-figuren | 2011 Han Yang Ling, Tomb of Han Jingdi 04.jpg | Die Figuren in ihrer Grube, ohne Arme und Kleider
 yl-gesicht | Painted earthenware tomb figurine of a warrior. From the tomb of Emperor Jing (reigned 157 BC - 141 BC). Yangling Mausoleum, Xianyang, Shaanxi, China.jpg | Bemalter Krieger mit Resten von Farbe
+# Weitere Stationen
+pa-sprache | PandaChengdu.JPG | Zwei Pandas in der Station Chengdu
+pa-pfleger | Panda feeding platform - Panda Research Centre, Chengdu (1483849234).jpg | Futterplatz in der Panda-Station
+te-kuanzhai | Chengdu travel 045 (36150300546).jpg | In den Kuanzhai-Gassen
+te-wenshu | Wenshu Monastery (4110719662).jpg | Innenhof des Klosters Wenshu
+te-oper | DSC 0965 (17098405017).jpg | Maskenwechsel in der Sichuan-Oper
+te-daci | Details of Daci Temple & Tai Koo Li Chengdu 12 13 45 426000.jpeg | Alte Dächer und Hochhäuser am Daci-Tempel
+te-wangjiang | Wangjiang Tower - Wangjianglou Park - Chengdu, China - DSC06034.jpg | Der Turm im Wangjianglou-Park
+te-xuetao | Xue Tao statue - Wangjianglou Park - Chengdu, China - DSC05899.jpg | Statue der Dichterin Xue Tao im Bambus
+md-sorten | Sejak, ujeon, hwangcha tea leaves.jpg | Dieselbe Pflanze, verschieden verarbeitet: zwei grüne Tees und ein gelber, hier aus Korea
+sa-stadt | Muzeo Sanxingdui 09.jpg | Gefäße aus Ton im Museum
+sa-jade | 20250519 Jade zhang with worshipping mountains pattern in the Sanxingdui Museum.jpg | Die Jadeklinge mit den eingeritzten Opferszenen
+sa-rad | 20250519 Bronze sun-shaped object in the Sanxingdui Museum.jpg | Das Sonnenrad aus Bronze
+sa-tiere | 三星堆-铜神兽 Sanxingdui bronze mythical beast.jpg | Ein Fabeltier aus Bronze
+sa-vogel | Guanghan-Sanxingdui-Museum-46-2012-gje.jpg | Der Hahn, gut 14 Zentimeter hoch
+dj-qinyan | 都江堰, 2005-07-12 01.jpg | Blick vom Hang auf die geteilten Flussarme
+dj-bruecke2 | Anlan Suspension Bridge-1.jpg | Die Hängebrücke Anlan
+dj-feisha | Dujiang Weir Baopingkou and Lidui.jpg | Der Hügel Lidui am Flaschenhals
+dj-nanqiao | Nanqiao Riverside Night View (南桥夜景).jpg | Die Südbrücke bei Nacht
+dj-nanqiao2 | 都江堰南桥 2024-05-01 06.jpg | Bemalte Decke der Südbrücke
+pa-vorfahr | Ailuropoda microta.jpg | Schädel eines Zwergpandas
+pa-star | Huahua sitting on the ground.jpg | Hua Hua
+pa-wildnis | 20260907 Pandas at Wolong National Nature Reserve image 73.jpg | Bergwald im Schutzgebiet Wolong
+pa-affen | Goldstumpfnasen (Rhinopithecus roxellana).jpg | Goldstumpfnasen
+sa-box | Sanxingdui Museum 20260512-1.jpg | Das Museum in Sanxingdui
+sa-werkstatt | 三星堆文物保护与修复馆 Sanxingdui Cultural Relics Protection And Restoration Hall.jpg | In der Restaurierungswerkstatt von Sanxingdui
+sa-vogelmann | 三星堆出土文物2.png | Der Teil aus Grube acht: ein Mann im Handstand
+yu-eingang | 20230609 Lingyan Si.jpg | Der neu gebaute Tempel am Eingang
+yu-hoehle3 | 20230609 Cave 3 of Yungang caves.jpg | Der große Buddha in Höhle 3
+yu-hoehle8 | Datong 157.jpg | Reliefs am Eingang von Höhle 8
+yu-hoehle9 | China - Yungang Grottoes 11 (135943648).jpg | Portal in Höhle 9
+yu-hoehle10 | Buddha datong.jpg | Bemalte Reliefs in Höhle 10
+yu-hoehle11 | 云冈石窟之第11窟 05.jpg | Nischen in Höhle 11
+yu-hoehle13 | 云冈石窟之第13窟 06.jpg | Die kleine Figur stützt den Arm des Riesen in Höhle 13
+yu-hoehle17 | Yungang Grottoes Cave 17 1.jpg | Der Maitreya in Höhle 17
+yu-hoehle18 | 云冈石窟第18窟右壁脸部特写.jpg | Figuren in Höhle 18
+yu-hoehle19 | Datong Yungang Shiku 2013.08.29 15-16-11.jpg | Der große Buddha in Höhle 19
+hk-schrift | Hunyuan Xuankong Si 2013.08.30 09-07-13.jpg | „Großartig“, mit einem Punkt zu viel
+hk-tuerme | Hanging Monastery near Datong, China 03.JPG | Dächer und Treppen am Fels
+hk-figuren | Sculptures in the Hanging Temple 3.jpg | Buddha in einer der kleinen Hallen
+hk-berg | Zhenyuan Dian, Heng Shan, Shanxi.jpg | Tempel auf dem Heng Shan
+da-trommel | Datong 181.jpg | Der Trommelturm von Datong
+da-moschee | 大同清真大寺 (54579120624).jpg | Die Große Moschee von Datong
+da-huayan-oben | 华严寺大雄宝殿月台上望向雨中的大雄宝殿.jpg | Die Haupthalle des oberen Huayan-Tempels
+da-pagode | 华严寺华严宝塔 (54578943131).jpg | Die neue Holzpagode
+da-prinz | 代王府棂星门 2025-06-01 (54578937826).jpg | Der Eingang zum Palast
+yx-tafeln | 24应县辽释迦塔2.jpg | Schrifttafeln an der Pagode
+yx-konsolen | Fogongsi ang.JPG | Konsolen unter dem Dach
+yx-oben | Wutai 2009 360.jpg | Buddhafiguren in einem der oberen Stockwerke
+yx-retten | 1963-05 1963年 山西应县塔.jpg | Die Pagode im Jahr 1963
+ht-steine | Star-Stones, Temple of Heaven, Beijing.jpg | Die Sieben-Sterne-Steine
+ht-weg | Danbi Bridge, Beijing.jpg | Der erhöhte Weg, in der Mitte die Bahn des Himmels
+ht-rauch | Beijing - Temple of Heaven Park IMG 5035 Ritual Offering Firewood Stove.jpg | Der grün glasierte Opferofen
+ht-fasten | Hall of Abstinence east gate 1.JPG | Mauer und Graben des Fastenpalasts
+ht-musik | 天坛公园神乐署0.jpg | Die Halle des Musikamts
+sp-audienz | Imperial Summer Palace2.jpg | Die Audienzhalle
+sp-theater | 20090530 Beijing Summer Palace 8617.jpg | Die dreistöckige Bühne
+sp-cixi | Empress Dowager Cixi - Hair 2 - Dress 4 - Pic 1.jpg | Cixi auf ihrem Thron, um 1903
+sp-bronze | Summer Palace (4677396545).jpg | Der Bronzepavillon am Hang
+sp-rueckseite | Gfp-beijing-summer-garden-palace-towers-on-the-temple.jpg | Tibetische Tempel an der Rückseite des Hügels
+sp-tibet | Beijing (November 2016) - 718.jpg | Ein Turm im tibetischen Stil
+sp-suzhou | Peking Sommerpalast Suzhou Street-20071020-RM-104408.jpg | Die Suzhou-Straße
+sp-harmonie | Garden of Harmonious Pleasures in the Summer Palace.JPG | Der Garten der Harmonie
+sp-damm | Summer Palace, Beijing- Xiuyi Bridge (16179917536).jpg | Abend am Westdamm
+sp-jadeguertel | Bridge at Summer Palace in Beijing.jpg | Die Jadegürtelbrücke
+ti-fahne | Beijing flaga.jpg | Der Fahnenmast auf dem Platz
+ti-sheji | 五色土.jpg | Der Altar mit den fünf Farben Erde
+ti-ketteler | 保卫和平坊 1.jpg | Der frühere Ketteler-Bogen, heute im Zhongshan-Park
+ti-taimiao | 北京太庙享殿2021 (2).jpg | Die Haupthalle des Ahnentempels
+ti-halle | Great Hall of the People 3.jpg | Die Große Halle des Volkes
+ti-museum | CMS 30 years exhibition.jpg | In der Eingangshalle des Nationalmuseums
+ti-ding | 20251026 Hou Mu Wu Ding 01.jpg | Das Houmuwu-Ding, über 800 Kilo Bronze
+ti-dashilan | Chaoyang, Beijing, China - panoramio (92).jpg | In der Gasse Dashilan
+la-koenige | Beijing-Lamakloster Yonghe-18-Halle der himmlischen Koenige-Meitraya Buddha-gje.jpg | Der lachende Buddha der Zukunft
+la-sumeru | LamaTempleXumiMountain.jpg | Der Weltenberg Sumeru aus Bronze
+la-falun | Great Lama Temple Beijing IMG 5803 Hall of the Wheel of Dharma - Tsongkhapa.jpg | Tsongkhapa in der Halle des Dharma-Rads
+la-tanz | Maskirte Lamas beim Fest der Teufelaustreibung 2.jpg | Maskentanz im Lamatempel, historische Aufnahme
+la-gasse | 北京国子监街.jpg | Die Guozijian-Straße
+la-zypresse | Beijing Confucius Temple 2009-07-03 16-41-40 DSC-H2 DSC06662 (40256104253).jpg | Alte Zypressen im Konfuziustempel
+la-biyong | 65778-Beijing-Confucious-Temple (28681284836).jpg | Die Halle Biyong
+la-glasurbogen | 65784-Beijing-Confucious-Temple (28096405294).jpg | Der Ehrenbogen der Akademie
+hu-yandai | Yandai Xiejie 3.jpg | In der Tabakspfeifengasse
+hu-qingling | Former Residence of Soong Ching-ling, Beijing 1.jpg | Der Eingang zur Residenz von Song Qingling
+hu-gong | Princegong0206 (2612036797).jpg | Ein Tor der Prinzenresidenz
+hu-gong-garten | Gongwangfu Garden.JPG | Der Garten des Prinzen Gong
+hu-meilanfang | 梅兰芳.png | Mei Lanfang
+hu-douzhi | Douzhi.JPG | Douzhi mit frittierten Teigringen und Gemüse
+hu-juer | 菊儿胡同 ju er hu tong - panoramio.jpg | In der Gasse Ju’er
+gm-juyongguan | Great Wall of China at Juyongguan IMG 6063.jpg | Türme am Juyong-Pass
+gm-wolkenterrasse | Yuntai south arch.jpg | Das Tor der Wolkenterrasse
+gm-jiankou | Bare rock on the Great Wall of China at Jiankou.jpg | Die unrestaurierte Mauer bei Jiankou
+my-ankommen | China-Grosse Mauer-220-Souvenirs-2012-gje.jpg | Marktstände unterhalb der Mauer
+my-seilbahn | Beijing (November 2016) - 568.jpg | Gondeln über dem Tal
+my-turm20 | China-Grosse Mauer-192-Treppen-2012-gje.jpg | Steile Stufen bei Mutianyu
+my-henkel | China-Grosse Mauer-106-Henkel-2012-gje.jpg | Der Gedenkstein von Henkel
+tk-restaurierung | Terracotta Warriors & Horses of Qin Shihuang, Pit 1.jpg | Ein Pferd in Arbeit, hinten in Grube 1
+tk-pferd | Qin Terracotta Horses, Pit 1 Restoration Area.jpg | Wagenpferde in Grube 1
+tk-reiter | Soldier Horse.JPG | Reiter mit seinem Pferd aus Grube 2
+tk-steinpanzer | Qin Shihuang Stone Armor Suit.jpg | Panzer aus Kalksteinplättchen
+tk-akrobat | Dinastia qin, acrobata robusto, dal sito del mausoleo di xi'an, 221-206 ac. 01.jpg | Der starke Mann
+tk-beamte | Qin Terracotta Figure from K0006 Pit (9897967003).jpg | Ein Beamter aus Ton
+tk-arbeiter | Qin State Warring States Pottery Roof Tile End (40501817013; cropped).jpg | Dachziegel aus dem Staat Qin
+tk-kaiser | Qinshihuangdi3.jpg | Der Erste Kaiser, erst viele Jahrhunderte später gemalt
+sm-urzeit | 2023-10-10 陕西历史博物馆展览 Collections of the Shaanxi History Museum 01.jpg | Schale aus der Jungsteinzeit
+sm-bronze | Middle Western Zhou Bronze Gui (9928265015).jpg | Opfergefäß aus der Zeit der Zhou
+sm-ochse | Middle Western Zhou Bronze Ox-shaped Zun 01a.jpg | Gefäß in Gestalt eines Ochsen
+sm-lampe | Han Bronze Oil Lamp Duck & Fish Motif (47477969331).jpg | Die Lampe mit Gans und Fisch
+sm-raeucher | Western Han Gilt Incense Burner (9932974043).jpg | Der vergoldete Räucherofen
+sm-damen | Li Xian's tomb, palace ladies.jpg | Hofdamen aus dem Grab des Prinzen Li Xian
+sm-yongtai | Tomb of Princess Yongtai (9906269766).jpg | Hofdamen aus dem Grab der Prinzessin Yongtai
+mv-schatten | 'Young Lady', 19th century, shadow puppet from Shaanxi Province, Lin Liu-Hsin Museum.JPG | Schattenfigur aus Shaanxi, 19. Jahrhundert
+mv-suesses | 2010 CHINE (4573381099).jpg | Frisch vom Blech im Muslimischen Viertel
+mv-gasse | Calle Beiyuanmen - 2026 - 2.jpg | Beiyuanmen am Abend
+mv-zhenghe | Daxuexi Alley Mosque.jpg | Die Moschee in der Daxuexi Xiang
+mv-stadtgott | The Temple of the Town Deity in Xi'an 17 2013-09.jpg | Die Halle des Stadtgotts
+sx-shuyuan | 西安书门院 1.jpg | Die Pagode am Eingang der Shuyuanmen
+sx-westtor | Anding Gate of Xi'an City Wall (Oct 2, 2024).jpg | Das Westtor
+sx-lama | Guangren Temple 10 2011-07.JPG | Goldene Dächer im Kloster Guangren
+sx-osttor | Xi'an City Wall East Gate (9911938154).jpg | Das Osttor Changle
+sx-1936 | 张学良公馆 - panoramio.jpg | Die Residenz von Zhang Xueliang
+sx-zhang | Zhang Xueliang and Chiang Kai-shek5.jpg | Zhang Xueliang und Chiang Kai-shek
+wp-tempel | Daci'en Temple (54074816056).jpg | Im Tempel der Großen Mutterliebe
+wp-stelen | Sheng jiao xu.jpg | Schrift von Chu Suiliang, Abrieb
+wp-sanzang | Statue of Xuanzang in the Giant Wild Goose Pagoda, Xi'an.jpg | Xuanzang
+wp-lichter | Great Tang All Day Mall 51844-Xian (27740311750).jpg | Abends auf der Tang-Straße
+wp-qujiang | Tang Park Xian 3054.jpg | Der Pavillon der Purpurwolken bei Nacht
+wp-qinglong | 西安青龙寺-世界和平祈念塔.jpg | Im Tempel des Grünen Drachen

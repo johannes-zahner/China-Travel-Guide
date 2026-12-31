@@ -1,7 +1,7 @@
 RF.ort({
   id: 'himmelstempel', stadt: 'peking', n: 'Himmelstempel', hz: '天坛', py: 'Tiāntán', bild: 'ht-ernte',
   k: 'Hier kniete der mächtigste Mann der Welt nieder. Ein Park, in dem jede Zahl etwas bedeutet.',
-  dauer: '2–3 Stunden',
+  dauer: '3–4 Stunden',
   praktisch: { stand: '30. Dezember 2026', quelle: ['Reiseportale und Presse, nicht amtlich bestätigt', 'https://travel.sina.cn/2026-10-29/detail-iniwvwri5447570.d.html?vt=4'], z: [
     ['Geöffnet', 'Der Park öffnet im März gegen 6:30 Uhr und schließt am Abend. Die Hallen und der Altar öffnen später und schließen am Nachmittag.'],
     ['Montags', 'Halle der Ernteopfer, Echomauer und Himmelsaltar sind dann ganz oder zeitweise geschlossen. Leg den Besuch auf einen anderen Tag.'],

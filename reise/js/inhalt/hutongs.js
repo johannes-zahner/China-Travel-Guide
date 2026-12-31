@@ -1,7 +1,7 @@
 RF.ort({
   id: 'hutongs', stadt: 'peking', n: 'Hutongs', hz: '胡同', py: 'hútòng', bild: 'hu-gasse',
   k: 'Graue Gassen, rote Türen und das Leben dazwischen. Hier ist Peking am meisten bei sich.',
-  dauer: 'einen halben Tag',
+  dauer: 'einen halben bis ganzen Tag',
   praktisch: { stand: '30. Dezember 2026', quelle: ['Eigene Zusammenstellung, Öffnungszeiten vor Ort prüfen', 'https://de.wikipedia.org/wiki/Hutong'], z: [
     ['Startpunkt', 'U-Bahn-Linie 8, Station Shichahai. Von dort sind es wenige Minuten zum Trommelturm und zu den Seen.'],
     ['Route', 'Trommelturm und Glockenturm, dann die Seen von Shichahai, zuletzt Nanluoguxiang und seine Seitengassen. Etwa vier Kilometer.'],

@@ -1,7 +1,7 @@
 RF.ort({
   id: 'sommerpalast', stadt: 'peking', n: 'Sommerpalast', hz: '颐和园', py: 'Yíhéyuán', bild: 'sp-huegel',
   k: 'Ein künstlicher See, ein künstlicher Berg und die Kaiserinwitwe, die hier den Ton angab.',
-  dauer: '3–4 Stunden',
+  dauer: '4–5 Stunden',
   praktisch: { stand: '30. Dezember 2026', quelle: ['Bendibao Peking, nicht amtlich bestätigt', 'https://m.bj.bendibao.com/tour/382201.html'], z: [
     ['Geöffnet im März', '6:30 Uhr bis etwa 18 Uhr. Einzelne Gebäude im Park schließen früher.'],
     ['Eintritt', '20 Yuan bis 31. März, danach mehr. Der Turm des Buddhistischen Wohlgeruchs kostet 10 Yuan extra, der Theaterhof 5 Yuan.'],

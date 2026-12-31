@@ -1,7 +1,7 @@
 RF.ort({
   id: 'tiananmen', stadt: 'peking', n: 'Tian’anmen-Platz', hz: '天安门广场', py: 'Tiān’ānmén Guǎngchǎng', bild: 'ti-tor',
   k: 'Der leere Raum in der Mitte Chinas. Hier wurde die Volksrepublik ausgerufen, und hier wurde protestiert.',
-  dauer: '1–2 Stunden, mit Kontrollen',
+  dauer: '2 Stunden für den Platz, mit Museum, Ahnentempel und Dashilan einen ganzen Tag',
   praktisch: { stand: '30. Dezember 2026', quelle: ['Mausoleum: Besucherhinweise vom Dezember 2026', 'https://cpc.people.com.cn/n1/2026/1211/c143528-40849845.html'], z: [
     ['Anmelden', 'Der Platz selbst ist kostenlos, aber nur mit Online-Anmeldung und Reisepass zugänglich. Melde dich einige Tage vorher an oder lass dein Hotel helfen.'],
     ['Kontrollen', 'Rechne mit Warteschlangen, Taschen- und Ausweiskontrolle. Große Taschen lässt du besser im Hotel.'],

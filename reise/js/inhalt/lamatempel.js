@@ -1,7 +1,7 @@
 RF.ort({
   id: 'lamatempel', stadt: 'peking', n: 'Lamatempel und Konfuziustempel', hz: '雍和宫', py: 'Yōnghégōng', bild: 'la-halle',
   k: 'Links Weihrauch und ein riesiger Buddha, gegenüber stille Höfe für den berühmtesten Lehrer Chinas.',
-  dauer: '2–3 Stunden für beide',
+  dauer: '3–4 Stunden für Tempel, Konfuziustempel und Akademie',
   praktisch: { stand: '30. Dezember 2026', quelle: ['Reiseportale und Presse, nicht amtlich bestätigt', 'https://news.bjd.com.cn/2026/02/06/11569801.shtml'], z: [
     ['Lamatempel', 'Etwa 9:00–16:30 Uhr, letzter Einlass gegen 16 Uhr. Eintritt zuletzt 25 Yuan. Vorab online mit Reisepass buchen.'],
     ['Konfuziustempel', 'Meist 9–17 Uhr, montags geschlossen. Eigene Karte, die auch für die Kaiserliche Akademie gilt.'],

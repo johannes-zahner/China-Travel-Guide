@@ -8,7 +8,7 @@ def hole(u):
         try: return urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'commons-image-fetch/1.0'}), timeout=40).read()
         except urllib.error.HTTPError as e:
             if e.code != 429 and e.code < 500: raise
-            time.sleep(min(60, int(e.headers.get('retry-after') or 15)) + 1)
+            w = int(e.headers.get('retry-after') or 15) + 5; print('Server bremst, Pause', w, 's', flush=True); time.sleep(w)
     raise SystemExit('Server bleibt überlastet, später noch einmal starten')
 liste = [[x.strip() for x in z.split(' | ')] for z in (W / 'werkzeug/bildliste.txt').read_text().splitlines() if z.strip() and z[0] != '#']
 alt = json.loads(re.search(r'RF\.bilder = (\{.*\});', ZIEL.read_text(), re.S)[1])
@@ -26,7 +26,7 @@ for k, datei, text in offen:
     b = info[datei]; m = b['extmetadata']; im = Image.open(io.BytesIO(hole(b.get('thumburl') or b['url']))).convert('RGB'); im.thumbnail((1200, 1200)); im.save(W / f'bilder/{k}.webp', quality=74, method=6)
     a = re.sub(r'\s+', ' ', re.sub('<[^>]+>', '', m.get('Artist', {}).get('value', ''))).strip(); a = re.sub(r'^This image was produced by me, (.*?)\. The pictures.*', r'\1', a); a = re.sub(r'^No machine-readable author provided\. (.*?) assumed.*', r'\1', a)[:80]; a = 'unbekannt' if not a or re.match('unknown|unaccredited', a, re.I) else a
     alt[k] = dict(t=text, w=im.width, h=im.height, a=a, l=m.get('LicenseShortName', {}).get('value', '?').replace('Public domain', 'gemeinfrei'), lu=m.get('LicenseUrl', {}).get('value'), s=b['descriptionurl'])
-    ZIEL.write_text('/* Bildunterschriften und Nachweise. Alle Bilder: Wikimedia Commons. */\nRF.bilder = ' + json.dumps(alt, ensure_ascii=False, indent=1) + ';\n'); print(k, alt[k]['l'], '|', alt[k]['a'], flush=True); time.sleep(1.5)
+    ZIEL.write_text('/* Bildunterschriften und Nachweise. Alle Bilder: Wikimedia Commons. */\nRF.bilder = ' + json.dumps(alt, ensure_ascii=False, indent=1) + ';\n'); print(k, alt[k]['l'], '|', alt[k]['a'], flush=True); time.sleep(12)
 for k, _, text in liste:
     if k in alt: alt[k]['t'] = text
 ZIEL.write_text('/* Bildunterschriften und Nachweise. Alle Bilder: Wikimedia Commons. */\nRF.bilder = ' + json.dumps(alt, ensure_ascii=False, indent=1) + ';\n')

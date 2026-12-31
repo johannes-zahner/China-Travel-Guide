@@ -1457,5 +1457,1139 @@ RF.bilder = {
   "l": "CC BY-SA 2.0",
   "lu": "https://creativecommons.org/licenses/by-sa/2.0",
   "s": "https://commons.wikimedia.org/wiki/File:Painted_earthenware_tomb_figurine_of_a_warrior._From_the_tomb_of_Emperor_Jing_(reigned_157_BC_-_141_BC)._Yangling_Mausoleum,_Xianyang,_Shaanxi,_China.jpg"
+ },
+ "pa-sprache": {
+  "t": "Zwei Pandas in der Station Chengdu",
+  "w": 1200,
+  "h": 900,
+  "a": "Nitin Ticku",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:PandaChengdu.JPG"
+ },
+ "te-kuanzhai": {
+  "t": "In den Kuanzhai-Gassen",
+  "w": 1200,
+  "h": 800,
+  "a": "JianEn Yu",
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Chengdu_travel_045_(36150300546).jpg"
+ },
+ "te-wenshu": {
+  "t": "Innenhof des Klosters Wenshu",
+  "w": 1200,
+  "h": 692,
+  "a": "Einar Fredriksen",
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Wenshu_Monastery_(4110719662).jpg"
+ },
+ "te-oper": {
+  "t": "Maskenwechsel in der Sichuan-Oper",
+  "w": 1200,
+  "h": 800,
+  "a": "Marc Cooper from Woodland Hills, California",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:DSC_0965_(17098405017).jpg"
+ },
+ "te-daci": {
+  "t": "Alte Dächer und Hochhäuser am Daci-Tempel",
+  "w": 1200,
+  "h": 900,
+  "a": "来斤小仓鼠吧",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Details_of_Daci_Temple_%26_Tai_Koo_Li_Chengdu_12_13_45_426000.jpeg"
+ },
+ "te-wangjiang": {
+  "t": "Der Turm im Wangjianglou-Park",
+  "w": 904,
+  "h": 1200,
+  "a": "Daderot",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Wangjiang_Tower_-_Wangjianglou_Park_-_Chengdu,_China_-_DSC06034.jpg"
+ },
+ "te-xuetao": {
+  "t": "Statue der Dichterin Xue Tao im Bambus",
+  "w": 800,
+  "h": 1200,
+  "a": "Daderot",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Xue_Tao_statue_-_Wangjianglou_Park_-_Chengdu,_China_-_DSC05899.jpg"
+ },
+ "md-sorten": {
+  "t": "Dieselbe Pflanze, verschieden verarbeitet: zwei grüne Tees und ein gelber, hier aus Korea",
+  "w": 409,
+  "h": 249,
+  "a": "장미의 뜰",
+  "l": "CC BY 2.0 kr",
+  "lu": "https://creativecommons.org/licenses/by/2.0/kr/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Sejak,_ujeon,_hwangcha_tea_leaves.jpg"
+ },
+ "sa-stadt": {
+  "t": "Gefäße aus Ton im Museum",
+  "w": 1200,
+  "h": 900,
+  "a": "RG72",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Muzeo_Sanxingdui_09.jpg"
+ },
+ "sa-jade": {
+  "t": "Die Jadeklinge mit den eingeritzten Opferszenen",
+  "w": 900,
+  "h": 1200,
+  "a": "Yumeto",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:20250519_Jade_zhang_with_worshipping_mountains_pattern_in_the_Sanxingdui_Museum.jpg"
+ },
+ "sa-rad": {
+  "t": "Das Sonnenrad aus Bronze",
+  "w": 1200,
+  "h": 900,
+  "a": "Yumeto",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:20250519_Bronze_sun-shaped_object_in_the_Sanxingdui_Museum.jpg"
+ },
+ "sa-tiere": {
+  "t": "Ein Fabeltier aus Bronze",
+  "w": 914,
+  "h": 913,
+  "a": "中国新闻网",
+  "l": "CC BY 3.0",
+  "lu": "https://creativecommons.org/licenses/by/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E6%98%9F%E5%A0%86-%E9%93%9C%E7%A5%9E%E5%85%BD_Sanxingdui_bronze_mythical_beast.jpg"
+ },
+ "sa-vogel": {
+  "t": "Der Hahn, gut 14 Zentimeter hoch",
+  "w": 1200,
+  "h": 861,
+  "a": "Gerd Eichmann",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Guanghan-Sanxingdui-Museum-46-2012-gje.jpg"
+ },
+ "dj-qinyan": {
+  "t": "Blick vom Hang auf die geteilten Flussarme",
+  "w": 640,
+  "h": 480,
+  "a": "江上清风1961",
+  "l": "CC BY 3.0",
+  "lu": "https://creativecommons.org/licenses/by/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E9%83%BD%E6%B1%9F%E5%A0%B0,_2005-07-12_01.jpg"
+ },
+ "dj-bruecke2": {
+  "t": "Die Hängebrücke Anlan",
+  "w": 800,
+  "h": 621,
+  "a": "Prince Roy",
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Anlan_Suspension_Bridge-1.jpg"
+ },
+ "dj-feisha": {
+  "t": "Der Hügel Lidui am Flaschenhals",
+  "w": 1024,
+  "h": 768,
+  "a": "unbekannt",
+  "l": "CC BY-SA 3.0",
+  "lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "s": "https://commons.wikimedia.org/wiki/File:Dujiang_Weir_Baopingkou_and_Lidui.jpg"
+ },
+ "pa-pfleger": {
+  "t": "Futterplatz in der Panda-Station",
+  "w": 1200,
+  "h": 900,
+  "a": "Alpha from Melbourne, Australia",
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Panda_feeding_platform_-_Panda_Research_Centre,_Chengdu_(1483849234).jpg"
+ },
+ "dj-nanqiao": {
+  "t": "Die Südbrücke bei Nacht",
+  "w": 888,
+  "h": 1200,
+  "a": "Chensiyu2004",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Nanqiao_Riverside_Night_View_(%E5%8D%97%E6%A1%A5%E5%A4%9C%E6%99%AF).jpg"
+ },
+ "dj-nanqiao2": {
+  "t": "Bemalte Decke der Südbrücke",
+  "w": 901,
+  "h": 1200,
+  "a": "Kcx36",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E9%83%BD%E6%B1%9F%E5%A0%B0%E5%8D%97%E6%A1%A5_2024-05-01_06.jpg"
+ },
+ "pa-vorfahr": {
+  "t": "Schädel eines Zwergpandas",
+  "w": 1200,
+  "h": 913,
+  "a": "Skye McDavid",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Ailuropoda_microta.jpg"
+ },
+ "pa-star": {
+  "t": "Hua Hua",
+  "w": 900,
+  "h": 1200,
+  "a": "MspreilsCN",
+  "l": "CC BY 4.0",
+  "lu": "https://creativecommons.org/licenses/by/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Huahua_sitting_on_the_ground.jpg"
+ },
+ "pa-wildnis": {
+  "t": "Bergwald im Schutzgebiet Wolong",
+  "w": 1200,
+  "h": 900,
+  "a": "TarnishedPath",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:20260907_Pandas_at_Wolong_National_Nature_Reserve_image_73.jpg"
+ },
+ "pa-affen": {
+  "t": "Goldstumpfnasen",
+  "w": 420,
+  "h": 338,
+  "a": "Eva Hejda",
+  "l": "CC BY-SA 2.0 de",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Goldstumpfnasen_(Rhinopithecus_roxellana).jpg"
+ },
+ "sa-box": {
+  "t": "Das Museum in Sanxingdui",
+  "w": 1200,
+  "h": 800,
+  "a": "Suicasmo",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Sanxingdui_Museum_20260512-1.jpg"
+ },
+ "sa-werkstatt": {
+  "t": "In der Restaurierungswerkstatt von Sanxingdui",
+  "w": 1200,
+  "h": 800,
+  "a": "中国新闻网",
+  "l": "CC BY 3.0",
+  "lu": "https://creativecommons.org/licenses/by/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E6%98%9F%E5%A0%86%E6%96%87%E7%89%A9%E4%BF%9D%E6%8A%A4%E4%B8%8E%E4%BF%AE%E5%A4%8D%E9%A6%86_Sanxingdui_Cultural_Relics_Protection_And_Restoration_Hall.jpg"
+ },
+ "sa-vogelmann": {
+  "t": "Der Teil aus Grube acht: ein Mann im Handstand",
+  "w": 900,
+  "h": 1200,
+  "a": "陳寅恪",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E6%98%9F%E5%A0%86%E5%87%BA%E5%9C%9F%E6%96%87%E7%89%A92.png"
+ },
+ "yu-eingang": {
+  "t": "Der neu gebaute Tempel am Eingang",
+  "w": 1200,
+  "h": 900,
+  "a": "Yumeto",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:20230609_Lingyan_Si.jpg"
+ },
+ "yu-hoehle3": {
+  "t": "Der große Buddha in Höhle 3",
+  "w": 900,
+  "h": 1200,
+  "a": "Yumeto",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:20230609_Cave_3_of_Yungang_caves.jpg"
+ },
+ "yu-hoehle8": {
+  "t": "Reliefs am Eingang von Höhle 8",
+  "w": 900,
+  "h": 1200,
+  "a": "G41rn8",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Datong_157.jpg"
+ },
+ "yu-hoehle9": {
+  "t": "Portal in Höhle 9",
+  "w": 1200,
+  "h": 900,
+  "a": "McKay Savage from London, UK",
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:China_-_Yungang_Grottoes_11_(135943648).jpg"
+ },
+ "yu-hoehle10": {
+  "t": "Bemalte Reliefs in Höhle 10",
+  "w": 800,
+  "h": 600,
+  "a": "Original uploader was Jayapura at fr.wikipedia",
+  "l": "CC BY-SA 2.0 fr",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Buddha_datong.jpg"
+ },
+ "yu-hoehle11": {
+  "t": "Nischen in Höhle 11",
+  "w": 800,
+  "h": 1200,
+  "a": "Liuxingy",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%86%88%E7%9F%B3%E7%AA%9F%E4%B9%8B%E7%AC%AC11%E7%AA%9F_05.jpg"
+ },
+ "yu-hoehle13": {
+  "t": "Die kleine Figur stützt den Arm des Riesen in Höhle 13",
+  "w": 800,
+  "h": 1200,
+  "a": "Liuxingy",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%86%88%E7%9F%B3%E7%AA%9F%E4%B9%8B%E7%AC%AC13%E7%AA%9F_06.jpg"
+ },
+ "yu-hoehle17": {
+  "t": "Der Maitreya in Höhle 17",
+  "w": 900,
+  "h": 1200,
+  "a": "Thebrainchamber1",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Yungang_Grottoes_Cave_17_1.jpg"
+ },
+ "yu-hoehle18": {
+  "t": "Figuren in Höhle 18",
+  "w": 900,
+  "h": 1200,
+  "a": "Patrick20242023",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%86%88%E7%9F%B3%E7%AA%9F%E7%AC%AC18%E7%AA%9F%E5%8F%B3%E5%A3%81%E8%84%B8%E9%83%A8%E7%89%B9%E5%86%99.jpg"
+ },
+ "yu-hoehle19": {
+  "t": "Der große Buddha in Höhle 19",
+  "w": 1200,
+  "h": 800,
+  "a": "Zhangzhugang",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Datong_Yungang_Shiku_2013.08.29_15-16-11.jpg"
+ },
+ "hk-schrift": {
+  "t": "„Großartig“, mit einem Punkt zu viel",
+  "w": 1200,
+  "h": 800,
+  "a": "Zhangzhugang",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Hunyuan_Xuankong_Si_2013.08.30_09-07-13.jpg"
+ },
+ "hk-tuerme": {
+  "t": "Dächer und Treppen am Fels",
+  "w": 1200,
+  "h": 900,
+  "a": "Namiac",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Hanging_Monastery_near_Datong,_China_03.JPG"
+ },
+ "hk-figuren": {
+  "t": "Buddha in einer der kleinen Hallen",
+  "w": 1200,
+  "h": 968,
+  "a": "Dudva",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Sculptures_in_the_Hanging_Temple_3.jpg"
+ },
+ "hk-berg": {
+  "t": "Tempel auf dem Heng Shan",
+  "w": 1200,
+  "h": 900,
+  "a": "Woudloper",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Zhenyuan_Dian,_Heng_Shan,_Shanxi.jpg"
+ },
+ "da-trommel": {
+  "t": "Der Trommelturm von Datong",
+  "w": 1200,
+  "h": 998,
+  "a": "G41rn8",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Datong_181.jpg"
+ },
+ "da-moschee": {
+  "t": "Die Große Moschee von Datong",
+  "w": 1200,
+  "h": 800,
+  "a": "xiquinhosilva",
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%90%8C%E6%B8%85%E7%9C%9F%E5%A4%A7%E5%AF%BA_(54579120624).jpg"
+ },
+ "da-huayan-oben": {
+  "t": "Die Haupthalle des oberen Huayan-Tempels",
+  "w": 1200,
+  "h": 900,
+  "a": "Patrick20242023",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E5%8D%8E%E4%B8%A5%E5%AF%BA%E5%A4%A7%E9%9B%84%E5%AE%9D%E6%AE%BF%E6%9C%88%E5%8F%B0%E4%B8%8A%E6%9C%9B%E5%90%91%E9%9B%A8%E4%B8%AD%E7%9A%84%E5%A4%A7%E9%9B%84%E5%AE%9D%E6%AE%BF.jpg"
+ },
+ "da-pagode": {
+  "t": "Die neue Holzpagode",
+  "w": 800,
+  "h": 1200,
+  "a": "xiquinhosilva",
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E5%8D%8E%E4%B8%A5%E5%AF%BA%E5%8D%8E%E4%B8%A5%E5%AE%9D%E5%A1%94_(54578943131).jpg"
+ },
+ "da-prinz": {
+  "t": "Der Eingang zum Palast",
+  "w": 1200,
+  "h": 800,
+  "a": "xiquinhosilva",
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E4%BB%A3%E7%8E%8B%E5%BA%9C%E6%A3%82%E6%98%9F%E9%97%A8_2025-06-01_(54578937826).jpg"
+ },
+ "yx-tafeln": {
+  "t": "Schrifttafeln an der Pagode",
+  "w": 515,
+  "h": 736,
+  "a": "Haier7917",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:24%E5%BA%94%E5%8E%BF%E8%BE%BD%E9%87%8A%E8%BF%A6%E5%A1%942.jpg"
+ },
+ "yx-konsolen": {
+  "t": "Konsolen unter dem Dach",
+  "w": 1200,
+  "h": 799,
+  "a": "Gisling",
+  "l": "CC BY 3.0",
+  "lu": "https://creativecommons.org/licenses/by/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Fogongsi_ang.JPG"
+ },
+ "yx-oben": {
+  "t": "Buddhafiguren in einem der oberen Stockwerke",
+  "w": 1200,
+  "h": 900,
+  "a": "G41rn8",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Wutai_2009_360.jpg"
+ },
+ "yx-retten": {
+  "t": "Die Pagode im Jahr 1963",
+  "w": 1200,
+  "h": 891,
+  "a": "《人民画报》",
+  "l": "gemeinfrei",
+  "lu": null,
+  "s": "https://commons.wikimedia.org/wiki/File:1963-05_1963%E5%B9%B4_%E5%B1%B1%E8%A5%BF%E5%BA%94%E5%8E%BF%E5%A1%94.jpg"
+ },
+ "ht-steine": {
+  "t": "Die Sieben-Sterne-Steine",
+  "w": 1200,
+  "h": 649,
+  "a": "Daniel Case",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Star-Stones,_Temple_of_Heaven,_Beijing.jpg"
+ },
+ "ht-weg": {
+  "t": "Der erhöhte Weg, in der Mitte die Bahn des Himmels",
+  "w": 900,
+  "h": 1200,
+  "a": "钉钉",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Danbi_Bridge,_Beijing.jpg"
+ },
+ "ht-rauch": {
+  "t": "Der grün glasierte Opferofen",
+  "w": 1200,
+  "h": 900,
+  "a": "Bjoertvedt",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Beijing_-_Temple_of_Heaven_Park_IMG_5035_Ritual_Offering_Firewood_Stove.jpg"
+ },
+ "ht-fasten": {
+  "t": "Mauer und Graben des Fastenpalasts",
+  "w": 1200,
+  "h": 900,
+  "a": "BrokenSphere",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Hall_of_Abstinence_east_gate_1.JPG"
+ },
+ "ht-musik": {
+  "t": "Die Halle des Musikamts",
+  "w": 1200,
+  "h": 900,
+  "a": "钉钉",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E5%9D%9B%E5%85%AC%E5%9B%AD%E7%A5%9E%E4%B9%90%E7%BD%B20.jpg"
+ },
+ "sp-audienz": {
+  "t": "Die Audienzhalle",
+  "w": 1200,
+  "h": 900,
+  "a": "Eunice winG from Malaysia",
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Imperial_Summer_Palace2.jpg"
+ },
+ "sp-theater": {
+  "t": "Die dreistöckige Bühne",
+  "w": 1200,
+  "h": 798,
+  "a": "Jakub Hałun",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:20090530_Beijing_Summer_Palace_8617.jpg"
+ },
+ "sp-cixi": {
+  "t": "Cixi auf ihrem Thron, um 1903",
+  "w": 892,
+  "h": 1200,
+  "a": "John Yu Shuinling",
+  "l": "gemeinfrei",
+  "lu": null,
+  "s": "https://commons.wikimedia.org/wiki/File:Empress_Dowager_Cixi_-_Hair_2_-_Dress_4_-_Pic_1.jpg"
+ },
+ "sp-bronze": {
+  "t": "Der Bronzepavillon am Hang",
+  "w": 1200,
+  "h": 800,
+  "a": "François Philipp from Munich, Germany",
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Summer_Palace_(4677396545).jpg"
+ },
+ "sp-rueckseite": {
+  "t": "Tibetische Tempel an der Rückseite des Hügels",
+  "w": 1200,
+  "h": 800,
+  "a": "Yinan Chen",
+  "l": "Public Domain",
+  "lu": "https://web.archive.org/web/20230926203737/https://creativecommons.org/licenses/publicdomain/",
+  "s": "https://commons.wikimedia.org/wiki/File:Gfp-beijing-summer-garden-palace-towers-on-the-temple.jpg"
+ },
+ "sp-tibet": {
+  "t": "Ein Turm im tibetischen Stil",
+  "w": 900,
+  "h": 1200,
+  "a": "Another Believer",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Beijing_(November_2016)_-_718.jpg"
+ },
+ "sp-suzhou": {
+  "t": "Die Suzhou-Straße",
+  "w": 1200,
+  "h": 900,
+  "a": "Ermell",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Peking_Sommerpalast_Suzhou_Street-20071020-RM-104408.jpg"
+ },
+ "sp-harmonie": {
+  "t": "Der Garten der Harmonie",
+  "w": 1200,
+  "h": 900,
+  "a": "Tojan76",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Garden_of_Harmonious_Pleasures_in_the_Summer_Palace.JPG"
+ },
+ "sp-damm": {
+  "t": "Abend am Westdamm",
+  "w": 1200,
+  "h": 801,
+  "a": "Lucas Vandroux",
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Summer_Palace,_Beijing-_Xiuyi_Bridge_(16179917536).jpg"
+ },
+ "sp-jadeguertel": {
+  "t": "Die Jadegürtelbrücke",
+  "w": 1200,
+  "h": 800,
+  "a": "Bridget Coila from Beijing, China",
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Bridge_at_Summer_Palace_in_Beijing.jpg"
+ },
+ "ti-fahne": {
+  "t": "Der Fahnenmast auf dem Platz",
+  "w": 800,
+  "h": 1200,
+  "a": "Andrzej Otrębski",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Beijing_flaga.jpg"
+ },
+ "ti-sheji": {
+  "t": "Der Altar mit den fünf Farben Erde",
+  "w": 1200,
+  "h": 800,
+  "a": "維基小霸王",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E8%89%B2%E5%9C%9F.jpg"
+ },
+ "ti-ketteler": {
+  "t": "Der frühere Ketteler-Bogen, heute im Zhongshan-Park",
+  "w": 1200,
+  "h": 900,
+  "a": "EditQ",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:%E4%BF%9D%E5%8D%AB%E5%92%8C%E5%B9%B3%E5%9D%8A_1.jpg"
+ },
+ "ti-taimiao": {
+  "t": "Die Haupthalle des Ahnentempels",
+  "w": 1200,
+  "h": 761,
+  "a": "ScareCriterion12",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E4%BA%AC%E5%A4%AA%E5%BA%99%E4%BA%AB%E6%AE%BF2021_(2).jpg"
+ },
+ "ti-halle": {
+  "t": "Die Große Halle des Volkes",
+  "w": 1200,
+  "h": 793,
+  "a": "EditQ",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_3.jpg"
+ },
+ "ti-museum": {
+  "t": "In der Eingangshalle des Nationalmuseums",
+  "w": 1200,
+  "h": 800,
+  "a": "Shujianyang",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:CMS_30_years_exhibition.jpg"
+ },
+ "ti-ding": {
+  "t": "Das Houmuwu-Ding, über 800 Kilo Bronze",
+  "w": 1200,
+  "h": 800,
+  "a": "Windmemories",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:20251026_Hou_Mu_Wu_Ding_01.jpg"
+ },
+ "ti-dashilan": {
+  "t": "In der Gasse Dashilan",
+  "w": 1200,
+  "h": 793,
+  "a": "Haluk Comertel",
+  "l": "CC BY 3.0",
+  "lu": "https://creativecommons.org/licenses/by/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Chaoyang,_Beijing,_China_-_panoramio_(92).jpg"
+ },
+ "la-koenige": {
+  "t": "Der lachende Buddha der Zukunft",
+  "w": 1200,
+  "h": 800,
+  "a": "Gerd Eichmann",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Beijing-Lamakloster_Yonghe-18-Halle_der_himmlischen_Koenige-Meitraya_Buddha-gje.jpg"
+ },
+ "la-sumeru": {
+  "t": "Der Weltenberg Sumeru aus Bronze",
+  "w": 250,
+  "h": 384,
+  "a": "GiantXu on zh wikipedia ; Tangopaso for upload to commons",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:LamaTempleXumiMountain.jpg"
+ },
+ "la-falun": {
+  "t": "Tsongkhapa in der Halle des Dharma-Rads",
+  "w": 900,
+  "h": 1200,
+  "a": "Bjoertvedt",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Great_Lama_Temple_Beijing_IMG_5803_Hall_of_the_Wheel_of_Dharma_-_Tsongkhapa.jpg"
+ },
+ "la-tanz": {
+  "t": "Maskentanz im Lamatempel, historische Aufnahme",
+  "w": 601,
+  "h": 387,
+  "a": "Alfons von Mumm",
+  "l": "gemeinfrei",
+  "lu": null,
+  "s": "https://commons.wikimedia.org/wiki/File:Maskirte_Lamas_beim_Fest_der_Teufelaustreibung_2.jpg"
+ },
+ "la-gasse": {
+  "t": "Die Guozijian-Straße",
+  "w": 1200,
+  "h": 800,
+  "a": "Charlie fong冯成",
+  "l": "gemeinfrei",
+  "lu": null,
+  "s": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E4%BA%AC%E5%9B%BD%E5%AD%90%E7%9B%91%E8%A1%97.jpg"
+ },
+ "la-zypresse": {
+  "t": "Alte Zypressen im Konfuziustempel",
+  "w": 1200,
+  "h": 900,
+  "a": "Miguel Discart &amp; Kiri Karma",
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Beijing_Confucius_Temple_2009-07-03_16-41-40_DSC-H2_DSC06662_(40256104253).jpg"
+ },
+ "la-biyong": {
+  "t": "Die Halle Biyong",
+  "w": 1200,
+  "h": 802,
+  "a": "xiquinhosilva",
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:65778-Beijing-Confucious-Temple_(28681284836).jpg"
+ },
+ "la-glasurbogen": {
+  "t": "Der Ehrenbogen der Akademie",
+  "w": 1200,
+  "h": 802,
+  "a": "xiquinhosilva",
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:65784-Beijing-Confucious-Temple_(28096405294).jpg"
+ },
+ "hu-yandai": {
+  "t": "In der Tabakspfeifengasse",
+  "w": 1200,
+  "h": 900,
+  "a": "EditQ",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Yandai_Xiejie_3.jpg"
+ },
+ "hu-qingling": {
+  "t": "Der Eingang zur Residenz von Song Qingling",
+  "w": 1200,
+  "h": 900,
+  "a": "EditQ",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Former_Residence_of_Soong_Ching-ling,_Beijing_1.jpg"
+ },
+ "hu-gong": {
+  "t": "Ein Tor der Prinzenresidenz",
+  "w": 1200,
+  "h": 800,
+  "a": "Bridget Coila from New Orleans, USA",
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Princegong0206_(2612036797).jpg"
+ },
+ "hu-gong-garten": {
+  "t": "Der Garten des Prinzen Gong",
+  "w": 1200,
+  "h": 900,
+  "a": "Temlsth",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Gongwangfu_Garden.JPG"
+ },
+ "hu-meilanfang": {
+  "t": "Mei Lanfang",
+  "w": 773,
+  "h": 1113,
+  "a": "unbekannt",
+  "l": "gemeinfrei",
+  "lu": null,
+  "s": "https://commons.wikimedia.org/wiki/File:%E6%A2%85%E5%85%B0%E8%8A%B3.png"
+ },
+ "hu-douzhi": {
+  "t": "Douzhi mit frittierten Teigringen und Gemüse",
+  "w": 1136,
+  "h": 852,
+  "a": "Snowyowls",
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Douzhi.JPG"
+ },
+ "hu-juer": {
+  "t": "In der Gasse Ju’er",
+  "w": 1200,
+  "h": 800,
+  "a": "wanghongliu",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E8%8F%8A%E5%84%BF%E8%83%A1%E5%90%8C_ju_er_hu_tong_-_panoramio.jpg"
+ },
+ "gm-juyongguan": {
+  "t": "Türme am Juyong-Pass",
+  "w": 1200,
+  "h": 900,
+  "a": "Bjoertvedt",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_at_Juyongguan_IMG_6063.jpg"
+ },
+ "gm-wolkenterrasse": {
+  "t": "Das Tor der Wolkenterrasse",
+  "w": 1200,
+  "h": 1187,
+  "a": "BabelStone",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Yuntai_south_arch.jpg"
+ },
+ "gm-jiankou": {
+  "t": "Die unrestaurierte Mauer bei Jiankou",
+  "w": 1200,
+  "h": 900,
+  "a": "Sindarus",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Bare_rock_on_the_Great_Wall_of_China_at_Jiankou.jpg"
+ },
+ "my-ankommen": {
+  "t": "Marktstände unterhalb der Mauer",
+  "w": 1200,
+  "h": 765,
+  "a": "Gerd Eichmann",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:China-Grosse_Mauer-220-Souvenirs-2012-gje.jpg"
+ },
+ "my-seilbahn": {
+  "t": "Gondeln über dem Tal",
+  "w": 900,
+  "h": 1200,
+  "a": "Another Believer",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Beijing_(November_2016)_-_568.jpg"
+ },
+ "my-turm20": {
+  "t": "Steile Stufen bei Mutianyu",
+  "w": 1200,
+  "h": 758,
+  "a": "Gerd Eichmann",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:China-Grosse_Mauer-192-Treppen-2012-gje.jpg"
+ },
+ "my-henkel": {
+  "t": "Der Gedenkstein von Henkel",
+  "w": 1200,
+  "h": 882,
+  "a": "Gerd Eichmann",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:China-Grosse_Mauer-106-Henkel-2012-gje.jpg"
+ },
+ "tk-restaurierung": {
+  "t": "Ein Pferd in Arbeit, hinten in Grube 1",
+  "w": 1200,
+  "h": 800,
+  "a": "Gary Todd",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Terracotta_Warriors_%26_Horses_of_Qin_Shihuang,_Pit_1.jpg"
+ },
+ "tk-pferd": {
+  "t": "Wagenpferde in Grube 1",
+  "w": 1200,
+  "h": 800,
+  "a": "Gary Todd",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Qin_Terracotta_Horses,_Pit_1_Restoration_Area.jpg"
+ },
+ "tk-reiter": {
+  "t": "Reiter mit seinem Pferd aus Grube 2",
+  "w": 898,
+  "h": 1200,
+  "a": "Robin Chen",
+  "l": "gemeinfrei",
+  "lu": null,
+  "s": "https://commons.wikimedia.org/wiki/File:Soldier_Horse.JPG"
+ },
+ "tk-steinpanzer": {
+  "t": "Panzer aus Kalksteinplättchen",
+  "w": 800,
+  "h": 1200,
+  "a": "Gary Lee Todd, Ph.D.",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Stone_Armor_Suit.jpg"
+ },
+ "tk-akrobat": {
+  "t": "Der starke Mann",
+  "w": 515,
+  "h": 1200,
+  "a": "Sailko",
+  "l": "CC BY 3.0",
+  "lu": "https://creativecommons.org/licenses/by/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Dinastia_qin,_acrobata_robusto,_dal_sito_del_mausoleo_di_xi%27an,_221-206_ac._01.jpg"
+ },
+ "tk-beamte": {
+  "t": "Ein Beamter aus Ton",
+  "w": 800,
+  "h": 1200,
+  "a": "Gary Todd from Xinzheng, China",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Qin_Terracotta_Figure_from_K0006_Pit_(9897967003).jpg"
+ },
+ "tk-arbeiter": {
+  "t": "Dachziegel aus dem Staat Qin",
+  "w": 1200,
+  "h": 1200,
+  "a": "Gary Todd from Xinzheng, China",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Qin_State_Warring_States_Pottery_Roof_Tile_End_(40501817013;_cropped).jpg"
+ },
+ "tk-kaiser": {
+  "t": "Der Erste Kaiser, erst viele Jahrhunderte später gemalt",
+  "w": 224,
+  "h": 235,
+  "a": "unbekannt",
+  "l": "gemeinfrei",
+  "lu": null,
+  "s": "https://commons.wikimedia.org/wiki/File:Qinshihuangdi3.jpg"
+ },
+ "sm-urzeit": {
+  "t": "Schale aus der Jungsteinzeit",
+  "w": 1200,
+  "h": 900,
+  "a": "源義信",
+  "l": "CC BY 4.0",
+  "lu": "https://creativecommons.org/licenses/by/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:2023-10-10_%E9%99%95%E8%A5%BF%E5%8E%86%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A6%86%E5%B1%95%E8%A7%88_Collections_of_the_Shaanxi_History_Museum_01.jpg"
+ },
+ "sm-bronze": {
+  "t": "Opfergefäß aus der Zeit der Zhou",
+  "w": 1200,
+  "h": 800,
+  "a": "Gary Todd from Xinzheng, China",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Middle_Western_Zhou_Bronze_Gui_(9928265015).jpg"
+ },
+ "sm-ochse": {
+  "t": "Gefäß in Gestalt eines Ochsen",
+  "w": 1200,
+  "h": 800,
+  "a": "Gary Lee Todd, Ph.D.",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Middle_Western_Zhou_Bronze_Ox-shaped_Zun_01a.jpg"
+ },
+ "sm-lampe": {
+  "t": "Die Lampe mit Gans und Fisch",
+  "w": 800,
+  "h": 1200,
+  "a": "Gary Todd from Xinzheng, China",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Han_Bronze_Oil_Lamp_Duck_%26_Fish_Motif_(47477969331).jpg"
+ },
+ "sm-raeucher": {
+  "t": "Der vergoldete Räucherofen",
+  "w": 800,
+  "h": 1200,
+  "a": "Gary Todd from Xinzheng, China",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Western_Han_Gilt_Incense_Burner_(9932974043).jpg"
+ },
+ "sm-damen": {
+  "t": "Hofdamen aus dem Grab des Prinzen Li Xian",
+  "w": 1130,
+  "h": 1200,
+  "a": "unbekannt",
+  "l": "gemeinfrei",
+  "lu": null,
+  "s": "https://commons.wikimedia.org/wiki/File:Li_Xian%27s_tomb,_palace_ladies.jpg"
+ },
+ "sm-yongtai": {
+  "t": "Hofdamen aus dem Grab der Prinzessin Yongtai",
+  "w": 1200,
+  "h": 800,
+  "a": "Gary Todd from Xinzheng, China",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Tomb_of_Princess_Yongtai_(9906269766).jpg"
+ },
+ "mv-schatten": {
+  "t": "Schattenfigur aus Shaanxi, 19. Jahrhundert",
+  "w": 746,
+  "h": 1200,
+  "a": "Hiart",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:%27Young_Lady%27,_19th_century,_shadow_puppet_from_Shaanxi_Province,_Lin_Liu-Hsin_Museum.JPG"
+ },
+ "mv-suesses": {
+  "t": "Frisch vom Blech im Muslimischen Viertel",
+  "w": 1200,
+  "h": 800,
+  "a": "thierrytutin",
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:2010_CHINE_(4573381099).jpg"
+ },
+ "mv-gasse": {
+  "t": "Beiyuanmen am Abend",
+  "w": 1200,
+  "h": 800,
+  "a": "ProtoplasmaKid",
+  "l": "CC BY 4.0",
+  "lu": "https://creativecommons.org/licenses/by/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Calle_Beiyuanmen_-_2026_-_2.jpg"
+ },
+ "mv-zhenghe": {
+  "t": "Die Moschee in der Daxuexi Xiang",
+  "w": 1200,
+  "h": 900,
+  "a": "K.Y.K.Z.K.",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Daxuexi_Alley_Mosque.jpg"
+ },
+ "mv-stadtgott": {
+  "t": "Die Halle des Stadtgotts",
+  "w": 1200,
+  "h": 900,
+  "a": "猫猫的日记本",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:The_Temple_of_the_Town_Deity_in_Xi%27an_17_2013-09.jpg"
+ },
+ "sx-shuyuan": {
+  "t": "Die Pagode am Eingang der Shuyuanmen",
+  "w": 1200,
+  "h": 675,
+  "a": "H2v5o68z",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E5%AE%89%E4%B9%A6%E9%97%A8%E9%99%A2_1.jpg"
+ },
+ "sx-westtor": {
+  "t": "Das Westtor",
+  "w": 1200,
+  "h": 901,
+  "a": "Bob Wehn",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Anding_Gate_of_Xi%27an_City_Wall_(Oct_2,_2024).jpg"
+ },
+ "sx-lama": {
+  "t": "Goldene Dächer im Kloster Guangren",
+  "w": 1200,
+  "h": 900,
+  "a": "猫猫的日记本",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Guangren_Temple_10_2011-07.JPG"
+ },
+ "sx-osttor": {
+  "t": "Das Osttor Changle",
+  "w": 1200,
+  "h": 900,
+  "a": "Gary Todd from Xinzheng, China",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Xi%27an_City_Wall_East_Gate_(9911938154).jpg"
+ },
+ "sx-1936": {
+  "t": "Die Residenz von Zhang Xueliang",
+  "w": 1200,
+  "h": 900,
+  "a": "monicker",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E5%AD%A6%E8%89%AF%E5%85%AC%E9%A6%86_-_panoramio.jpg"
+ },
+ "sx-zhang": {
+  "t": "Zhang Xueliang und Chiang Kai-shek",
+  "w": 900,
+  "h": 571,
+  "a": "unbekannt",
+  "l": "gemeinfrei",
+  "lu": null,
+  "s": "https://commons.wikimedia.org/wiki/File:Zhang_Xueliang_and_Chiang_Kai-shek5.jpg"
+ },
+ "wp-tempel": {
+  "t": "Im Tempel der Großen Mutterliebe",
+  "w": 1200,
+  "h": 800,
+  "a": "xiquinhosilva",
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Daci%27en_Temple_(54074816056).jpg"
+ },
+ "wp-stelen": {
+  "t": "Schrift von Chu Suiliang, Abrieb",
+  "w": 383,
+  "h": 733,
+  "a": "Original uploader was Toytoy at en.wikipedia",
+  "l": "gemeinfrei",
+  "lu": null,
+  "s": "https://commons.wikimedia.org/wiki/File:Sheng_jiao_xu.jpg"
+ },
+ "wp-sanzang": {
+  "t": "Xuanzang",
+  "w": 768,
+  "h": 1024,
+  "a": "John Hill",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Statue_of_Xuanzang_in_the_Giant_Wild_Goose_Pagoda,_Xi%27an.jpg"
+ },
+ "wp-lichter": {
+  "t": "Abends auf der Tang-Straße",
+  "w": 1200,
+  "h": 795,
+  "a": "xiquinhosilva",
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Great_Tang_All_Day_Mall_51844-Xian_(27740311750).jpg"
+ },
+ "wp-qujiang": {
+  "t": "Der Pavillon der Purpurwolken bei Nacht",
+  "w": 1200,
+  "h": 900,
+  "a": "Shirkarni",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Tang_Park_Xian_3054.jpg"
+ },
+ "wp-qinglong": {
+  "t": "Im Tempel des Grünen Drachen",
+  "w": 1200,
+  "h": 901,
+  "a": "Kcx36",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E5%AE%89%E9%9D%92%E9%BE%99%E5%AF%BA-%E4%B8%96%E7%95%8C%E5%92%8C%E5%B9%B3%E7%A5%88%E5%BF%B5%E5%A1%94.jpg"
  }
 };

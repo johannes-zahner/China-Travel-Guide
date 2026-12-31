@@ -19,7 +19,7 @@ RF.epochen = {
 /* Welche Epoche zu welcher Station gehört. Reihenfolge: Feld ep in der Station, dann station, dann ort. Leer = kein Streifen. */
 RF.epVon = {
   ort: {
-    'verbotene-stadt': 'ming qing', himmelstempel: 'ming qing', sommerpalast: 'qing', 'grosse-mauer': 'ming', tiananmen: 'vr', lamatempel: 'qing',
+    'verbotene-stadt': 'ming qing', himmelstempel: 'ming qing', sommerpalast: 'qing', 'grosse-mauer': 'ming', mutianyu: 'ming', tiananmen: 'vr', lamatempel: 'qing',
     yungang: 'teilung', 'haengendes-kloster': 'teilung', 'yingxian-pagode': 'song', 'terrakotta-armee': 'han', 'stadtmauer-xian': 'ming',
     wildganspagode: 'tang', stelenwald: 'tang', 'han-yangling': 'han', sanxingdui: 'bronze', dujiangyan: 'zhou'
   },
@@ -40,13 +40,14 @@ RF.fahrer = {
     ['verbotene-stadt', 'Verbotene Stadt', '故宫东华门', '东城区东华门大街', 'Bis vor das Mittagstor fährt kein Auto. Vom Osttor läufst du etwa zehn Minuten am Graben entlang zum Eingang im Süden.'],
     ['himmelstempel', 'Himmelstempel, Osttor', '天坛公园东门', '东城区天坛东路', 'Das Osttor liegt der Halle der Ernteopfer am nächsten.'],
     ['sommerpalast', 'Sommerpalast, Osttor', '颐和园东宫门', '海淀区新建宫门路19号', 'Am Osttor beginnt der Rundgang.'],
-    ['grosse-mauer', 'Große Mauer, Mutianyu', '慕田峪长城', '怀柔区渤海镇慕田峪村', 'Mutianyu spricht man „Mutiänjü“. Klär vorher, ob der Fahrer wartet.'],
+    ['mutianyu', 'Große Mauer, Mutianyu', '慕田峪长城', '怀柔区渤海镇慕田峪村', 'Mutianyu spricht man „Mutiänjü“. Klär vorher, ob der Fahrer wartet.'],
     ['grosse-mauer', 'Große Mauer, Badaling', '八达岭长城', '延庆区八达岭镇', 'Schneller geht es mit dem Zug bis Badaling Changcheng.'],
     ['grosse-mauer', 'Große Mauer, Jinshanling', '金山岭长城', '河北省承德市滦平县', 'Liegt in der Nachbarprovinz. Nur mit Fahrer für den ganzen Tag.'],
     ['grosse-mauer', 'Große Mauer, Simatai', '司马台长城', '密云区古北水镇', 'Der Zugang läuft über die Wasserstadt Gubei.'],
     ['hutongs', 'Trommelturm', '鼓楼', '东城区钟楼湾', 'Guter Anfang für die Hutongs. Danach geht es zu Fuß weiter.'],
     ['tiananmen', 'Qianmen, südlich vom Platz', '前门大街', '东城区', 'Am Platz selbst darf kein Auto halten. Von Süden sind es wenige Minuten zu Fuß. Einfacher ist die U-Bahn.'],
     ['lamatempel', 'Lamatempel', '雍和宫', '东城区雍和宫大街12号', 'Der Konfuziustempel liegt in der Gasse gegenüber.'],
+    ['tiananmen', 'Dashilan', '大栅栏', '西城区前门大街', 'Zu Fuß von Qianmen aus nur wenige Minuten.'],
     ['', 'Bahnhof Peking Nord', '北京北站', '西城区', 'Hier und in Qinghe fahren die Züge nach Datong ab. Schau auf deine Fahrkarte.'],
     ['', 'Bahnhof Qinghe', '清河站', '海淀区', 'Hier und in Peking Nord fahren die Züge nach Datong ab. Schau auf deine Fahrkarte.']
   ],
@@ -65,6 +66,10 @@ RF.fahrer = {
     ['stadtmauer-xian', 'Stadtmauer, Südtor', '西安城墙永宁门', '碑林区南门', 'Yongning Men ist der Name des Südtors.'],
     ['stelenwald', 'Stelenwald', '西安碑林博物馆', '碑林区三学街', 'Innen an der Stadtmauer beim Tor Wenchang.'],
     ['wildganspagode', 'Große Wildganspagode', '大雁塔', '雁塔区大慈恩寺', 'Der Eingang zum Tempel liegt im Süden.'],
+    ['wildganspagode', 'Qinglong-Tempel, Kirschblüte', '青龙寺遗址博物馆', '雁塔区西影路铁炉庙村', 'Auf dem Hügel Leyouyuan. Zur Blüte im März ist es voll.'],
+    ['wildganspagode', 'Tang-Paradies am Qujiang-See', '大唐芙蓉园', '雁塔区芙蓉西路99号', 'Am Abend sind die Paläste beleuchtet.'],
+    ['stadtmauer-xian', 'Residenz von Zhang Xueliang', '张学良公馆', '碑林区建国路69号', 'Innerhalb der Mauer, im Südosten.'],
+    ['stadtmauer-xian', 'Kloster Guangren', '广仁寺', '莲湖区西北一路152号', 'In der Nordwestecke, innen an der Mauer.'],
     ['han-yangling', 'Han Yangling', '汉景帝阳陵博物院', '咸阳市渭城区机场路东段', 'An der alten Straße zum Flughafen. Vereinbar gleich die Rückfahrt.'],
     ['', 'Bahnhof Xi’an Nord', '西安北站', '未央区', 'Für die Schnellzüge nach Datong und Chengdu.']
   ],
@@ -72,6 +77,10 @@ RF.fahrer = {
     ['pandas', 'Panda-Station, Südtor', '成都大熊猫繁育研究基地南门', '成华区熊猫大道1375号', 'Das Südtor ist der Haupteingang. Prüf auf deiner Karte, welches Tor gilt.'],
     ['teehaeuser', 'Volkspark mit Heming-Teehaus', '成都人民公园', '青羊区少城路', 'Das Teehaus (鹤鸣茶社) liegt im Park.'],
     ['teehaeuser', 'Altes Teehaus in Pengzhen', '彭镇观音阁老茶馆', '双流区彭镇', 'Die letzten Meter gehst du zu Fuß. Früh am Morgen fahren.'],
+    ['teehaeuser', 'Kuanzhai-Gassen', '宽窄巷子', '青羊区金河路', 'Früh am Morgen ist es dort noch ruhig.'],
+    ['teehaeuser', 'Kloster Wenshu', '文殊院', '青羊区文殊院街66号', 'Eigene Metrostation: Wenshu Yuan.'],
+    ['teehaeuser', 'Daci-Tempel und Taikoo Li', '大慈寺', '锦江区大慈寺路23号', 'Metrostation Chunxi Lu.'],
+    ['teehaeuser', 'Wangjianglou-Park', '望江楼公园', '武侯区望江路30号', 'Am Fluss, neben der Universität.'],
     ['mengdingshan', 'Teeberg Mengdingshan', '蒙顶山景区', '雅安市名山区', 'Rund 120 Kilometer. Nur mit Fahrer für den ganzen Tag oder ab Bahnhof Mingshan.'],
     ['sanxingdui', 'Sanxingdui-Museum', '三星堆博物馆', '广汉市西安路133号', 'Rund 40 Kilometer. Oder mit dem Zug bis Guanghan Bei.'],
     ['dujiangyan', 'Dujiangyan, Lidui-Park', '都江堰景区离堆公园', '都江堰市公园路', 'Hier beginnt der Rundgang am Flaschenhals.'],

@@ -48,7 +48,7 @@ RF.ort({
 RF.ort({
   id: 'teehaeuser', stadt: 'chengdu', n: 'Traditionelle Teehäuser', hz: '茶馆', py: 'cháguǎn', bild: 'te-heming',
   k: 'Ein Bambusstuhl, eine Schale mit Deckel und ein Nachmittag, an dem nichts passieren muss.',
-  dauer: 'einen halben Tag, oder so lange du willst',
+  dauer: 'einen halben Tag für den Volkspark, oder ein, zwei Tage für die ganze Stadt',
   praktisch: { stand: '30. Dezember 2026', quelle: ['Erfahrungswerte ohne amtliche Quelle, bitte vor Ort prüfen'], z: [
     ['Heming-Teehaus', 'Im Volkspark, der klassische Anfang. Der Park kostet keinen Eintritt. Metrostation Renmin Gongyuan.'],
     ['Kloster Wenshu', 'Ruhiger und schattiger, mit gutem vegetarischem Essen.'],

@@ -4,7 +4,7 @@ RF.stadt({
   k: 'Hauptstadt der Ming, der Qing und der Volksrepublik. Alles Wichtige liegt auf einer Linie.',
   orte: [
     ['verbotene-stadt', 'Verbotene Stadt', '故宫'], ['himmelstempel', 'Himmelstempel mit Himmelsaltar', '天坛'], ['sommerpalast', 'Sommerpalast', '颐和园'],
-    ['grosse-mauer', 'Große Mauer', '长城'], ['hutongs', 'Hutongs', '胡同'], ['tiananmen', 'Tian’anmen-Platz', '天安门广场'], ['lamatempel', 'Lamatempel und Konfuziustempel', '雍和宫'],
+    ['grosse-mauer', 'Große Mauer', '长城'], ['mutianyu', 'Mutianyu, Schritt für Schritt', '慕田峪长城'], ['hutongs', 'Hutongs', '胡同'], ['tiananmen', 'Tian’anmen-Platz', '天安门广场'], ['lamatempel', 'Lamatempel und Konfuziustempel', '雍和宫'],
   ],
   stationen: [{
     id: 'peking-ueberblick', n: 'Peking verstehen', hz: '北京', py: 'Běijīng', bild: ['vs-daecher'], wo: 'Zum Einstieg, am besten schon im Flugzeug.',
