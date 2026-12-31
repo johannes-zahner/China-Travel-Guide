@@ -73,7 +73,8 @@
     gruendung: ['tiananmen', 'Tiananmen'], tiananmen: ['tiananmen', 'Tiananmen'], viermai: ['tiananmen', 'Tiananmen'],
     yungang: ['yungang', 'Yungang-Grotten'], terrakotta: ['terrakotta-armee', 'Terrakotta-Armee'], einigung: ['terrakotta-armee', 'Terrakotta-Armee'],
     xuanzang: ['wildganspagode', 'Große Wildganspagode'], changan: ['stadtmauer-xian', 'Stadtmauer von Xi’an'], zhangqian: ['muslimisches-viertel', 'Muslimisches Viertel in Xi’an'],
-    masken: ['sanxingdui', 'Sanxingdui'], dujiangyan: ['dujiangyan', 'Dujiangyan'], tee: ['teehaeuser', 'Teehäuser in Chengdu'], kublai: ['hutongs', 'Hutongs in Peking']
+    masken: ['sanxingdui', 'Sanxingdui'], dujiangyan: ['dujiangyan', 'Dujiangyan'], tee: ['teehaeuser', 'Teehäuser in Chengdu'], kublai: ['hutongs', 'Hutongs in Peking'],
+    beben1556: ['stelenwald', 'Stelenwald in Xi’an'], hui1862: ['muslimisches-viertel', 'Muslimisches Viertel in Xi’an'], beben2008: ['dujiangyan', 'Dujiangyan'], wangxizhi: ['stelenwald', 'Stelenwald in Xi’an'], liaogr: ['datong-altstadt', 'Altstadt von Datong']
   };
 
   /* ---- Gespeichertes ---- */

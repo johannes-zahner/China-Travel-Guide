@@ -20,6 +20,8 @@ RF.stadt({
     zeit: [['ereignis-kublai', 'Kublai Khan'], ['ereignis-yongle', 'Kaiser Yongle'], ['ereignis-mingfall', 'Das Jahr 1644']],
   }],
   tipps: [
+    ['Zeitplan', 'Vier bis fünf Tage. Tag 1: Tian’anmen-Platz, Verbotene Stadt, Kohlehügel. Tag 2: Große Mauer. Tag 3: Himmelstempel am Morgen, danach Lamatempel und Konfuziustempel. Tag 4: Sommerpalast, am Abend die Hutongs. Ein fünfter Tag ist Reserve für schlechtes Wetter oder ausverkaufte Karten.'],
+    ['Montags', 'Zu sind die Verbotene Stadt, das Mao-Mausoleum und der Konfuziustempel, dazu ganz oder teilweise die Hallen im Himmelstempel. Gut für den Montag: die Große Mauer, der Sommerpalast oder die Hutongs.'],
     ['Wetter im März', 'Tagsüber meist um 10 bis 15 Grad, nachts nahe null. Trocken und windig, manchmal mit Staub aus der Steppe. Nimm eine Jacke, Lippenpflege und eine Maske mit.'],
     ['Anfang März', 'Dann tagt der Nationale Volkskongress. Rund um den Tian’anmen-Platz gibt es mehr Kontrollen und kurzfristige Sperrungen. Plan dort etwas Luft ein.'],
     ['Essen', 'Peking-Ente mit dünnen Pfannkuchen, Zhajiangmian (Nudeln mit dunkler Sojabohnenpaste), Lammfeuertopf aus dem Kupferkessel und morgens Jianbing, ein gefüllter Crêpe von der Straße.'],
@@ -40,19 +42,19 @@ RF.stadt({ id: 'datong', n: 'Datong', hz: '大同', py: 'Dàtóng', farbe: '#8a6
     f: [['Hauptstadt der Nördlichen Wei', '398 bis 494'], ['Höhe', 'über 1.000 Meter']], zeit: [['ereignis-yungang', 'Die Buddhas von Yungang'], ['ereignis-xiaowen', 'Der Umzug nach Luoyang'], ['ereignis-liaogr', 'Die Kitan']],
   }],
   tipps: [
-    ['Anreise', 'Mit dem Schnellzug ab Peking in etwa zwei bis zweieinhalb Stunden. Die meisten Züge halten am Bahnhof Datong Nan im Süden der Stadt.'],
+    ['Anreise', 'Mit dem Schnellzug ab Peking in knapp zwei bis zweieinhalb Stunden. Die meisten Züge halten am Bahnhof Datong Nan im Süden der Stadt.'],
     ['Zeitplan', 'Zwei volle Tage reichen gut: einer für Yungang und die Altstadt, einer für das Hängende Kloster und die Holzpagode.'],
     ['Wetter im März', 'Kälter als in Peking. Nachts deutlich unter null, tagsüber oft um 5 bis 10 Grad, dazu Wind und Staub.'],
     ['Essen', 'Daoxiao Mian, die mit dem Messer geschnittenen Nudeln, Shaomai mit Lamm und Youmian, Nudeln aus Hafermehl. Und zu allem Essig.'],
   ],
 });
 RF.stadt({ id: 'xian', n: 'Xi’an', hz: '西安', py: 'Xī’ān', farbe: '#7a4a35', stoff: 'Gebrannter Ton wie die Armee', bild: 'tk-reihe', k: 'Anfang der Seidenstraße und Hauptstadt von Qin, Han und Tang.',
-  orte: [['terrakotta-armee', 'Terrakotta-Armee', '兵马俑'], ['shaanxi-museum', 'Historisches Museum Shaanxi', '陕西历史博物馆'], ['muslimisches-viertel', 'Muslimisches Viertel', '回民街'], ['stadtmauer-xian', 'Stadtmauer', '西安城墙'], ['wildganspagode', 'Große Wildganspagode', '大雁塔']],
+  orte: [['terrakotta-armee', 'Terrakotta-Armee', '兵马俑'], ['shaanxi-museum', 'Historisches Museum Shaanxi', '陕西历史博物馆'], ['muslimisches-viertel', 'Muslimisches Viertel', '回民街'], ['stadtmauer-xian', 'Stadtmauer', '西安城墙'], ['stelenwald', 'Stelenwald', '碑林'], ['wildganspagode', 'Große Wildganspagode', '大雁塔'], ['han-yangling', 'Han Yangling', '汉阳陵']],
   stationen: [{
     id: 'xian-ueberblick', n: 'Xi’an verstehen', hz: '西安', py: 'Xī’ān', bild: ['sx-mauer'], wo: 'Auf dem Weg in die Stadt.',
     t: [
       '{Xi’an|西安|Xī’ān} heißt Frieden im Westen. Doch der Name, bei dem Chinesen glänzende Augen bekommen, ist ein anderer: {Chang’an|长安|Cháng’ān}, langer Frieden. So hieß die Stadt, als sie die Mitte der Welt war.',
-      'Stell dir drei Schichten vor. Ganz unten liegt Qin. 221 v. Chr. vereinte der Erste Kaiser von hier aus das Land, und seine Tonsoldaten bewachen ihn bis heute. Darüber liegt Han. Von hier brach um 138 v. Chr. der Gesandte {Zhang Qian|张骞|Zhāng Qiān} nach Westen auf, und aus seinem Weg wurde die Seidenstraße. Seitdem nennt sich die größte Volksgruppe Chinas nach dieser Dynastie: Han.',
+      'Stell dir drei Schichten vor. Ganz unten liegt Qin. 221 v. Chr. vereinte der Erste Kaiser von hier aus das Land, und seine Tonsoldaten bewachen ihn bis heute. Darüber liegt Han. Von hier brach um 138 v. Chr. der Gesandte {Zhang Qian|张骞|Zhāng Qiān} nach Westen auf, und aus seinem Weg wurde die Seidenstraße. Nach dieser Dynastie nennt sich heute die größte Volksgruppe Chinas: Han.',
       'Die dritte Schicht ist die strahlendste. Unter den Tang, zwischen 618 und 907, lebten hier vielleicht eine Million Menschen, unter ihnen Perser, Türken, Koreaner und Japaner. Kaiserliche Prüfungen, Poesie, Polo, persischer Wein. In Japan baute man Kyoto nach dem Grundriss dieser Stadt.',
       '904 ließ ein General die Paläste abreißen und das Holz auf dem Fluss davonflößen. Danach wurde aus der Weltstadt eine Provinzstadt. Die Mauer, die du heute siehst, umschließt nur etwa ein Siebtel der alten Fläche.',
       'Trotzdem hat Xi’an etwas behalten. Es ist hier bodenständiger als in Peking, lauter, würziger. Und bei fast jeder Baugrube steht ein Archäologe daneben.',
@@ -61,8 +63,8 @@ RF.stadt({ id: 'xian', n: 'Xi’an', hz: '西安', py: 'Xī’ān', farbe: '#7a4
     f: [['Hauptstadt', 'mit Unterbrechungen über 1.000 Jahre'], ['Einwohner', 'rund 13 Millionen']], zeit: [['ereignis-einigung', 'Der Erste Kaiser'], ['ereignis-zhangqian', 'Zhang Qian öffnet den Westen'], ['ereignis-changan', 'Chang’an, die Weltstadt'], ['ereignis-xian1936', 'Der Präsident wird entführt']],
   }],
   tipps: [
-    ['Anreise', 'Ab Datong gibt es direkte Schnellzüge, die etwa sechs Stunden brauchen, oder einen Flug von gut anderthalb Stunden. Prüf beides früh, es fahren nur wenige direkte Züge am Tag.'],
-    ['Zeitplan', 'Drei Tage sind gut: einer für die Terrakotta-Armee, einer für Museum und Wildganspagode, einer für Stadtmauer und Muslimisches Viertel.'],
+    ['Anreise', 'Ab Datong fahren direkte Schnellzüge. Der schnellste brauchte im November 2026 knapp fünf Stunden, andere bis zu sechs. Mit dem Weg zum Flughafen ist ein Flug kaum schneller. Prüf den Fahrplan früh, es gibt nur wenige direkte Züge am Tag, und Ende Dezember 2026 hat er gewechselt.'],
+    ['Zeitplan', 'Drei Tage sind gut: einer für die Terrakotta-Armee, einer für Museum und Wildganspagode, einer für Stadtmauer, Stelenwald und Muslimisches Viertel. Mit einem vierten Tag lohnt sich Han Yangling, das Grab mit den kleinen Tonfiguren.'],
     ['Wetter im März', 'Tagsüber meist 10 bis 17 Grad, nachts um 5. Es wird Frühling, Ende März blühen die Kirschbäume am Tempel Qinglong.'],
     ['Essen', 'Roujiamo, Yangrou Paomo, Biangbiang-Nudeln und Liangpi, kalte Nudeln mit Chili-Öl. Im Muslimischen Viertel ohne Schweinefleisch.'],
   ],

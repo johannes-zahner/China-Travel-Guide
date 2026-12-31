@@ -172,7 +172,7 @@
     'Die Jurchen erobern Kaifeng, die Song fliehen nach Süden.',
     'Die Song halfen den Jurchen gegen die Liao und wollten Peking als Lohn. Die Jurchen sahen, wie schwach ihr Partner war.',
     'Nach langer Belagerung werden Kaiser Huizong, sein Sohn und Tausende vom Hof in die Mandschurei verschleppt. Prinzessinnen werden verteilt wie Beute.',
-    'Ein entkommener Prinz gründet in Hangzhou die Südliche Song. Der Süden wird endgültig zum reichsten Teil Chinas.',
+    'Ein entkommener Prinz wird noch 1127 in Yingtian (heute Shangqiu) Kaiser und flieht nach Süden. 1138 wird Hangzhou die Hauptstadt der Südlichen Song. Der Süden wird endgültig zum reichsten Teil Chinas.',
     { w: 'Song Huizong', zu: { yuefei: 'Soll man den Norden zurückholen?', quanzhou: 'Statt Land bleibt das Meer' } });
   E('yuefei', 1142, 0, 2, 'pol', 'Yue Fei muss sterben', '岳飞', 'Yuè Fēi', [30.25, 120.15],
     'Der erfolgreichste General wird vom eigenen Hof getötet.',
@@ -214,13 +214,13 @@
     'Kublai hat seinen Bruder im Kampf um den Khanstitel besiegt und stützt sich auf China.',
     'Er wählt den Namen „Yuan“ (Uranfang) aus einem chinesischen Klassiker und verlegt die Hauptstadt nach Dadu. Seen und Achsen dieser Stadt prägen Peking noch heute.',
     'Mongolen, Zentralasiaten, Nordchinesen und Südchinesen haben verschiedene Rechte. Provinzen heißen bis heute so, wie die Yuan sie nannten.',
-    { w: 'Kublai Khan', bild: 'kublai', zu: { yamen: 'Er vollendet die Eroberung des Südens', japan1281: 'Der Khan will auch die Inseln', polo: 'Fremde sind am Hof willkommen', roteturbane: 'Zurücksetzung erzeugt Hass' } });
+    { w: 'Kublai Khan', auch: 'yuan', bild: 'kublai', zu: { yamen: 'Er vollendet die Eroberung des Südens', japan1281: 'Der Khan will auch die Inseln', polo: 'Fremde sind am Hof willkommen', roteturbane: 'Zurücksetzung erzeugt Hass' } });
   E('polo', 1275, 1291, 1, 'han', 'Marco Polo in China', '马可·波罗', 'Mǎkě Bōluó', [39.93, 116.42],
     'Ein Venezianer erzählt Europa von einem Land, das ihm keiner glaubt.',
     'Unter den Mongolen kann man vergleichsweise sicher von Europa bis Peking reisen.',
     'Er dient nach eigener Aussage Kublai und beschreibt Papiergeld, Kohle und Hangzhou, „die edelste Stadt der Welt“. Mauer, Tee und Schriftzeichen erwähnt er nicht oder kaum; die meisten Forscher halten seine Reise trotzdem für echt.',
     'Sein Buch weckt Europas Neugier. Kolumbus besaß ein Exemplar mit Randnotizen.',
-    { w: 'Marco Polo', bild: 'polo', zu: { silber: 'Europa sucht den Seeweg nach Asien' } });
+    { w: 'Marco Polo', auch: 'yuan', bild: 'polo', zu: { silber: 'Europa sucht den Seeweg nach Asien' } });
   E('japan1281', 1274, 1281, 3, 'pol', 'Der „Göttliche Wind“', '元日战争', 'Yuán Rì zhànzhēng', [33.6, 130.35],
     'Zwei Invasionen Japans scheitern, auch am Sturm.',
     'Japan ignoriert Kublais Aufforderung zur Unterwerfung.',
@@ -266,7 +266,7 @@
     'Er lässt ihn hinrichten und schafft das Amt nach anderthalb Jahrtausenden ab. In den Säuberungen sterben Zehntausende.',
     'Alles hängt nun am Kaiser. Ist er faul oder jung, regieren Eunuchen und Sekretäre.', { w: 'Hongwu', zu: { mingfall: 'Ein System ohne Korrektur' } });
   E('verbotene', 1406, 1420, 1, 'kun', 'Die Verbotene Stadt', '紫禁城', 'Zǐjìnchéng', [39.917, 116.397],
-    'Hundertausende bauen den Mittelpunkt der Welt.',
+    'Hunderttausende bauen den Mittelpunkt der Welt.',
     'Yongle hat seinem Neffen den Thron geraubt und verlegt die Hauptstadt in sein eigenes Machtgebiet nach Peking.',
     'Baumstämme aus Sichuan reisen jahrelang auf Flüssen, riesige Steinblöcke gleiten im Winter auf künstlichem Eis. 1420 ist der Palast fertig, 1421 brennen die Haupthallen nach einem Blitzschlag ab und werden neu gebaut.',
     '24 Kaiser wohnen hier bis 1912, Puyi sogar bis 1924. Alles liegt auf einer Achse, die man heute noch ablaufen kann.',

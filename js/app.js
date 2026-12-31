@@ -9,6 +9,7 @@
   const ZL = CH.leisten;
   const istZeit = (t) => t in ZL, alle = (was, ...x) => Object.values(ZL).forEach((z) => z[was](...x));
   const zielBild = () => tab !== 'karte' ? 'karte' : zeitTab === 'strom' ? 'strom' : 'klapp';
+  const zeitName = () => zeitTab === 'strom' ? 'Im Zeitstrom' : 'In den Epochen';
   const anderer = () => tab === 'karte' ? zeitTab : 'karte';
 
   /* ---- Bereiche ---- */
@@ -38,9 +39,13 @@
     inhalt.style.paddingBottom = (breit() ? 28 : hoehe() - h + 28) + 'px';
     alle('unten', h && !breit() ? Math.min(h, halb()) : 0, h && breit() ? 440 : 0);
   }
+  /* Wer aus dem Reiseführer kam, findet dorthin zurück (reise/js/app.js merkt sich Station und Uhrzeit) */
+  const ausReise = (k, st) => { if (CH.ohneReise) return null; try { const z = JSON.parse(localStorage.getItem('reise-' + k)); return z && Date.now() - z.z < st * 36e5 ? z : null; } catch { return null; } };
+  const zurueck = () => { const z = ausReise('zurueck', 3); return z ? `<a class="zurueck" href="reise/index.html#${encodeURIComponent(z.id)}">${ic('zurueck')}<span>Zurück zu: ${esc(z.n)}</span></a>` : ''; };
+  $('reiseTab').addEventListener('click', () => { const z = ausReise('letzte', 12); $('reiseTab').href = 'reise/index.html' + (z?.id ? '#' + encodeURIComponent(z.id) : ''); });
   CH.blattHoehe = () => faden && !$('fbar').hidden ? $('fbar').offsetHeight + 118 : stand && !breit() ? Math.min(stand, halb()) : 0;
   function auf(id, html, art, h) {
-    offen = id; $('art').textContent = art; inhalt.innerHTML = html; inhalt.scrollTop = 0;
+    offen = id; $('art').textContent = art; inhalt.innerHTML = zurueck() + html; inhalt.scrollTop = 0;
     stell(h || (stand > halb() + 5 ? stand : halb())); $('fbar').hidden = true;
     if (!/^su/.test(id)) { const h2 = inhalt.querySelector('h2'); if (h2) { h2.tabIndex = -1; h2.style.outline = 'none'; h2.focus({ preventScroll: true }); } }
   }
@@ -68,6 +73,7 @@
   const liste = (h, l) => l.length ? `${h ? `<h3>${h}</h3>` : ''}<ul class="liste">${l.join('')}</ul>` : '';
   const bildHtml = (id) => { const b = CH.bilder[id]; return b ? `<figure><img src="${b.f}" alt="${esc(b.t)}" width="${b.b}" height="${b.h}" loading="lazy"><figcaption>${esc(b.t)}. <a href="${b.u}" target="_blank" rel="noopener">${esc(b.l)}, Wikimedia Commons</a></figcaption></figure>` : ''; };
   const wiki = (w) => w ? `<p><a class="fremd" href="https://de.wikipedia.org/wiki/${encodeURIComponent(w.replace(/ /g, '_'))}" target="_blank" rel="noopener">Bei Wikipedia weiterlesen: ${esc(w)}</a></p>` : '';
+  const sicht = (x) => x.sicht ? `<div class="hinweis"><b>Früher sah man es so</b><p>${esc(x.sicht[0])}</p><b>Heute so</b><p>${esc(x.sicht[1])}</p></div>` : '';
   const evZeile = (e, grund) => zeile('er:' + e.id, e.n, `${CH.spanne(e.y, e.y2, e.ca)}${grund ? ' · ' + grund : ''}`);
   const reiseLink = (a, n) => `<li><a href="reise/index.html#${a}"><b>${esc(n)}</b><small>Im Reiseführer öffnen</small></a></li>`;
 
@@ -78,8 +84,8 @@
     auf('er:' + id, `<h2>${esc(e.n)}</h2><p class="wann">${CH.spanne(e.y, e.y2, e.ca)}${e.legende ? ' · Legende, nicht belegt' : ''}</p>${laut(e)}
       <p class="lead">${esc(e.k)}</p>${bildHtml(e.bild)}
       <h3>Wie es dazu kam</h3><p>${esc(e.u)}</p><h3>Was geschah</h3><p>${esc(e.v)}</p><h3>Was daraus wurde</h3><p>${esc(e.f)}</p>
-      ${e.peking ? `<div class="hinweis"><b>Umstritten</b><p>${esc(e.peking)}</p></div>` : ''}
-      <div class="knoepfe"><button type="button" class="knopf voll" data-wo>${ic(zielBild())}${tab === 'karte' ? 'Auf der Zeitleiste' : 'Auf der Karte'}</button><button type="button" class="knopf" data-gelesen aria-pressed="${CH.gelesen.has(id)}">${CH.gelesen.has(id) ? ic('haken') + 'Gelesen' : 'Als gelesen markieren'}</button></div>
+      ${sicht(e)}${e.peking ? `<div class="hinweis"><b>Umstritten</b><p>${esc(e.peking)}</p></div>` : ''}
+      <div class="knoepfe"><button type="button" class="knopf voll" data-wo>${ic(zielBild())}${tab === 'karte' ? zeitName() : 'Auf der Karte'}</button><button type="button" class="knopf" data-gelesen aria-pressed="${CH.gelesen.has(id)}">${CH.gelesen.has(id) ? ic('haken') + 'Gelesen' : 'Als gelesen markieren'}</button></div>
       ${liste('Führte zu', Object.entries(e.zu).filter(([z]) => CH.E[z]).map(([z, w]) => evZeile(CH.E[z], w)))}
       ${liste('Kam aus', Object.entries(e.her).map(([z, w]) => evZeile(CH.E[z], w)))}
       ${liste('Teil dieser Fäden', e.faeden.map((f) => zeile(`fa:${f.id}:${f.s.findIndex((s) => s[0] === id)}`, f.n, f.t, f.farbe)))}
@@ -98,8 +104,8 @@
     const z = (q) => zeile('re:' + q.id, q.n, `${CH.spanne(q.y0, q.y1, q.ca)} · ${q.k}`, q.farbe);
     auf('re:' + id, `<h2>${esc(r.n)}</h2><p class="wann">${CH.spanne(r.y0, r.y1, r.ca)}${r.unsicher ? ' · nicht gesichert' : ''}<br>Zentrum: ${esc(r.stadt)}</p>${laut(r)}
       <p class="lead">${esc(r.k)}</p><p>${esc(r.t)}</p>
-      <h3 id="warum">${r.offen ? 'Wie es weitergeht' : 'Warum ging es zu Ende?'}</h3><p>${esc(r.ende)}</p><h3>Was blieb?</h3><p>${esc(r.blieb)}</p>
-      <div class="knoepfe"><button type="button" class="knopf voll" data-wo>${ic(zielBild())}${tab === 'karte' ? 'Auf der Zeitleiste' : 'Auf der Karte'}</button></div>
+      <h3 id="warum">${r.offen ? 'Wie es weitergeht' : 'Warum ging es zu Ende?'}</h3><p>${esc(r.ende)}</p><h3>Was blieb?</h3><p>${esc(r.blieb)}</p>${sicht(r)}
+      <div class="knoepfe"><button type="button" class="knopf voll" data-wo>${ic(zielBild())}${tab === 'karte' ? zeitName() : 'Auf der Karte'}</button></div>
       ${liste('Davor', vor.map(z))}${liste('Danach', nach.map(z))}${liste('Zur gleichen Zeit', neben.map(z))}
       ${liste('Ereignisse', ev.map((e) => evZeile(e)))}<h3>Quelle</h3>${wiki(r.w)}`, 'Reich');
     alle('wahl', 're:' + id); CH.karteWahl(CH.staaten.find((s) => s.reich === id)?.id); hash('reich-' + id);
@@ -112,9 +118,9 @@
   function epoche(id, fahr) {
     const e = CH.EP[id]; if (!e) return;
     auf('ka:' + id, `<h2>${esc(e.n)}</h2><p class="wann">${CH.spanne(e.y0, e.y1)}</p><p class="lead">${esc(e.k)}</p>${bildHtml(e.bild)}<p>${esc(e.t)}</p>
-      <div class="knoepfe"><button type="button" class="knopf voll" data-wo>${ic(zielBild())}${tab === 'karte' ? 'Auf der Zeitleiste' : 'Auf der Karte'}</button></div>
+      <div class="knoepfe"><button type="button" class="knopf voll" data-wo>${ic(zielBild())}${tab === 'karte' ? zeitName() : 'Auf der Karte'}</button></div>
       ${liste('Reiche', CH.reiche.filter((r) => r.ep === id).map((r) => zeile('re:' + r.id, r.n, `${CH.spanne(r.y0, r.y1, r.ca)} · ${r.k}`, r.farbe)))}
-      ${liste('Wichtige Ereignisse', CH.ereignisse.filter((x) => x.y >= e.y0 && x.y < e.y1 && x.p === 1).map((x) => evZeile(x)))}
+      ${liste('Wichtige Ereignisse', CH.ereignisse.filter((x) => ((x.y >= e.y0 && x.y < e.y1) || x.auch === id) && x.p === 1).map((x) => evZeile(x)))}
       <p class="wann" style="margin-top:18px">Farbe dieser Epoche: ${esc(e.stoff)}.</p>`, 'Epoche');
     hash('epoche-' + id); if (fahr && istZeit(tab)) ZL[tab].epoche(e);
   }
@@ -163,7 +169,7 @@
   function treffer(q) {
     const g = glatt(q); let h;
     if (g.length < 2) {
-      h = `<h3 style="margin-top:4px">Auf der Zeitleiste zeigen</h3><div class="marken">${Object.entries(CH.bereiche).map(([k, [n, c]]) => `<button type="button" data-b="${k}" style="--c:${c}" aria-pressed="${filter.has(k)}">${n}</button>`).join('')}</div>
+      h = `<h3 style="margin-top:4px">Welche Ereignisse zeigen?</h3><div class="marken">${Object.entries(CH.bereiche).map(([k, [n, c]]) => `<button type="button" data-b="${k}" style="--c:${c}" aria-pressed="${filter.has(k)}">${n}</button>`).join('')}</div>
         <button type="button" class="schalter" role="switch" data-eu aria-checked="${europa}">Zum Vergleich: Was geschah in Europa?</button>
         <p class="wann">Gelesen: ${CH.gelesen.size} von ${CH.ereignisse.length} Ereignissen</p>
         ${liste('Epochen', CH.epochen.map((e) => zeile('ka:' + e.id, e.n, `${CH.spanne(e.y0, e.y1)} · ${e.k}`, e.farbe)))}
@@ -188,7 +194,7 @@
     const [id, satz] = faden.s[schritt], e = CH.E[id], b = $('fbar'), letzt = schritt === faden.s.length - 1;
     b.style.setProperty('--f', faden.farbe); b.hidden = false; b.classList.toggle('auf-karte', tab === 'karte');
     b.innerHTML = `<div class="o"><span>${esc(faden.n)} · ${schritt + 1} von ${faden.s.length}</span><button type="button" data-f="aus" aria-label="Faden beenden">${ic('zu')}</button></div><h2>${esc(e.n)}, ${CH.spanne(e.y, 0, e.ca)}</h2><p>${esc(satz)}</p>
-      <div class="u"><button type="button" class="mehr" data-f="mehr">Mehr dazu</button><div><button type="button" data-f="ort" aria-label="${tab === 'karte' ? 'In der Zeitleiste zeigen' : 'Auf der Karte zeigen'}">${ic(zielBild())}</button><button type="button" data-f="zurueck" aria-label="Voriger Schritt" ${schritt ? '' : 'disabled'}>${ic('zurueck')}</button><button type="button" class="w" data-f="weiter">${letzt ? 'Fertig' : 'Weiter'}</button></div></div>`;
+      <div class="u"><button type="button" class="mehr" data-f="mehr">Mehr dazu</button><div><button type="button" data-f="ort" aria-label="${tab === 'karte' ? zeitName() + ' zeigen' : 'Auf der Karte zeigen'}">${ic(zielBild())}</button><button type="button" data-f="zurueck" aria-label="Voriger Schritt" ${schritt ? '' : 'disabled'}>${ic('zurueck')}</button><button type="button" class="w" data-f="weiter">${letzt ? 'Fertig' : 'Weiter'}</button></div></div>`;
     alle('wahl', id); CH.karteWahl(id); hash('faden-' + faden.id);
     requestAnimationFrame(() => {
       const h = b.offsetHeight + 16; b.style.bottom = tab === 'karte' ? '112px' : ''; alle('unten', h);

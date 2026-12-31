@@ -1349,5 +1349,113 @@ RF.bilder = {
   "l": "CC BY-SA 4.0",
   "lu": "https://creativecommons.org/licenses/by-sa/4.0",
   "s": "https://commons.wikimedia.org/wiki/File:%E5%9C%A8%E6%88%90%E9%83%BD%E9%81%A5%E6%9C%9B%E9%9B%AA%E5%B1%B1_%E9%BE%99%E9%97%A8%E5%B1%B1%E8%84%891_Chengdu_skyline_with_a_view_of_Longmen_Mountains.jpg"
+ },
+ "da-shanhua": {
+  "t": "Einer der fünf Buddhas im Shanhua-Tempel",
+  "w": 1200,
+  "h": 800,
+  "a": "JL Cogburn",
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Murals_and_Buddha_statues_in_Shanhua_Temple_%E5%96%84%E5%8C%96%E5%AF%BA%E7%9A%84%E5%A3%81%E7%94%BB%E5%92%8C%E4%BD%9B%E5%83%8F,_Shanxi,_2024_(53956272057).jpg"
+ },
+ "da-guizimu": {
+  "t": "Guizimu, die Beschützerin der Kinder",
+  "w": 855,
+  "h": 1200,
+  "a": "Nyarlathotep1001",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Statue_of_Hariti_(%E9%AC%BC%E5%AD%90%E6%AF%8D_Guizimu)_in_Shanhua_Temple_(%E5%96%84%E5%8C%96%E5%AF%BA_Sh%C3%A0nh%C3%B9as%C3%AC)_in_Datong,_Shanxi_Province,_China.jpg"
+ },
+ "da-pavillon": {
+  "t": "Blick durch den Tempelhof",
+  "w": 1200,
+  "h": 800,
+  "a": "Zhangzhugang",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Datong_Shanhua_Si_2013.08.29_12-41-00.jpg"
+ },
+ "be-schrift": {
+  "t": "Der Stein der Familie Yan, geschrieben von Yan Zhenqing, 780",
+  "w": 1200,
+  "h": 901,
+  "a": "Kcx36",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E9%A2%9C%E6%B0%8F%E5%AE%B6%E5%BA%99%E7%A2%91-%E5%94%90%E5%BB%BA%E4%B8%AD%E5%85%83%E5%B9%B4%EF%BC%88780%EF%BC%89-%E9%A2%9C%E7%9C%9F%E5%8D%BF%E6%92%B0%E5%B9%B6%E4%B9%A6_%E6%9D%8E%E9%98%B3%E5%86%B0%E7%AF%86%E9%A2%9D-%E8%A5%BF%E5%AE%89%E7%A2%91%E6%9E%97%E7%AC%AC%E4%BA%8C%E5%AE%A4_2023-09-29_01.jpg"
+ },
+ "be-schrift2": {
+  "t": "Ein zweiter Stein in seiner Handschrift, 779",
+  "w": 1200,
+  "h": 901,
+  "a": "Kcx36",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E9%A2%9C%E5%8B%A4%E7%A4%BC%E7%A2%91-%E5%94%90%E5%A4%A7%E5%8E%86%E5%8D%81%E5%9B%9B%E5%B9%B4%EF%BC%88779%EF%BC%89-%E9%A2%9C%E7%9C%9F%E5%8D%BF%E6%92%B0%E5%B9%B6%E4%B9%A6-%E8%A5%BF%E5%AE%89%E7%A2%91%E6%9E%97%E7%AC%AC%E4%B8%89%E5%AE%A4_2023-09-29_04.jpg"
+ },
+ "be-pferd": {
+  "t": "Eines der sechs Pferde des Kaisers Taizong",
+  "w": 1200,
+  "h": 800,
+  "a": "Gary Todd",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Stone_Relief_Panel_of_Zhaoling-_Battle_Steed_of_Tang_Emperor_Taizong_1.jpg"
+ },
+ "be-pferd2": {
+  "t": "Das fehlende Pferd Saluzi, heute in Philadelphia",
+  "w": 1200,
+  "h": 922,
+  "a": "SnowFire",
+  "l": "CC BY 4.0",
+  "lu": "https://creativecommons.org/licenses/by/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Emperor_Taizong_Horse_Relief_Saluzi.jpg"
+ },
+ "yl-huegel": {
+  "t": "Der Grabhügel des Kaisers Jing",
+  "w": 1200,
+  "h": 675,
+  "a": "Brücke-Osteuropa",
+  "l": "gemeinfrei",
+  "lu": null,
+  "s": "https://commons.wikimedia.org/wiki/File:Han_Yang_Ling_01.JPG"
+ },
+ "yl-gruben": {
+  "t": "Tonfiguren, erst halb ausgegraben",
+  "w": 1200,
+  "h": 800,
+  "a": "Gary Lee Todd, Ph.D.",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:2011_Han_Yang_Ling,_Tomb_of_Han_Jingdi_50.jpg"
+ },
+ "yl-tiere": {
+  "t": "Tiere und Diener für das Jenseits",
+  "w": 1200,
+  "h": 715,
+  "a": "Gerd Eichmann",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Xian-Yangling-44-Tiere_und_Menschen-2012-gje.jpg"
+ },
+ "yl-figuren": {
+  "t": "Die Figuren in ihrer Grube, ohne Arme und Kleider",
+  "w": 1200,
+  "h": 800,
+  "a": "Gary Lee Todd, Ph.D.",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:2011_Han_Yang_Ling,_Tomb_of_Han_Jingdi_04.jpg"
+ },
+ "yl-gesicht": {
+  "t": "Bemalter Krieger mit Resten von Farbe",
+  "w": 858,
+  "h": 1200,
+  "a": "James Glazier",
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Painted_earthenware_tomb_figurine_of_a_warrior._From_the_tomb_of_Emperor_Jing_(reigned_157_BC_-_141_BC)._Yangling_Mausoleum,_Xianyang,_Shaanxi,_China.jpg"
  }
 };

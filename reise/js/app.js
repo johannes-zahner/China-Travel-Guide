@@ -19,6 +19,7 @@
     s.orte.forEach(([id]) => { const o = RF.orte[id]; if (o) eintragen(o.stationen, o, s); });
   });
   const minuten = id => RF.ton[id] ? Math.max(1, Math.round(RF.ton[id].d / 60)) + ' Min.' : '';
+  const tonDatei = id => `audio/${id}.mp3${RF.ton[id]?.v ? '?v=' + RF.ton[id].v : ''}`;   // v: Fassung, damit neue Aufnahmen gespeicherte ersetzen
   const summe = l => Math.round(l.reduce((a, s) => a + (RF.ton[s.id]?.d || 0), 0) / 60);
 
   /* ---- Bausteine ---- */
@@ -26,6 +27,7 @@
   const reich = t => esc(t).replace(/\{([^|]+)\|([^|]+)\|([^}]+)\}/g, (_, n, hz, py) => `<button class="name" data-sprich="${hz}" title="${hz} ${py}">${n}</button>`);
   const bild = (id, extra = '') => { const b = RF.bilder[id]; return b ? `<img src="bilder/${id}.webp" width="${b.w}" height="${b.h}" alt="${esc(b.t)}" ${extra}>` : ''; };
   const dl = (z, k = '') => `<dl class="${k}">${z.map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl>`;
+  RF.start({ esc, sprich, merk });
   const zeile = s => `<li><a href="#${s.id}"><span class="nr${gehoert.has(s.id) ? ' gehoert' : ''}">${stationen[s.id].nr}</span><span>${esc(s.n)}</span><small>${minuten(s.id)}</small></a></li>`;
   const ladeknopf = s => 'serviceWorker' in navigator && 'caches' in window && location.protocol !== 'file:' && window.isSecureContext && window.top === window
     ? `<section class="block"><div><h2>Offline mitnehmen</h2><button class="knopf zweit" id="laden" data-stadt="${s.id}">${esc(s.n)} herunterladen</button><p class="hinweis" id="ladestand" aria-live="polite"></p></div></section>` : '';
@@ -38,6 +40,7 @@
     const h = RF.hinweise;
     return `<div class="staedte">${RF.staedte.map(s => { const da = s.orte.filter(([id]) => RF.orte[id]).length;
       return `<a href="#${s.id}" style="--stadt:${s.farbe}"><span class="zeichen" lang="zh-CN">${s.hz}</span><span><h2>${s.n}</h2>${esc(s.k)}<small>${s.orte.length} Orte${da === s.orte.length ? '' : da ? `, ${da} fertig` : ', in Arbeit'}</small></span></a>`; }).join('')}</div>
+      ${RF.unterwegsStart()}
       <section class="block"><div><h2>Ein paar Sätze</h2><table class="saetze">${h.saetze.map(([d, hz, py]) => `<tr><td>${esc(d)}</td><td>${sprich(hz, py)}</td></tr>`).join('')}</table></div></section>
       <section class="block"><div><details class="nachweise"><summary>Bildnachweise</summary><ul>${Object.values(RF.bilder).map(b => `<li>${esc(b.t)}: <a href="${esc(b.s)}">${esc(b.a)}</a>, ${b.lu ? `<a href="${esc(b.lu)}">${esc(b.l)}</a>` : esc(b.l)}, verkleinert</li>`).join('')}</ul></details></div></section>`;
   }
@@ -48,6 +51,7 @@
       ${s.stationen ? `<section class="block"><div><h2>Zum Einstieg</h2><ul class="liste">${s.stationen.map(zeile).join('')}</ul></div></section>` : ''}
       <section class="block"><div><h2>Orte</h2><ul class="liste">${s.orte.map(([id, n, hz], i) => { const o = RF.orte[id];
         return o ? `<li><a href="#${id}"><span class="nr">${i + 1}</span><span>${esc(n)}</span><small>${summe(o.stationen)} Min.</small></a></li>` : `<li><span class="bald"><span class="nr">${i + 1}</span><span>${esc(n)}</span><small>in Arbeit</small></span></li>`; }).join('')}</ul></div></section>
+      ${RF.unterwegsStadt(s)}
       ${s.tipps ? `<section class="block"><div><h2>Gut zu wissen</h2>${dl(s.tipps)}</div></section>` : ''}
       ${s.orte.some(([id]) => RF.orte[id]) ? ladeknopf(s) : ''}`;
   }
@@ -56,10 +60,11 @@
     const s = RF.staedte.find(s => s.id === o.stadt), p = o.praktisch;
     kopf(s.n, s.id);
     return `<div class="held">${bild(o.bild)}<div class="wort"><h1>${esc(o.n)}</h1>${sprich(o.hz, o.py)}<p>${esc(o.k)}</p></div></div>
-      <section class="block"><div><button class="knopf" data-spiel="${(o.stationen.find(x => !gehoert.has(x.id)) || o.stationen[0]).id}">${I.play}${o.stationen.some(x => gehoert.has(x.id)) ? 'Rundgang fortsetzen' : 'Rundgang starten'}</button>
+      <section class="block"><div><button class="knopf" data-spiel="${(o.stationen.find(x => !x.allein && !gehoert.has(x.id)) || o.stationen[0]).id}">${I.play}${o.stationen.some(x => gehoert.has(x.id)) ? 'Rundgang fortsetzen' : 'Rundgang starten'}</button>
         <p class="hinweis">${o.stationen.length} Stationen, ${summe(o.stationen)} Minuten zum Hören. Plan vor Ort ${esc(o.dauer)} ein.</p></div></section>
       ${RF.plaene[o.id] ? `<section class="block"><h2>Lageplan</h2><svg class="plan" viewBox="0 0 100 104" role="group" aria-label="Lageplan mit Stationen">${RF.plaene[o.id]}${o.stationen.map((x, i) => `<a href="#${x.id}" class="${gehoert.has(x.id) ? 'gehoert' : ''}" aria-label="Station ${i + 1}: ${esc(x.n)}"><circle class="griff" cx="${x.x}" cy="${x.y}" r="5"/><circle class="punkt" cx="${x.x}" cy="${x.y}" r="2.900"/><text x="${x.x}" y="${x.y + 1.200}">${i + 1}</text></a>`).join('')}</svg></section>` : ''}
       <section class="block"><div><h2>Stationen</h2><ul class="liste">${o.stationen.map(zeile).join('')}</ul></div></section>
+      ${RF.fahrerKnoepfe(o) ? `<section class="block"><div><h2>Mit dem Taxi hin</h2>${RF.fahrerKnoepfe(o)}</div></section>` : ''}
       <section class="block"><div><h2>Praktisch</h2>${dl(p.z)}<p class="hinweis">Stand: ${p.stand}. Quelle: ${p.quelle[1] ? `<a href="${p.quelle[1]}">${esc(p.quelle[0])}</a>` : esc(p.quelle[0])}</p></div></section>`;
   }
 
@@ -69,23 +74,26 @@
     const bilder = s.bild.filter(b => RF.bilder[b]);
     return `${bilder.length ? `<div class="galerie"><div>${bilder.map(b => `<figure class="${RF.bilder[b].h > RF.bilder[b].w ? 'hoch' : ''}">${bild(b)}<figcaption>${esc(RF.bilder[b].t)}</figcaption></figure>`).join('')}</div></div>` : ''}
       <div class="stationskopf"><h1>${esc(s.n)}</h1><div>${sprich(s.hz, s.py)}</div><p class="wo">${esc(s.wo)}</p>
-        ${RF.ton[s.id] ? `<button class="knopf" data-spiel="${s.id}" id="hoeren"></button>` : ''}</div>
+        ${RF.ton[s.id] ? `<button class="knopf" data-spiel="${s.id}" id="hoeren"></button>` : ''}${s.allein ? '<p class="hinweis">Diese Station startet nie von selbst, nur wenn du sie antippst.</p>' : ''}</div>
+      ${RF.streifen(s, esc)}
       <article class="block lesetext"><div>${s.t.map((t, i) => `<p data-i="${i}">${reich(t)}</p>`).join('')}</div></article>
       <section class="schau"><div><h2>Schau genau hin</h2><p>${esc(s.schau)}</p></div></section>
       <section class="block">${dl(s.f, 'fakten')}</section>
-      ${s.zeit.length ? `<section class="block"><div><h2>In der Zeitleiste</h2><div class="zeitlinks">${s.zeit.map(([a, t]) => `<a href="../index.html#${a}">${esc(t)}<span aria-hidden="true">→</span></a>`).join('')}</div></div></section>` : ''}
+      ${s.zeit.length ? `<section class="block"><div><h2>In der Geschichte</h2><div class="zeitlinks">${s.zeit.map(([a, t]) => `<a href="../index.html#${a}">${esc(t)}<span aria-hidden="true">→</span></a>`).join('')}</div></div></section>` : ''}
       <nav class="block" aria-label="Stationen"><div class="weiter">${vor ? `<a href="#${vor.id}"><small>Zurück</small>${esc(vor.n)}</a>` : ''}${nach ? `<a href="#${nach.id}"><small>Weiter</small>${esc(nach.n)}</a>` : ''}</div></nav>`;
   }
 
-  let ansicht = null;
+  let ansicht = null, zuletzt = merk.lies('letzte', {});
   function zeig() {
-    const id = decodeURIComponent(location.hash.slice(1)), st = stationen[id], o = RF.orte[id], c = RF.staedte.find(s => s.id === id);
-    const farbe = (st?.stadt || c || RF.staedte.find(s => s.id === o?.stadt))?.farbe || '#9b2a1c';
+    const id = decodeURIComponent(location.hash.slice(1)), se = RF.seite(id), st = stationen[id], o = RF.orte[id], c = RF.staedte.find(s => s.id === id);
+    const farbe = (st?.stadt || se?.stadt || c || RF.staedte.find(s => s.id === o?.stadt))?.farbe || '#9b2a1c';
     document.documentElement.style.setProperty('--stadt', farbe);
     document.querySelector('meta[name=theme-color]').content = farbe;
-    $('inhalt').innerHTML = st ? station(st) : o ? ort(o) : c ? stadt(c) : start();
-    document.title = (st || o || c)?.n ? `${(st || o || c).n} – China-Reiseführer` : 'China-Reiseführer';
-    ansicht = st ? id : null; scrollTo(0, 0); knoepfe(); markiere();
+    if (se) kopf(...se.hoch);
+    $('inhalt').innerHTML = se ? se.html() : st ? station(st) : o ? ort(o) : c ? stadt(c) : start();
+    document.title = (se || st || o || c)?.n ? `${(se || st || o || c).n} – China-Reiseführer` : 'China-Reiseführer';
+    ansicht = st ? id : null; scrollTo(0, zuletzt.id === id && zuletzt.y || 0); knoepfe(); markiere();
+    zuletzt = {}; merk.setz('letzte', { id: se || st || o || c ? id : '', z: Date.now() }); merk.setz('zurueck', null);
     if (c) offlineStand(c);
   }
 
@@ -96,7 +104,7 @@
   function spiele(id, ab = 0) {
     const s = stationen[id]; if (!RF.ton[id]) return;
     if (laeuft !== id) {
-      laeuft = id; absatz = -1; ton.src = `audio/${id}.mp3`;
+      laeuft = id; absatz = -1; ton.src = tonDatei(id);
       $('spieler').hidden = false; document.body.classList.add('ton');
       $('sp-titel').textContent = s.n; $('sp-titel').href = '#' + id; $('sp-pos').value = 0;
       if ('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title: s.n, artist: s.ort?.n || s.stadt.n, album: 'China-Reiseführer', artwork: [{ src: new URL(`bilder/${s.bild[0] || s.ort.bild}.webp`, location.href).href, type: 'image/webp' }] });
@@ -122,13 +130,15 @@
     if (markiere() && laeuft === ansicht && !ton.paused) { const p = document.querySelector('.lesetext p.jetzt'); if (p) { const r = p.getBoundingClientRect(); if (r.bottom > innerHeight - 165 || r.top < 60) p.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); } }
   });
   ton.addEventListener('play', knoepfe); ton.addEventListener('pause', knoepfe);
+  /* Stationen mit allein: 1 startet nur, wer sie selbst antippt */
+  const daneben = (s, d) => { let i = s.nr - 1 + d; while (s.liste[i]?.allein) i += d; return s.liste[i]; };
   ton.addEventListener('ended', () => {
     gehoert.add(laeuft); merk.setz('gehoert', [...gehoert]);
-    const s = stationen[laeuft], n = s.liste[s.nr], hier = ansicht === laeuft;
+    const s = stationen[laeuft], n = daneben(s, 1), hier = ansicht === laeuft;
     if (n && RF.ton[n.id]) { spiele(n.id); if (hier) location.hash = n.id; } else knoepfe();
   });
   const springe = d => { if (laeuft) ton.currentTime = Math.max(0, Math.min(RF.ton[laeuft].d, ton.currentTime + d)); };
-  const nachbar = d => { const s = stationen[laeuft], n = s?.liste[s.nr - 1 + d]; if (n) { const hier = ansicht === laeuft; spiele(n.id); if (hier) location.hash = n.id; } };
+  const nachbar = d => { const s = stationen[laeuft], n = s && daneben(s, d); if (n) { const hier = ansicht === laeuft; spiele(n.id); if (hier) location.hash = n.id; } };
   if ('mediaSession' in navigator) for (const [a, f] of [['play', () => ton.play()], ['pause', () => ton.pause()], ['seekbackward', () => springe(-15)], ['seekforward', () => springe(15)], ['previoustrack', () => nachbar(-1)], ['nexttrack', () => nachbar(1)]]) try { navigator.mediaSession.setActionHandler(a, f); } catch {}
   $('sp-play').onclick = () => ton.paused ? spiele(laeuft) : ton.pause();
   $('sp-zurueck').onclick = () => springe(-15); $('sp-vor').onclick = () => springe(15);
@@ -144,6 +154,7 @@
     const v = speechSynthesis.getVoices().find(v => /^zh[-_]CN/i.test(v.lang)); if (v) u.voice = v; speechSynthesis.speak(u);
   }
   document.addEventListener('click', e => {
+    const w = e.target.closest('.zeitlinks a, .epochen a'); if (w && stationen[ansicht]) { const z = Date.now(); merk.setz('letzte', { id: ansicht, z, y: scrollY }); merk.setz('zurueck', { id: ansicht, n: stationen[ansicht].n, z }); }
     const n = e.target.closest('[data-sprich]'); if (n) return sage(n.dataset.sprich);
     const k = e.target.closest('[data-spiel]'); if (k) { const id = k.dataset.spiel; if (laeuft === id && !ton.paused) ton.pause(); else { spiele(id); if (ansicht !== id) location.hash = id; } return; }
     const l = e.target.closest('#laden'); if (l) return laden(RF.staedte.find(s => s.id === l.dataset.stadt));
@@ -153,7 +164,7 @@
   /* ---- Offline: eine Stadt mit Bildern und Ton speichern ---- */
   const dateien = s => {
     const l = Object.values(stationen).filter(x => x.stadt === s), b = new Set([s.bild, ...s.orte.map(([id]) => RF.orte[id]?.bild), ...l.flatMap(x => x.bild)].filter(Boolean));
-    return [...[...b].map(x => `bilder/${x}.webp`), ...l.filter(x => RF.ton[x.id]).map(x => `audio/${x.id}.mp3`)];
+    return [...[...b].map(x => `bilder/${x}.webp`), ...l.filter(x => RF.ton[x.id]).map(x => tonDatei(x.id))];
   };
   const mb = s => Math.round(Object.values(stationen).filter(x => x.stadt === s).reduce((a, x) => a + (RF.ton[x.id]?.b || 0), 0) / 1e6 + 3);
   async function offlineStand(s) {
@@ -167,6 +178,8 @@
     let n = 0;
     try {
       for (const x of f) { if (!await c.match(x)) { const r = await fetch(x); if (r.status !== 200) throw new Error(x); await c.put(x, r); } n++; if ($('ladestand')) $('ladestand').innerHTML = `${n} von ${f.length} Dateien<progress max="${f.length}" value="${n}"></progress>`; }
+      const neu = new Set(f.map(x => new URL(x, location.href).href));                      // überholte Fassungen wegräumen
+      for (const q of await c.keys()) { const u = new URL(q.url), alt = f.some(x => new URL(x, location.href).pathname === u.pathname); if (alt && !neu.has(u.href)) await c.delete(q); }
       offlineStand(s);
     } catch { if ($('ladestand')) $('ladestand').textContent = `Nach ${n} von ${f.length} Dateien abgebrochen. Prüf die Verbindung und tipp noch einmal, es geht an derselben Stelle weiter.`; }
     k.disabled = false;

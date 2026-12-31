@@ -190,7 +190,7 @@
     [220, 280, 'Drei Reiche', 'Wei schluckt Shu, dann übernehmen die Jin Wei und schließlich Wu.'],
     [280, 316, 'Kurze Einheit', 'Die Jin halten China nur eine Generation zusammen.'],
     [316, 386, 'Steppe im Norden, Hof im Süden', 'Fu Jian eint um 376 den Norden und scheitert 383 am Fei-Fluss.'],
-    [386, 535, 'Die Nördlichen Wei', 'Ein Steppenvolk eint den Norden und wird chinesisch.'],
+    [386, 535, 'Die Nördlichen Wei', 'Ein Steppenvolk eint den Norden und verbindet beide Welten.'],
     [535, 589, 'Ost, West und Süd', 'Der ärmere Westen besiegt den reichen Osten. Damit ist der Weg zur Einheit frei.'],
     [589, 618, 'Sui: wieder ein Reich', 'Der Kaiserkanal bindet den Süden an den Norden.'],
     [618, 755, 'Tang auf dem Höhepunkt', 'Um 669 reicht der Einfluss bis Zentralasien und Korea. Vieles davon ist lockere Oberhoheit, keine Verwaltung.'],

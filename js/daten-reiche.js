@@ -16,7 +16,7 @@ CH.epochen = [
     t: 'Der Zhou-König regiert nur noch dem Namen nach. Hunderte Kleinstaaten bekämpfen sich, bis sieben übrig sind. Gerade in diesem Chaos fragen Denker wie Konfuzius und Laozi, wie Ordnung möglich ist. Am Ende schluckt das straff organisierte Qin alle anderen.' },
   { id: 'han', n: 'Das erste Kaiserreich', y0: -221, y1: 220, w: 1.1, farbe: '#8c2a21', stoff: 'Rot wie Han-Lackware', bild: 'terrakotta',
     k: 'Qin und Han: China wird eins',
-    t: 'Qin eint China mit Gewalt und zerbricht nach 15 Jahren. Die Han übernehmen den Bauplan, mildern ihn mit Konfuzius ab und regieren vier Jahrhunderte. Seitdem nennt sich die Mehrheit der Chinesen „Han“.' },
+    t: 'Qin eint China mit Gewalt und zerbricht nach 15 Jahren. Die Han übernehmen den Bauplan, mildern ihn mit Konfuzius ab und regieren vier Jahrhunderte. Nach ihnen nennt sich heute die Mehrheit der Chinesen „Han“.' },
   { id: 'teilung', n: 'Zeit der Teilung', y0: 220, y1: 589, w: 1, farbe: '#66707a', stoff: 'Grau wie die Steinbuddhas von Yungang', bild: 'yungang',
     k: 'Drei Reiche, Jin, Nord und Süd',
     t: 'Dreieinhalb Jahrhunderte lang gibt es kaum ein geeintes China. Steppenvölker herrschen im Norden, chinesische Adelsfamilien fliehen in den Süden. Der Buddhismus wird zur Massenreligion, und der Süden wird erstmals wirtschaftlich wichtig.' },
@@ -74,7 +74,7 @@ CH.epochen = [
     'Die sagenhafte erste Dynastie, nicht gesichert.',
     'Spätere Texte nennen die Xia als erste Dynastie, gegründet von Yu, dem Bezwinger der Flut. Zeitgenössische Schriftquellen fehlen. Viele chinesische Archäologen setzen sie mit der Kultur von Erlitou gleich, viele westliche Forscher sind vorsichtiger.',
     'Der Überlieferung nach war der letzte König Jie ein Tyrann und wurde von den Shang gestürzt.',
-    'Die Vorstellung, dass Herrschaft in Dynastien verläuft: ein guter Gründer, ein schlechter Letzter.', { ca: 1, unsicher: 1, w: 'Xia-Dynastie' });
+    'Die Vorstellung, dass Herrschaft in Dynastien verläuft: ein guter Gründer, ein schlechter Letzter.', { ca: 1, unsicher: 1, w: 'Xia-Dynastie', sicht: ['Zwei Jahrtausende lang galt die Xia in China als gesicherte erste Dynastie. In den 1920er Jahren zweifelten chinesische Gelehrte selbst daran.', 'Der große Palastort Erlitou ist echt und passt in die Zeit. Aber kein Schriftstück nennt dort den Namen Xia. Das Anfangsjahr 2070 v. Chr. legte ein staatliches Projekt im Jahr 2000 fest; die Frage bleibt offen.'] });
   R('shang', 'bronze', 'Shang', '商', 'Shāng', [[-1600, -1046, 0, .7]], 'zuletzt Yin (Anyang)',
     'Orakelknochen, Bronze und die erste Schrift.',
     'Die Könige der Shang befragen ihre Ahnen über Ernte, Krieg und Zahnschmerzen und lassen die Fragen in Knochen ritzen. So beginnt die belegte Geschichte Chinas. Bronzegefäße dienen dem Opfer, Menschenopfer sind verbreitet.',
@@ -116,7 +116,7 @@ CH.epochen = [
     'Das Kaisertum, die einheitliche Schrift und die Idee, dass China zusammengehört. Vielleicht auch das Wort „China“ selbst.', { w: 'Qin-Dynastie' });
   R('whan', 'han', 'Westliche Han', '西汉', 'Xī Hàn', [[-206, 9, 0, .74]], 'Chang’an (Xi’an)',
     'Ein Bauernsohn gründet das Vorbild aller Dynastien.',
-    'Gründer Liu Bang lockert die Gesetze der Qin, behält aber ihre Verwaltung. Kaiser Wu dehnt das Reich bis Zentralasien, Korea und Vietnam aus und macht Konfuzius’ Lehre zur Staatslehre.',
+    'Gründer Liu Bang lockert die Gesetze der Qin, behält aber ihre Verwaltung. Kaiser Wu dehnt das Reich bis Zentralasien, Korea und Vietnam aus und fördert die Lehre des Konfuzius.',
     'Kinderkaiser und die Familien der Kaiserinnen rissen die Macht an sich. Im Jahr 9 setzte sich der Regent Wang Mang selbst auf den Thron.',
     'Die Seidenstraße, konfuzianische Beamte und der Name „Han“ für Volk, Sprache und Schrift.', { w: 'Westliche Han-Dynastie' });
   R('xiongnu', 'han', 'Xiongnu', '匈奴', 'Xiōngnú', [[-209, 93, .76, 1]], 'Steppe der Mongolei',
@@ -167,8 +167,8 @@ CH.epochen = [
     'Generäle waren stärker als Kaiser. 420 setzte der General Liu Yu den letzten Jin ab.',
     'Wang Xizhis Kalligrafie und der Süden als Hüter chinesischer Kultur.', { w: 'Östliche Jin-Dynastie' });
   R('nwei', 'teilung', 'Nördliche Wei', '北魏', 'Běi Wèi', [[386, 439, .24, .5], [439, 535, 0, .5]], 'Pingcheng (Datong), dann Luoyang',
-    'Ein Steppenvolk wird chinesisch und meißelt Buddhas.',
-    'Die Tuoba, ein Zweig der Xianbei, einen den Norden. Kaiser Xiaowen verlegt den Hof nach Luoyang und verordnet chinesische Kleidung, Sprache und Namen.',
+    'Ein Steppenvolk herrscht über Bauern und meißelt Buddhas.',
+    'Die Tuoba, ein Zweig der Xianbei, einen den Norden. Kaiser Xiaowen verlegt den Hof nach Luoyang und verordnet chinesische Kleidung, Sprache und Namen. Die Tuoba übernehmen vieles, bringen aber auch Eigenes mit.',
     'Die Garnisonen im Norden fühlten sich verraten und rebellierten ab 523. 535 zerfiel das Reich in Ost und West.',
     'Die Grotten von Yungang und Longmen sowie eine Landverteilung, die Sui und Tang übernehmen.', { w: 'Nördliche Wei-Dynastie' });
   R('nordspaet', 'teilung', 'Nördliche Qi und Zhou', '北齐北周', 'Běi Qí, Běi Zhōu', [[535, 581, 0, .5]], 'Ye und Chang’an',
@@ -227,7 +227,7 @@ CH.epochen = [
     'Königsgräber bei Yinchuan und Tausende Texte aus der Wüstenstadt Khara-Khoto.', { w: 'Westliche Xia-Dynastie' });
   R('jin', 'song', 'Jin', '金', 'Jīn', [[1115, 1125, .15, .3], [1125, 1206, 0, .3], [1206, 1234, .14, .3]], 'Zhongdu (Peking)',
     'Die Jurchen herrschen über Nordchina.',
-    'Waldjäger aus der Mandschurei erobern in zwölf Jahren die Liao und die halbe Song-Welt. Danach regieren sie immer chinesischer.',
+    'Waldjäger aus der Mandschurei erobern in zwölf Jahren die Liao und die halbe Song-Welt. Danach übernehmen sie viel von der Verwaltung der Song und Liao, behalten aber eigene Schrift und eigene Heeresordnung.',
     'Zwischen Song im Süden und Mongolen im Norden eingeklemmt. Die Song verbündeten sich mit den Mongolen, 1234 fiel die letzte Festung.',
     'Peking als Kaiserhauptstadt. Ihre Nachfahren, die Mandschu, kommen 400 Jahre später wieder.', { w: 'Jin-Dynastie (1125–1234)' });
   R('ssong', 'song', 'Südliche Song', '南宋', 'Nán Sòng', [[1127, 1279, .5, 1]], 'Lin’an (Hangzhou)',

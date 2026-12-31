@@ -45,18 +45,19 @@
       <button type="button" class="z2z" data-z2="er:${e.id}" aria-expanded="${auf}"><span class="j">${e.ca ? '<small>um</small> ' : ''}${kurzJahr(e.y)}</span><i class="pt">${n || ''}</i><span class="tx"><b>${esc(e.n)}</b><span>${esc(e.k)}</span></span>${b && e.p === 1 ? `<i class="z2bi" style="background-image:url(${b.f})"></i>` : ''}</button>
       <div class="z2mehr">${auf ? mehr(e) : ''}</div></li>`;
   }
+  const gehoert = (x, e) => (x.y >= e.y0 && x.y < e.y1) || x.auch === e.id;      // auch: Kublai wird Kaiser, bevor die Song ganz gefallen sind
   function ereignisListe(e) {
-    const drin = (y) => y >= e.y0 && y < e.y1, z = [];
-    for (const x of CH.ereignisse) if (drin(x.y) && zeigt(x)) z.push([x.y, 2, eintrag(x)]);
+    const drin = (y) => y >= e.y0 && y < e.y1, z = [], frueher = CH.ereignisse.some((x) => x.auch === e.id);
+    for (const x of CH.ereignisse) if (gehoert(x, e) && zeigt(x)) z.push([x.y, 2, eintrag(x)]);
     for (const r of CH.reiche) {
       const haupt = CH.hauptreiche.has(r.id) || ['xia', 'chunqiu', 'xin'].includes(r.id); if (!haupt) continue;
-      if (r.ep === e.id) z.push([Math.max(r.y0, e.y0), 1, `<li class="z2re" data-y="${r.y0}" style="--f:${r.farbe}"><button type="button" data-t="re:${r.id}"><i></i><b>${esc(r.n)}</b><small>${CH.spanne(r.y0, r.y1, r.ca)}</small></button></li>`]);
+      if (r.ep === e.id) z.push([frueher ? r.y0 : Math.max(r.y0, e.y0), 1, `<li class="z2re" data-y="${r.y0}" style="--f:${r.farbe}"><button type="button" data-t="re:${r.id}"><i></i><b>${esc(r.n)}</b><small>${CH.spanne(r.y0, r.y1, r.ca)}</small></button></li>`]);
       if (!r.offen && r.y1 > e.y0 && r.y1 <= e.y1) z.push([r.y1, 0, `<li class="z2we" id="z2w-${r.id}" data-y="${r.y1}"><button type="button" data-t="we:${r.id}">Warum ging ${esc(r.n)} zu Ende?</button></li>`]);
     }
     if (europa) for (const [y, t] of CH.europa) if (drin(y)) z.push([y, 3, `<li class="z2eu" data-y="${y}"><span class="j">${kurzJahr(y)}</span><span>Europa: ${esc(t)}</span></li>`]);
     return z.sort((a, b) => a[0] - b[0] || a[1] - b[1]).map((x) => x[2]).join('');
   }
-  const anzahl = (e, a) => CH.ereignisse.filter((x) => x.y >= e.y0 && x.y < e.y1 && filter.has(x.c) && (a || x.p < 3)).length;
+  const anzahl = (e, a) => CH.ereignisse.filter((x) => gehoert(x, e) && filter.has(x.c) && (a || x.p < 3)).length;
   function fuelle() {
     if (!epoche) return; const e = CH.EP[epoche], b = CH.bilder[e.bild]; breite = box.clientWidth;
     innen(e.id).innerHTML = `${b ? `<img class="z2gross" src="${b.f}" alt="${esc(b.t)}">` : ''}<p class="z2t">${esc(e.t)}</p>
@@ -82,9 +83,9 @@
   function zeige(id, sofort) { const el = $('z2e-' + id); if (el) rolle(lage(el) - 74, sofort); }
   const epVon = (y) => CH.epocheVon(y).id;
   function geheZu(id, klappen, sofort) {
-    const e = CH.E[id]; if (e.p === 3 && !alles) extra.add(id);
+    const e = CH.E[id], ep = e.auch && epoche !== epVon(e.y) ? e.auch : epVon(e.y); if (e.p === 3 && !alles) extra.add(id);
     if (klappen) ereignis = id;
-    const neu = epoche !== epVon(e.y); oeffne(epVon(e.y), false); if (!neu) liste();
+    const neu = epoche !== ep; oeffne(ep, false); if (!neu) liste();
     zeige(id, sofort || neu); kopf();
   }
   box.addEventListener('click', (ev) => {

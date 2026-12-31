@@ -3,9 +3,9 @@ RF.ort({
   id: 'yungang', stadt: 'datong', n: 'Yungang-Grotten', hz: '云冈石窟', py: 'Yúngāng Shíkū', bild: 'yu-buddha20',
   k: 'Ein Kilometer Fels, über fünfzigtausend Figuren. Ein Steppenvolk schlug seinen neuen Glauben in den Berg.',
   dauer: '3–4 Stunden',
-  praktisch: { stand: '30. Dezember 2026', quelle: ['China News und Reiseportale', 'https://www.chinanews.com.cn/sh/2025/02-17/10369878.shtml'], z: [
+  praktisch: { stand: '30. Dezember 2026', quelle: ['Xinhua, November 2026, und Reiseportale', 'https://www.news.cn/20261101/768be9738eac442d8138599c39cd7d16/c.html'], z: [
     ['Geöffnet im März', 'Im Winterhalbjahr etwa 8:30 Uhr bis zum späten Nachmittag, letzter Einlass gegen 16:30 Uhr.'],
-    ['Eintritt', '120 Yuan.'],
+    ['Eintritt', '100 Yuan bis 31. März, danach 120 Yuan.'],
     ['Buchen', 'Vorher online, bis zu sieben Tage im Voraus. Karten für denselben Tag gibt es online nicht mehr.'],
     ['Weg', 'Etwa 16 Kilometer westlich der Stadt, am einfachsten mit dem Taxi.'],
     ['Mitnehmen', 'Eine warme Jacke und eine kleine Taschenlampe. Leuchte damit aber nicht direkt auf bemalte Flächen.'],
@@ -66,12 +66,12 @@ RF.ort({
   k: 'Ein Kloster klebt an der Felswand, seit fünfzehnhundert Jahren. Drin sitzen drei Religionen friedlich beisammen.',
   dauer: '2 Stunden, dazu gut 1 Stunde Fahrt',
   praktisch: { stand: '30. Dezember 2026', quelle: ['Bekanntmachung zur Buchung, September 2026', 'https://www.sxwbs.com/detail/b893b46fce97445a95e40b569f0775e4?t=MjAyNi0wOS0yNA%3D%3D&contentType=1'], z: [
-    ['Wichtig', 'Nur 2.475 Menschen am Tag dürfen hinauf. Davon werden 2.000 Karten online vergeben, 475 vor Ort. Die Zahl soll jedes Jahr sinken.'],
-    ['Buchen', 'Im WeChat-Miniprogramm „北岳云游“, bis zu sieben Tage vorher, täglich 7:20–21:00 Uhr. Bitte euer Hotel in Datong um Hilfe.'],
-    ['Vor Ort', 'Die Tageskarten gibt es eine halbe Stunde vor Öffnung und noch einmal um 12 Uhr, solange der Vorrat reicht.'],
+    ['Wichtig', 'Hinauf dürfen nur 2.475 Menschen am Tag. Für Besucher aus dem Ausland, Hongkong, Macau und Taiwan sind davon zusammen nur 100 Karten reserviert.'],
+    ['Buchen', 'Nur über Trip.com, sobald der Verkauf sieben Tage vorher beginnt. An der Kasse bekommst du als Ausländer keine Karte zum Hinaufsteigen.'],
+    ['Kann zu sein', 'Im Frühjahr taut der Fels, dann droht Steinschlag. 2026 war das Kloster vom 25. März bis 2. April und vom 7. bis 30. April geschlossen. Auch bei starkem Wind macht es kurzfristig zu. Frag am Vortag dein Hotel.'],
     ['Eintritt', 'Gelände etwa 15 Yuan, das Betreten des Klosters etwa 100 Yuan extra.'],
     ['Weg', 'Rund 65 Kilometer südöstlich von Datong. Mit Fahrer lässt sich die Holzpagode von Yingxian am selben Tag verbinden.'],
-    ['Ohne Karte', 'Auch von unten ist der Anblick großartig. Die Fahrt lohnt sich trotzdem.'],
+    ['Ohne Karte', 'Ist das Gelände offen, ist der Anblick auch von unten großartig. Ist es ganz geschlossen, nimm als Ersatz die Holzpagode von Yingxian und den Shanhua-Tempel in Datong.'],
     ['Höhenangst', 'Die Stege sind schmal, die Geländer reichen kaum bis zur Hüfte, und umkehren kannst du unterwegs nicht.'] ] },
   stationen: [
     { id: 'hk-unten', n: 'Wie hält das?', hz: '悬空寺', py: 'Xuánkōngsì', bild: ['hk-gesamt'], wo: 'Unten am Fluss, mit Blick auf die Wand.',
@@ -119,6 +119,14 @@ RF.ort({
         'Ist das nun Denkmalschutz oder Kulisse? Darüber streiten auch Chinesen. In China gilt ein Bauwerk oft als echt, wenn der Ort und die Form stimmen, nicht unbedingt das Material. Der Lehmkern steckt jedenfalls noch drin.' ],
       schau: 'Such eine Stelle, an der du den alten Lehmkern oder einen unfertigen Abschnitt erkennst.',
       f: [['Erste Mauer', '1372'], ['Neubau', 'ab 2008'], ['Umfang', 'gut 7 Kilometer']], zeit: [['ereignis-minggr', 'Die Ming vertreiben die Mongolen'], ['ereignis-reform', 'Reform und Wirtschaftswunder']] },
+    { id: 'da-shanhua', n: 'Fünf Buddhas und ein Gefangener', hz: '善化寺', py: 'Shànhuàsì', bild: ['da-shanhua', 'da-guizimu', 'da-pavillon'], wo: 'Im Shanhua-Tempel, gleich westlich vom Südtor. Geh bis in die hinterste Halle.',
+      t: [
+        'Nur ein paar Schritte vom Südtor, und plötzlich ist es still. Der {Shanhua-Tempel|善化寺|Shànhuàsì} ist kein Nachbau. Die große Halle ganz hinten stammt aus dem 11. Jahrhundert, von den Kitan. Das Tor und die Halle davor bauten im 12. Jahrhundert die Jurchen. So viel echtes altes Holz an einem Ort findest du in China selten.',
+        'In der hinteren Halle sitzen fünf Buddhas nebeneinander, vier für die Himmelsrichtungen und einer für die Mitte. An den Seiten stehen vierundzwanzig Wächter, und jeder hat ein eigenes Gesicht: ein strenger Beamter, eine vornehme Dame, einer mit gefletschten Zähnen. Viele waren einmal indische Götter. Hier tragen sie chinesische Kleider.',
+        'Eine von ihnen heißt {Guizimu|鬼子母|Guǐzǐmǔ}. In der Legende raubte sie Kinder, bis Buddha ihr eigenes jüngstes versteckte. Da begriff sie, was sie anderen angetan hatte, und wurde zur Beschützerin der Kinder.',
+        'Im Tempel steht auch ein Stein mit einer wahren Geschichte. Den Text schrieb {Zhu Bian|朱弁|Zhū Biàn}, ein Gesandter der Song. Er kam nach dem Fall von Kaifeng, um mit den Jurchen zu verhandeln, und sie ließen ihn nicht mehr gehen. Rund fünfzehn Jahre hielten sie ihn fest, viele davon wohnte er hier im Tempel. In ihre Dienste treten wollte er nicht. Aber er schrieb auf, wie die Mönche ihre Hallen nach dem Krieg wieder aufbauten.' ],
+      schau: 'Vergleich die Gesichter der vierundzwanzig Wächter. Welcher macht dir Angst, und welchem würdest du vertrauen?',
+      f: [['Gegründet', '738'], ['Hinterste Halle', '11. Jahrhundert'], ['Wächter', '24']], zeit: [['ereignis-liaogr', 'Die Kitan gründen Liao'], ['ereignis-jingkang', 'Der Fall von Kaifeng']] },
     { id: 'da-huayan', n: 'Das Lächeln im Huayan-Tempel', hz: '华严寺', py: 'Huáyánsì', bild: ['da-huayan', 'da-bodhisattva'], wo: 'Im westlichen Teil der Altstadt. Geh in den unteren Tempel, zur Halle mit der Bibliothek.',
       t: [
         'Fast alle Tempel in China schauen nach Süden. Dieser schaut nach Osten, zur aufgehenden Sonne. Gebaut haben ihn die Kitan, ein Steppenvolk, das die Sonne verehrte. Sie herrschten als {Liao|辽|Liáo}-Dynastie über den Norden, und Datong war eine ihrer fünf Hauptstädte.',

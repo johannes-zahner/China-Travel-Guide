@@ -61,6 +61,7 @@ if __name__ == '__main__':
         teile.append(np.zeros(int(.6 * r), np.float32)); n += int(.6 * r)
         ziel = WURZEL / 'audio' / f'{k}.mp3'; mp3(np.concatenate(teile), r, ziel)
         neu[k] = {'d': round(n / r, 1), 'b': ziel.stat().st_size, 'm': marken, 'h': h}
-        datei.write_text('/* Erzeugt von werkzeug/ton.py: d: Dauer, b: Bytes, m: Beginn der Absätze, h: Prüfsumme. */\nRF.ton = ' + json.dumps(neu, ensure_ascii=False) + ';\n')
+        if k in alt: neu[k]['v'] = alt[k].get('v', 1) + 1  # neue Fassung: App hängt ?v=… an, damit niemand die alte aus dem Speicher hört
+        datei.write_text('/* Erzeugt von werkzeug/ton.py: d: Dauer, b: Bytes, m: Beginn der Absätze, h: Prüfsumme, v: Fassung. */\nRF.ton = ' + json.dumps(neu, ensure_ascii=False) + ';\n')
         print(k, neu[k]['d'], 's', flush=True)
     print('gesamt', round(sum(v['d'] for v in neu.values()) / 60, 1), 'Minuten')

@@ -147,9 +147,9 @@ RF.ort({
   praktisch: { stand: '30. Dezember 2026', quelle: ['Ctrip und Medienberichte, Zeiten nicht amtlich bestätigt', 'https://gs.ctrip.com/html5/you/sight/tianquan2056/48854.html'], z: [
     ['Geöffnet', 'Zuletzt ab 8:30 Uhr, letzter Einlass am späten Nachmittag. Die Angaben schwanken je nach Saison. Prüf sie kurz vorher.'],
     ['Eintritt', '72 Yuan.'],
-    ['Buchen', 'Vorher online mit Reisepass, über den offiziellen WeChat-Auftritt „三星堆博物馆“. An Wochenenden schnell ausverkauft.'],
+    ['Buchen', 'Online mit Reisepass, über den offiziellen WeChat-Auftritt „三星堆博物馆“. Neue Tage werden fünf Tage vorher um 20 Uhr chinesischer Zeit frei. An Wochenenden schnell ausverkauft, vor Ort gibt es keine Karten.'],
     ['Weg', 'Rund 40 Kilometer nördlich von Chengdu bei Guanghan. Mit dem Schnellzug bis Guanghan Bei und dann Taxi, oder gleich mit dem Taxi.'],
-    ['Tipp', 'Wer danach noch mehr sehen will: Im Jinsha-Museum in Chengdu geht die Geschichte weiter.'] ] },
+    ['Tipp', 'Das Jinsha-Museum in Chengdu, wo die Geschichte weitergeht, ist bis 30. April 2027 geschlossen. Ersatz ist das Chengdu-Museum am Tianfu-Platz: kostenlos, mit Anmeldung, montags zu.'] ] },
   stationen: [
     { id: 'sa-fund', n: 'Zwei Gruben in einer Ziegelei', hz: '三星堆', py: 'Sānxīngduī', bild: ['sa-grube', 'sa-goldmaske'], wo: 'Am Beginn der Ausstellung oder auf der Fahrt.',
       t: [

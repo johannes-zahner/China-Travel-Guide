@@ -30,17 +30,17 @@
     'Dsungarische Mongolen haben Lhasa besetzt und bedrohen Kangxis Westgrenze.',
     'Qing-Truppen vertreiben sie und setzen den 7. Dalai Lama ein. Später wachen zwei Gesandte in Lhasa.',
     'Die Verwaltung bleibt tibetisch. Wie weit die Oberhoheit reichte, ist der Kern des heutigen Streits.',
-    { w: 'Geschichte Tibets', peking: 'Peking sagt, Tibet gehöre seit der Yuan-Zeit zu China. Viele Historiker sprechen für Yuan und Qing eher von einer Beziehung zum Kaiserhaus als von einer chinesischen Provinz.', zu: { tibet51: 'Der Anspruch wird 1951 durchgesetzt' } });
+    { w: 'Geschichte Tibets', peking: 'Peking sagt, Tibet gehöre „seit alters her“ zu China, und verweist dabei auch auf die Yuan-Zeit. Viele Historiker sprechen für Yuan und Qing eher von einer Beziehung zum Kaiserhaus als von einer chinesischen Provinz.', zu: { tibet51: 'Der Anspruch wird 1951 durchgesetzt' } });
   E('riten', 1724, 0, 3, 'phi', 'Das Christentum wird verboten', '礼仪之争', 'lǐyí zhī zhēng', [39.9, 116.35],
     'Darf ein Christ seine Ahnen ehren? Rom sagt Nein.',
     'Jesuiten hatten den Ahnenkult als bürgerliche Sitte erlaubt. Andere Orden klagen in Rom.',
     'Der Papst verbietet die Riten, Kangxi reagiert verärgert, sein Sohn Yongzheng untersagt 1724 die Mission.',
     'Ein Jahrhundert des Austauschs endet. Erst 1939 nimmt Rom das Verbot zurück.', { w: 'Ritenstreit', zu: { macartney: 'Die Türen schließen sich' } });
   E('xinjiang1759', 1759, 0, 2, 'pol', 'Das „Neue Grenzland“', '新疆', 'Xīnjiāng', [43.8, 87.6],
-    'Qianlong vernichtet die Dsungaren und verdoppelt das Reich.',
+    'Qianlong vernichtet die Dsungaren und erobert den fernen Westen.',
     'Das letzte große Steppenreich steht den Qing seit Generationen im Weg.',
     'In den Feldzügen ab 1755 sterben die meisten Dsungaren durch Krieg, Pocken und gezielte Tötung. Danach erobern die Qing die Oasen der muslimischen Uiguren.',
-    'Zum ersten Mal seit 2000 Jahren geht von der Steppe keine Gefahr mehr aus. China erhält seine Westgrenze und einen Konflikt bis heute.', { w: 'Dsungarei', bild: 'qianlong', zu: { xinjiang2017: 'Der Konflikt dauert an' } });
+    'Zum ersten Mal seit 2000 Jahren geht von der Steppe keine Gefahr mehr aus. Mit der Mongolei, Tibet und Xinjiang ist das Reich der Qing gut doppelt so groß wie das der Ming. China erhält seine Westgrenze und einen Konflikt bis heute.', { w: 'Dsungarei', bild: 'qianlong', zu: { xinjiang2017: 'Der Konflikt dauert an' } });
   E('bevoelkerung', 1790, 0, 2, 'all', '300 Millionen Menschen', '人口增长', 'rénkǒu zēngzhǎng', [30.6, 114.3],
     'Die Bevölkerung verdoppelt sich in hundert Jahren.',
     'Lange Friedenszeit, niedrige Steuern, Mais und Süßkartoffeln.',
@@ -51,16 +51,16 @@
     'Cao Xueqin stammt aus einer Familie, die unter Kaiser Yongzheng alles verloren hat.',
     'Baoyu liebt die kränkliche Daiyu und muss eine andere heiraten. Rund 400 Figuren leben in einem Garten, dessen Ende man ahnt. Gedruckt wird das Buch erst nach dem Tod des Autors.',
     'Es gibt eine eigene Wissenschaft nur für dieses Buch. Selbst Mao will es fünfmal gelesen haben.', { w: 'Der Traum der Roten Kammer', bild: 'rotekammer' });
-  E('macartney', 1793, 0, 1, 'han', 'Ein Lord kniet nicht', '马戛尔尼使团', 'Mǎjiā’ěrní shǐtuán', [40.99, 117.94],
+  E('macartney', 1793, 0, 1, 'han', 'Ein Lord verweigert den Kotau', '马戛尔尼使团', 'Mǎjiá’ěrní shǐtuán', [40.99, 117.94],
     'Qianlong lehnt Britanniens Handelswünsche ab: „Wir haben alles.“',
     'Britannien kauft Unmengen Tee, darf aber nur in Kanton handeln und zahlt in Silber.',
-    'Lord Macartney bringt Uhren, Teleskope und Kanonen nach Chengde. Man streitet über den Kotau. Der Kaiser schreibt George III., China brauche keine fremden Waren.',
+    'Lord Macartney bringt Uhren, Teleskope und Kanonen nach Chengde. Den Kotau, den dreifachen Kniefall mit der Stirn am Boden, lehnt er ab; er beugt ein Knie wie vor seinem eigenen König. Der Kaiser schreibt George III., China brauche keine fremden Waren.',
     'Beide halten sich für den Mittelpunkt der Welt. Um das Silber zurückzuholen, verkauft Britannien immer mehr Opium.',
-    { w: 'Macartney-Mission', bild: 'macartney', zu: { opium1: 'Statt Uhren kommt Opium' } });
+    { w: 'Macartney-Mission', bild: 'macartney', sicht: ['Der Brief des Kaisers galt in Europa lange als Beweis: China sei hochmütig und blind für die Welt gewesen.', 'Der Hof sammelte europäische Uhren und kannte die Technik. Der Brief wehrte vor allem weitreichende Forderungen ab, etwa eine eigene Insel als Stützpunkt. In den Akten sorgt sich Qianlong um die Macht der Briten und lässt die Küste bewachen.'], zu: { opium1: 'Statt Uhren kommt Opium' } });
   E('opium1', 1839, 1842, 1, 'pol', 'Der Erste Opiumkrieg', '鸦片战争', 'Yāpiàn zhànzhēng', [23.1, 113.3],
     'Britannien erzwingt mit Kanonen das Recht auf Handel.',
     'Millionen Süchtige, Silber fließt ab. Kommissar Lin Zexu lässt in Humen über 1000 Tonnen Opium vernichten.',
-    'Die Dampfschiffe der Royal Navy sind der Flotte der Qing weit überlegen. Im Vertrag von Nanjing tritt China Hongkong ab, öffnet fünf Häfen und zahlt.',
+    'Große Segelschiffe der Royal Navy und Dampfer der Ostindien-Kompanie wie die „Nemesis“ sind der Flotte der Qing weit überlegen. Im Vertrag von Nanjing tritt China Hongkong ab, öffnet fünf Häfen und zahlt.',
     'Der erste „ungleiche Vertrag“. In China beginnt hier das „Jahrhundert der Demütigung“, das jedes Schulbuch kennt.',
     { w: 'Erster Opiumkrieg', bild: 'opiumkrieg', zu: { taiping: 'Der Süden gerät aus den Fugen', opium2: 'Der Westen will mehr', hongkong: 'Hongkong wird britisch' } });
   E('taiping', 1851, 1864, 1, 'pol', 'Der Taiping-Bürgerkrieg', '太平天国运动', 'Tàipíng Tiānguó yùndòng', [32.06, 118.8],
@@ -121,7 +121,7 @@
     'Der „Hundefleischgeneral“, der „Christliche General“ und Dutzende andere bekriegen sich, treiben Steuern Jahrzehnte im Voraus ein und wechseln Bündnisse.',
     'Sun Yat-sen folgert: Ohne eigene Armee keine Republik. Er holt Hilfe aus Moskau.', { w: 'Warlord-Ära', zu: { kpch: 'Moskau unterstützt beide Parteien', shanghai1927: 'Chiang zieht nach Norden' } });
   E('viermai', 1919, 0, 1, 'phi', 'Die Bewegung des 4. Mai', '五四运动', 'Wǔsì yùndòng', [39.9, 116.4],
-    'Studenten fordern „Frau Wissenschaft und Herrn Demokratie“, und der Funke springt über.',
+    'Studenten rufen nach „Herrn Wissenschaft und Herrn Demokratie“, und der Funke springt über.',
     'China hat im Ersten Weltkrieg auf der Seite der Sieger gestanden. In Versailles bekommt trotzdem Japan das deutsche Qingdao.',
     '3000 Studenten ziehen zum Tiananmen, Streiks folgen im ganzen Land. China unterschreibt den Vertrag nicht. Schriftsteller wie Lu Xun rechnen mit der Tradition ab.',
     'Man schreibt nun, wie man spricht. Aus Enttäuschung über den Westen wenden sich manche dem Marxismus zu.',
@@ -194,10 +194,10 @@
     'Rund 300 Millionen Bauern erhalten Boden. In „Klagesitzungen“ rechnen Dörfer mit Grundherren ab; etwa ein bis zwei Millionen werden getötet.',
     'Schon ab 1953 nimmt der Staat das Land schrittweise wieder, für Genossenschaften.', { w: 'Landreform', zu: { sprung: 'Aus Feldern werden Kommunen' } });
   E('korea50', 1950, 1953, 2, 'pol', 'China kämpft in Korea', '抗美援朝', 'Kàng Měi yuán Cháo', [40.12, 124.39],
-    '„Freiwillige“ treiben die USA zurück.',
-    'US-Truppen nähern sich der chinesischen Grenze am Yalu.',
-    'Hunderttausende überqueren nachts den Fluss. Der Krieg erstarrt am 38. Breitengrad. Unter den Toten ist Maos Sohn Anying.',
-    'China gilt wieder als Großmacht, ist aber zwanzig Jahre von den USA isoliert. Die US-Flotte schützt fortan Taiwan.', { w: 'Koreakrieg', zu: { nixon: 'Erst 1972 redet man wieder' } });
+    '„Freiwillige“ treiben die UN-Truppen zurück.',
+    'Am 25. Juni 1950 greift Nordkorea den Süden an, mit Zustimmung Stalins und Maos. Truppen unter UN-Mandat, geführt von den USA, schlagen den Angriff zurück und rücken bis nahe an die chinesische Grenze am Yalu vor.',
+    'Im Oktober überqueren Hunderttausende nachts den Fluss. Der Krieg erstarrt am 38. Breitengrad. Unter den Toten ist Maos Sohn Anying.',
+    'China gilt wieder als Großmacht, ist aber zwanzig Jahre von den USA isoliert. Die US-Flotte schützt fortan Taiwan.', { w: 'Koreakrieg', peking: 'In China heißt der Krieg „Widerstand gegen Amerika, Hilfe für Korea“. Schulbücher betonen Chinas Sieg über eine Übermacht; dass der Norden den Krieg begann, bleibt meist unerwähnt.', zu: { nixon: 'Erst 1972 redet man wieder' } });
   E('tibet51', 1951, 1959, 2, 'pol', 'Tibet kommt unter Pekings Kontrolle', '西藏', 'Xīzàng', [29.65, 91.12],
     'Einmarsch, Abkommen, Aufstand, Flucht des Dalai Lama.',
     'Seit 1912 war Tibet praktisch unabhängig, aber international nicht anerkannt.',
@@ -268,12 +268,12 @@
     'Das größte Kraftwerk der Welt zähmt den Jangtse.',
     'Fluten töteten im 20. Jahrhundert Hunderttausende, die Wirtschaft braucht Strom.',
     'Die Mauer ist 2,3 Kilometer lang. Über 1,2 Millionen Menschen werden umgesiedelt, Städte und Kulturstätten versinken.',
-    'Weniger Kohle, mehr Schifffahrt, aber Erdrutsche und das Ende für den Jangtse-Delfin.', { w: 'Drei-Schluchten-Talsperre' });
+    'Weniger Kohle, mehr Schifffahrt, aber auch Erdrutsche. Der Jangtse-Delfin gilt als ausgestorben: vor allem, weil er in Fischernetzen starb. Wie viel der Damm dazu beitrug, ist umstritten.', { w: 'Drei-Schluchten-Talsperre' });
   E('olympia', 2008, 0, 2, 'all', 'Olympia und Hochgeschwindigkeit', '北京奥运', 'Běijīng Àoyùn', [39.99, 116.39],
     'China zeigt sich der Welt.',
     'Ein Jahrhundert nach der Demütigung will das Land Anerkennung.',
-    'Die Eröffnung lässt Papier, Druck und Konfuzius auftreten. Zuvor erschütterten Unruhen in Tibet und das Erdbeben in Sichuan mit fast 90.000 Toten das Land. Im selben Jahr startet der Schnellzug Peking–Tianjin.',
-    'Heute hat China das mit Abstand längste Hochgeschwindigkeitsnetz der Welt. Du wirst es auf der Reise nutzen: Peking–Shanghai dauert rund viereinhalb Stunden.', { w: 'Olympische Sommerspiele 2008' });
+    'Die Eröffnung lässt Papier, Druck und Konfuzius auftreten. Zuvor erschütterten Unruhen in Tibet und das Erdbeben in Sichuan mit fast 90.000 Toten und Vermissten das Land. Im selben Jahr startet der Schnellzug Peking–Tianjin.',
+    'Heute hat China das mit Abstand längste Hochgeschwindigkeitsnetz der Welt. Du wirst es auf der Reise nutzen: Xi’an–Chengdu dauert mit den schnellen Zügen drei bis vier Stunden, mitten durchs Qinling-Gebirge.', { w: 'Olympische Sommerspiele 2008' });
   E('xi', 2012, 0, 1, 'pol', 'Xi Jinping übernimmt', '习近平', 'Xí Jìnpíng', [39.915, 116.38],
     'Der mächtigste Parteichef seit Mao.',
     'Korruption und Flügelkämpfe lassen die Führung um ihre Zukunft fürchten.',

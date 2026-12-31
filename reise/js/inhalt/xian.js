@@ -40,7 +40,7 @@ RF.ort({
     { id: 'tk-farbe', n: 'Vier Minuten Farbe', hz: '彩绘', py: 'cǎihuì', bild: ['tk-farbe', 'tk-farbe2'], wo: 'Vor einer Vitrine mit Farbresten, meist in Grube 2 oder in der Ausstellung.',
       t: [
         'Vergiss jetzt das Grau. Stell dir diese Männer bunt vor, mit rosafarbenen Gesichtern, schwarzem Haar, grünen Hosen, roten Bändern und violetten Kragen. Gar nicht feierlich, eher grell.',
-        'Zuerst bekam jede Figur eine Schicht aus Lack, dem Saft des Lackbaums. Darauf kam die Farbe: Zinnober für Rot, Malachit für Grün, zermahlene Knochen für Weiß. Das Violett ist besonders erstaunlich. In der Natur kommt dieser Farbstoff nicht vor. Handwerker stellten ihn künstlich her, mit großer Hitze.',
+        'Zuerst bekam jede Figur eine Schicht aus Lack, dem Saft des Lackbaums. Darauf kam die Farbe: Zinnober für Rot, Malachit für Grün, zermahlene Knochen für Weiß. Das Violett ist besonders erstaunlich. Handwerker stellten es künstlich her, mit großer Hitze. In der Natur gibt es diesen Stoff fast gar nicht. Erst vor wenigen Jahren fand man winzige Spuren davon in einem Mineral.',
         'Über zweitausend Jahre hielt die feuchte Erde alles fest. Dann kam die trockene Luft. Der Lack rollt sich innerhalb von Sekunden auf, und nach wenigen Minuten kann die Farbe abfallen. Bei den ersten Grabungen mussten die Forscher zusehen, wie sie verschwand.',
         'Später entwickelten Fachleute aus Xi’an gemeinsam mit Kollegen aus München ein Verfahren, um die Farbe zu festigen, noch während die Figur aus der Erde kommt. Seitdem gibt es einige Krieger, die ihre Farbe behalten haben.',
         'Auch deshalb wird hier so langsam gegraben. Was noch in der Erde liegt, ist dort am besten aufgehoben.' ],
@@ -187,7 +187,7 @@ RF.ort({
     ['Eintritt', 'Zuletzt etwa 54 Yuan. Prüf den Preis vor Ort.'],
     ['Fahrrad', 'Verleih oben an den großen Toren, gegen Gebühr und Pfand. Bei Regen und starkem Wind geschlossen.'],
     ['Beste Zeit', 'Zwei Stunden vor Sonnenuntergang starten. Dann gehen unterwegs die Laternen an.'],
-    ['Stelenwald', 'Das Museum Beilin liegt innen an der Mauer, beim Tor Wenchang östlich des Südtors.'] ] },
+    ['Verbinden', 'Der Stelenwald liegt innen an der Mauer, beim Tor Wenchang östlich des Südtors.'] ] },
   stationen: [
     { id: 'sx-tor', n: 'Das Südtor: eine Falle', hz: '永宁门', py: 'Yǒngníng Mén', bild: ['sx-tor'], wo: 'Im Hof zwischen den Torbauten des Südtors Yongning.',
       t: [
@@ -205,14 +205,6 @@ RF.ort({
         'Schau auch nach unten auf den grünen Streifen am Wassergraben. Dort gehört die Stadt morgens den Alten. Sie üben Taiji, spielen Karten und singen Qinqiang, die Oper der Gegend. Es klingt ein bisschen wie Schreien, und das ist Absicht. Man sagt, diese Lieder seien für Leute gemacht, die auf dem Feld gegen den Wind ansingen müssen.' ],
       schau: 'Such auf den Ziegeln eingeprägte Zeichen. Sie nennen Herkunft oder Hersteller.',
       f: [['Länge', '13,7 Kilometer'], ['Bastionen', '98']], zeit: [['ereignis-minggr', 'Vom Bettelmönch zum Kaiser'], ['epoche-ming', 'Die Ming']] },
-    { id: 'sx-stelen', n: 'Der Stelenwald: eine Bibliothek aus Stein', hz: '碑林', py: 'Bēilín', bild: ['sx-stelen', 'sx-nestorianer'], wo: 'Im Museum Beilin, nahe dem Tor Wenchang.',
-      t: [
-        'Bücher verbrennen, und Abschreiber machen Fehler. Also ließ der Tang-Hof 837 die wichtigsten Bücher in Stein schlagen: zwölf klassische Werke auf hundertvierzehn Platten, beidseitig, rund 650.000 Zeichen. Wer wissen wollte, was Konfuzius wirklich gesagt hatte, konnte hier nachsehen. Studenten legten feuchtes Papier auf die Steine, klopften es fest und nahmen einen Abdruck mit nach Hause. Das war fast schon Drucken.',
-        'In den Hallen stehen heute Tausende Steine. Für Chinesen ist das ein Ort der schönen Schrift. Die Handschriften berühmter Meister sind hier so genau eingeritzt, dass Schüler sie bis heute nachschreiben.',
-        'Eine Tafel solltest du unbedingt suchen. Sie stammt von 781 und trägt oben ein kleines Kreuz auf einer Lotusblüte. Darauf steht, dass 635 ein Mönch namens {Alopen|阿罗本|Āluóběn} aus dem Westen kam und eine leuchtende Lehre brachte. Gemeint ist das Christentum. Der Kaiser empfing ihn freundlich und erlaubte ihm ein Kloster. Neben den chinesischen Zeichen findest du syrische Buchstaben.',
-        'Als man die Tafel um 1625 wiederfand, hielten viele in Europa sie für eine Fälschung der Jesuiten. Heute zweifelt kaum noch jemand. Christen waren also schon in China, lange bevor es in Skandinavien welche gab.' ],
-      schau: 'Mit etwas Glück siehst du, wie jemand einen Abrieb macht: Papier auflegen, klopfen, schwarze Tusche tupfen.',
-      f: [['Steinerne Klassiker', '837, 114 Platten'], ['Christliche Stele', '781']], zeit: [['ereignis-nestorianer', 'Christen in Chang’an'], ['ereignis-buchdruck', 'Der Buchdruck'], ['ereignis-buddhverbot', 'Das Verbot der fremden Religionen']] },
   ],
 });
 RF.ort({
@@ -251,5 +243,81 @@ RF.ort({
         'Abends lohnt sich das Gegenteil von Ruhe. Südlich der Großen Pagode liegt Datang Buye Cheng, die Stadt ohne Nacht. Hunderttausend Lampen, Tänzerinnen, dazu junge Leute in Gewändern der Tang-Zeit. Das ist reine Kulisse. Aber wer sich gerade für fünfzig Yuan in eine Hofdame verwandelt hat, hat sichtlich Spaß daran.' ],
       schau: 'Such am oberen Ende der kleinen Pagode die Bruchkante, an der die Spitze fehlt.',
       f: [['Gebaut', 'um 707'], ['Höhe', '43 Meter'], ['Stockwerke', 'einst 15, heute 13']], zeit: [['ereignis-changan', 'Chang’an, die Weltstadt'], ['ereignis-faxian', 'Pilger nach Indien']] },
+  ],
+});
+
+RF.ort({
+  id: 'stelenwald', stadt: 'xian', n: 'Stelenwald', hz: '碑林', py: 'Bēilín', bild: 'sx-stelen',
+  k: 'Tausende beschriebene Steine. Eine Bibliothek, die nicht brennen kann.',
+  dauer: '2 Stunden',
+  praktisch: { stand: '31. Dezember 2026', quelle: ['Xinhua zum neuen Museum, Mai 2025', 'https://www.news.cn/culture/20250514/28c2964bb8f54322a1c37f8f9a80108b/c.html'], z: [
+    ['Geöffnet', 'Ab 9 Uhr, letzter Einlass 17 Uhr. Laut Presse ohne festen Schließtag.'],
+    ['Eintritt', '85 Yuan, das ganze Jahr gleich.'],
+    ['Buchen', 'Vorher online mit Reisepass, über den offiziellen WeChat-Auftritt des Museums. Meist reichen wenige Tage.'],
+    ['Weg', 'Innen an der Stadtmauer, beim Tor Wenchang. Vom Südtor sind es etwa zehn Minuten zu Fuß nach Osten.'],
+    ['Verbinden', 'Mit der Stadtmauer zusammen ein guter halber Tag.'] ] },
+  stationen: [
+    { id: 'sx-stelen', n: 'Der Stelenwald: eine Bibliothek aus Stein', hz: '碑林', py: 'Bēilín', bild: ['sx-stelen', 'sx-nestorianer'], wo: 'Im Museum Beilin, nahe dem Tor Wenchang.',
+      t: [
+        'Bücher verbrennen, und Abschreiber machen Fehler. Also ließ der Tang-Hof 837 die wichtigsten Bücher in Stein schlagen: zwölf klassische Werke auf hundertvierzehn Platten, beidseitig, rund 650.000 Zeichen. Wer wissen wollte, was Konfuzius wirklich gesagt hatte, konnte hier nachsehen. Studenten legten feuchtes Papier auf die Steine, klopften es fest und nahmen einen Abdruck mit nach Hause. Das war fast schon Drucken.',
+        'In den Hallen stehen heute Tausende Steine. Für Chinesen ist das ein Ort der schönen Schrift. Die Handschriften berühmter Meister sind hier so genau eingeritzt, dass Schüler sie bis heute nachschreiben.',
+        'Eine Tafel solltest du unbedingt suchen. Sie stammt von 781 und trägt oben ein kleines Kreuz auf einer Lotusblüte. Darauf steht, dass 635 ein Mönch namens {Alopen|阿罗本|Āluóběn} aus dem Westen kam und eine leuchtende Lehre brachte. Gemeint ist das Christentum. Der Kaiser empfing ihn freundlich und erlaubte ihm ein Kloster. Neben den chinesischen Zeichen findest du syrische Buchstaben.',
+        'Als man die Tafel um 1625 wiederfand, hielten viele in Europa sie für eine Fälschung der Jesuiten. Heute zweifelt kaum noch jemand. Christen waren also schon in China, lange bevor es in Skandinavien welche gab.' ],
+      schau: 'Mit etwas Glück siehst du, wie jemand einen Abrieb macht: Papier auflegen, klopfen, schwarze Tusche tupfen.',
+      f: [['Steinerne Klassiker', '837, 114 Platten'], ['Christliche Stele', '781']], zeit: [['ereignis-nestorianer', 'Christen in Chang’an'], ['ereignis-buchdruck', 'Der Buchdruck'], ['ereignis-buddhverbot', 'Das Verbot der fremden Religionen']] },
+    { id: 'be-schrift', n: 'Ein Charakter in Stein', hz: '颜真卿', py: 'Yán Zhēnqīng', bild: ['be-schrift', 'be-schrift2'], wo: 'In der zweiten Halle, vor den großen Steinen mit den kräftigen Zeichen.',
+      t: [
+        'Du kannst die Zeichen nicht lesen? Dann hast du es leichter als die Chinesen neben dir, denn du siehst nur die Form. Und um die geht es hier. Schrift galt in China als die höchste Kunst, noch vor der Malerei. Man glaubte, an der Handschrift lasse sich der Charakter ablesen.',
+        'Der beste Beweis dafür ist {Yan Zhenqing|颜真卿|Yán Zhēnqīng}. Er lebte im 8. Jahrhundert und war Beamter. Als 755 der General An Lushan gegen den Kaiser losschlug und eine Stadt nach der anderen aufgab, hielt Yan seine. Viele aus seiner Familie bezahlten das mit dem Leben. Seine Schrift sieht aus, wie man ihn beschreibt: breit, aufrecht, fest wie Säulen.',
+        'Mit über siebzig schickte man ihn zu einem anderen Aufständischen, um zu verhandeln. Der wollte ihn auf seine Seite ziehen. Yan lehnte ab und wurde getötet. Kurz vorher, um 780, hatte er noch die Geschichte seiner Familie aufgeschrieben. Der Stein mit diesem Text steht hier.',
+        'Bis heute lernen Kinder in China das Schreiben mit seinen Zeichen als Vorlage. Viele Steine glänzen schwarz, weil man jahrhundertelang Papier darauf legte und Abdrücke machte. Und achte auf die Risse. 1556 traf ein gewaltiges Erdbeben die Gegend, und viele Platten zerbrachen.' ],
+      schau: 'Vergleich zwei Steine, einen mit dünnen, eleganten Strichen und einen mit kräftigen. Welcher Mensch steckt wohl dahinter?',
+      f: [['Yan Zhenqing', '709 bis um 784'], ['Stein der Familie Yan', '780'], ['Erdbeben', '1556']], zeit: [['ereignis-anlushan', 'Der Aufstand des An Lushan'], ['ereignis-wangxizhi', 'Der Meister der Schönschrift'], ['ereignis-beben1556', 'Das Erdbeben von 1556']] },
+    { id: 'be-pferde', n: 'Sechs Pferde, und zwei fehlen', hz: '昭陵六骏', py: 'Zhāolíng liùjùn', bild: ['be-pferd', 'be-pferd2'], wo: 'In der Halle mit den Steinskulpturen.',
+      t: [
+        '{Taizong|唐太宗|Táng Tàizōng}, der zweite Kaiser der Tang, eroberte sein Reich vom Sattel aus. Als er sein Grab plante, dachte er an seine Pferde. Sechs Stück waren es, jedes hatte ihn durch eine Schlacht getragen, und jedes bekam eine eigene Steinplatte, rund zwei Meter breit.',
+        'Schau genau auf die Körper. In mehreren stecken Pfeile. Die Namen der Tiere klingen nicht chinesisch, sie kommen wohl aus der Sprache der Türken. Kein Wunder: Die besten Pferde kamen aus der Steppe, und ohne sie hätte es das glanzvolle Tang-Reich nie gegeben.',
+        'Vier der Steine stehen hier. Die beiden anderen wurden vor gut hundert Jahren aus dem Grab geholt, in Stücke zerlegt und über einen Kunsthändler nach Amerika verkauft. Heute gehören sie einem Museum in Philadelphia. In China hat man das nicht vergessen.',
+        'Auf einem dieser beiden ist der einzige Mensch der ganzen Reihe zu sehen. Mitten in der Schlacht steht ein General vor dem getroffenen Pferd und zieht ihm einen Pfeil aus der Brust. Das Tier lehnt den Kopf an ihn und hält still. Es ist eine der zartesten Szenen der chinesischen Kunst.' ],
+      schau: 'Zähl auf jeder Platte die Pfeile. Und achte auf die Mähnen: Sie sind zu Zinnen geschnitten, das war am Hof Mode.',
+      f: [['Entstanden', 'um 636 bis 649'], ['Hier', '4 Originale'], ['In Philadelphia', '2 Originale']], zeit: [['ereignis-tanggr', 'Die Tang und ein Brudermord'], ['ereignis-himmelskhan', 'Der Himmlische Khan']] },
+  ],
+});
+
+RF.ort({
+  id: 'han-yangling', stadt: 'xian', n: 'Han Yangling', hz: '汉阳陵', py: 'Hàn Yánglíng', bild: 'yl-figuren',
+  k: 'Ein Kaiser nimmt keine Armee mit ins Grab, sondern Köche, Schweine und Tee.',
+  dauer: '2 bis 3 Stunden, dazu die Fahrt',
+  praktisch: { stand: '31. Dezember 2026', quelle: ['Presse und Ctrip, nicht amtlich bestätigt', 'https://china.huanqiu.com/article/4LdJ2PhXw1G'], z: [
+    ['Geöffnet', 'Etwa 8:30–18 Uhr, letzter Einlass je nach Quelle 16:30 oder 17 Uhr. Laut Presse ohne festen Schließtag.'],
+    ['Eintritt', 'Zuletzt ab 55 Yuan.'],
+    ['Weg', 'Rund 20 Kilometer nördlich der Innenstadt, an der Straße zum Flughafen. Am einfachsten mit dem Taxi. Vereinbar die Rückfahrt gleich mit.'],
+    ['Reihenfolge', 'Zuerst die unterirdische Halle über den Gruben, danach das Museum mit den Figuren.'],
+    ['Warum hin?', 'Hier ist es ruhig. Nach dem Gedränge bei der Terrakotta-Armee ist das eine Wohltat.'] ] },
+  stationen: [
+    { id: 'yl-ueberblick', n: 'Ein Kaiser, den keiner kennt', hz: '汉景帝', py: 'Hàn Jǐngdì', bild: ['yl-huegel'], wo: 'Vor dem großen grünen Grabhügel.',
+      t: [
+        'Unter diesem Hügel liegt Kaiser {Jing|汉景帝|Hàn Jǐngdì}. Du hast vermutlich noch nie von ihm gehört, und das ist eigentlich ein Kompliment. Er regierte von 157 bis 141 v. Chr., gut fünfzig Jahre nach dem Ersten Kaiser, und er machte vieles anders.',
+        'Der Erste Kaiser hatte das Land mit Zwangsarbeit erschöpft, und sein Reich zerbrach nach fünfzehn Jahren. Die Han zogen daraus eine Lehre. Jing und sein Vater senkten die Abgaben auf ein Dreißigstel der Ernte, milderten Strafen und mieden große Kriege. Später erzählte man, in den Speichern sei das Getreide verfault, so viel habe es gegeben.',
+        'Ganz friedlich war es trotzdem nicht. 154 v. Chr. erhoben sich sieben Fürsten gegen ihn, alle aus der eigenen Familie. Nach drei Monaten war der Aufstand vorbei, und mit der Macht der Fürsten auch.',
+        'Und auch an diesem Grab arbeiteten Gefangene. In der Nähe fand man einen Friedhof von Sträflingen, manche lagen noch mit eisernen Ringen um Hals und Beine da. Ein milder Kaiser war damals eben vor allem milder als die anderen.' ],
+      schau: 'Dreh dich einmal um. Der zweite, etwas kleinere Hügel gehört seiner Frau, Kaiserin Wang.',
+      f: [['Regierung', '157 bis 141 v. Chr.'], ['Abgaben', 'ein Dreißigstel der Ernte']], zeit: [['ereignis-gaixia', 'Bauernsohn schlägt Adligen'], ['ereignis-heqin', 'Frieden durch Prinzessinnen']] },
+    { id: 'yl-gruben', n: 'Ein Hofstaat unter Glas', hz: '外藏坑', py: 'wàicángkēng', bild: ['yl-gruben', 'yl-tiere'], wo: 'In der unterirdischen Halle, auf dem Glasboden.',
+      t: [
+        'Geh langsam, bis sich deine Augen an das Dunkel gewöhnt haben. Unter dir, hinter dem Glas, liegen die Gruben so, wie die Archäologen sie freigelegt haben. Die Halle steckt in der Erde, damit der Grabhügel oben ungestört bleibt.',
+        'Einundachtzig solcher Gruben laufen wie Strahlen vom Grab des Kaisers weg. In manchen fand man Siegel von Behörden. Forscher vermuten deshalb, dass jede für ein Amt am Hof stand: Küche, Stall, Vorratskammer, Wache. Der Kaiser nahm also seine ganze Verwaltung mit.',
+        'Dann siehst du die Tiere. Reihen von Schweinen, Hunden, Schafen und Rindern, alle aus Ton und kaum größer als Spielzeug. Das war der Vorrat für die Ewigkeit.',
+        'Den erstaunlichsten Fund erkennt man kaum: einen braunen Klumpen. 2016 zeigten Forscher, dass es Tee ist, feine Knospen, über zweitausend Jahre alt. Damals war das der älteste Tee, den man je nachgewiesen hatte. In Chengdu und am Teeberg begegnet er dir wieder.' ],
+      schau: 'Such die Schweine. Man erkennt sogar, welche von ihnen Sauen sind.',
+      f: [['Gruben', '81 um das Grab des Kaisers'], ['Tee', 'über 2.000 Jahre alt']], zeit: [['ereignis-tee', 'Lu Yu schreibt das Buch vom Tee'], ['ereignis-mawangdui', 'Die Dame von Mawangdui']] },
+    { id: 'yl-figuren', n: 'Eine nackte Armee', hz: '陶俑', py: 'táoyǒng', bild: ['yl-figuren', 'yl-gesicht'], wo: 'Im Museum, vor den Vitrinen mit den Figuren.',
+      t: [
+        'Klein, nackt und ohne Arme. Auf den ersten Blick wirken sie wie kaputte Puppen. Die meisten sind um die sechzig Zentimeter groß, ein Drittel eines Menschen. Und doch waren sie einmal sehr aufwendig gemacht.',
+        'Die Arme waren nämlich aus Holz und ließen sich bewegen, und jede Figur trug echte Kleidung aus Seide oder Hanf, die Soldaten darüber einen Panzer. In zweitausend Jahren ist das alles zerfallen. Übrig blieb der Körper aus Ton, mit Löchern an den Schultern, in denen die Arme steckten.',
+        'Weil sie angezogen wurden, nahmen die Töpfer es mit dem Körper genau. Darum wissen wir, dass hier Männer, Frauen und Eunuchen stehen. Manche Reiter haben so feine Gesichter, dass Forscher rätseln, ob es Reiterinnen sind.',
+        'Denk an die Terrakotta-Armee. Dort blicken alle streng geradeaus, bereit zum Kampf. Hier lächeln viele. Zwischen beiden liegen nur etwa siebzig Jahre, aber du siehst zwei Vorstellungen davon, was ein Kaiser in der Ewigkeit braucht: eine Armee oder einen vollen Haushalt.' ],
+      schau: 'Achte auf die runden Löcher an den Schultern. Dort saßen die Arme aus Holz.',
+      f: [['Größe', 'etwa 53 bis 62 Zentimeter'], ['Arme und Kleider', 'zerfallen']], zeit: [['ereignis-terrakotta', 'Die Terrakotta-Armee'], ['epoche-han', 'Das erste Kaiserreich']] },
   ],
 });

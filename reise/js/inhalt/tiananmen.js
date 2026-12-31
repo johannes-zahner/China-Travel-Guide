@@ -35,15 +35,6 @@ RF.ort({
         'Wenn du hineingehst, wird es schnell gehen. Die Schlange bewegt sich ohne Halt an ihm vorbei. Nicht die Leiche ist das Eindrückliche, sondern es sind die Menschen neben dir. Alte Bauern mit weißen Blumen, manche weinen. Unter Mao starben durch Hunger und Verfolgung viele Millionen Menschen. Die Partei urteilte 1981 trotzdem, seine Verdienste überwögen seine Fehler. Beides steht in dieser Schlange nebeneinander, und niemand spricht darüber.' ],
       schau: 'Such auf dem Sockel des Denkmals das Relief vom 4. Mai 1919: Ein junger Mann in langem Gewand spricht zur Menge.',
       f: [['Denkmal', '1958, 38 Meter'], ['Mausoleum', '1977'], ['Maos Tod', '9. September 1976']], zeit: [['ereignis-opium1', 'Der Erste Opiumkrieg'], ['ereignis-maotod', 'Maos Tod'], ['ereignis-sprung', 'Der Große Sprung']] },
-    { id: 'ti-1989', n: 'Der Frühling 1989', hz: '一九八九', py: 'yī jiǔ bā jiǔ', bild: ['ti-1989'], wo: 'Hör diese Station im Hotel, nicht auf dem Platz.',
-      t: [
-        'Auf dem Platz findest du keine Tafel dazu. Darum hörst du es hier.',
-        'Im April 1989 starb {Hu Yaobang|胡耀邦|Hú Yàobāng}, ein Parteiführer, der als Reformer galt. Studenten kamen auf den Platz, um zu trauern, und blieben. Sie forderten Gespräche, Pressefreiheit und ein Ende der Korruption. Mitte Mai traten viele in den Hungerstreik. Zeitweise waren eine Million Menschen auf den Straßen, auch Arbeiter, Journalisten und Beamte. Ähnliche Proteste gab es in Hunderten Städten.',
-        'Die Führung war gespalten. Am Ende setzten sich die Gegner des Dialogs durch, darunter {Deng Xiaoping|邓小平|Dèng Xiǎopíng}. Am 20. Mai galt in Teilen Pekings das Kriegsrecht. In der Nacht vom 3. auf den 4. Juni rückte die Armee mit Panzern und scharfer Munition in die Innenstadt vor. Die meisten Menschen starben nicht auf dem Platz selbst, sondern auf den Straßen, die zu ihm führen, vor allem im Westen.',
-        'Wie viele es waren, ist bis heute ungeklärt. Die Regierung sprach von etwa zweihundert bis dreihundert Toten, darunter Soldaten. Unabhängige Schätzungen reichen von mehreren Hundert bis weit über tausend.',
-        'In China ist das Thema tabu. Es fehlt in den Schulbüchern und im Internet, und viele Jüngere wissen wenig davon. Sprich vor Ort niemanden darauf an. Du selbst riskierst Ärger, für dein Gegenüber kann es ernst werden.' ],
-      schau: 'Auf dem Platz stehen auffallend viele Kameras und Laternenmasten. Der Raum, in dem man einst demonstrierte, ist heute einer der bestbewachten der Welt.',
-      f: [['Proteste', 'April bis Juni 1989'], ['Opferzahl', 'umstritten']], zeit: [['ereignis-tiananmen', 'Tian’anmen 1989'], ['ereignis-reform', 'Reform und Öffnung']] },
     { id: 'ti-qianmen', n: 'Qianmen, das Vordertor', hz: '前门', py: 'Qiánmén', bild: ['ti-qianmen'], wo: 'Am Südende des Platzes: ein Tor und davor ein zweiter Turm.',
       t: [
         'Am südlichen Rand bekommst du eine Ahnung davon, was verloren ging. Die beiden mächtigen Türme gehörten zur Stadtmauer von Peking. Sie war hier rund zwölf Meter hoch und so breit, dass oben mehrere Wagen nebeneinander fahren konnten. Ab den 1950er-Jahren wurde sie abgetragen, für Straßen und für die U-Bahn.',
@@ -52,5 +43,14 @@ RF.ort({
         'Südlich davon begann die Stadt der Händler, Schauspieler und Garköche, laut und lebendig, denn in der Nähe des Palastes war Lärm verboten. Die breite Einkaufsstraße von heute wurde vor Olympia 2008 im alten Stil neu gebaut. Spannender ist die schmale Gasse {Dashilan|大栅栏|Dàshílànr} rechts davon. Dort verkaufen einige Läden seit Jahrhunderten Tee, Seide, Stoffschuhe und Medizin.' ],
       schau: 'Such vor dem Südtor den in den Boden eingelassenen Nullpunkt der chinesischen Fernstraßen.',
       f: [['Teil der Stadtmauer', 'abgetragen ab den 1950er-Jahren'], ['Nullpunkt', 'der Fernstraßen']], zeit: [['ereignis-yongle', 'Kaiser Yongle baut Peking'], ['ereignis-olympia', 'Olympia 2008']] },
+    { id: 'ti-1989', allein: 1, n: 'Der Frühling 1989', hz: '一九八九', py: 'yī jiǔ bā jiǔ', bild: ['ti-1989'], wo: 'Hör diese Station im Hotel, nicht auf dem Platz.',
+      t: [
+        'Auf dem Platz findest du keine Tafel dazu. Darum hörst du es hier.',
+        'Im April 1989 starb {Hu Yaobang|胡耀邦|Hú Yàobāng}, ein Parteiführer, der als Reformer galt. Studenten kamen auf den Platz, um zu trauern, und blieben. Sie forderten Gespräche, Pressefreiheit und ein Ende der Korruption. Mitte Mai traten viele in den Hungerstreik. Zeitweise waren eine Million Menschen auf den Straßen, auch Arbeiter, Journalisten und Beamte. Ähnliche Proteste gab es in Hunderten Städten.',
+        'Die Führung war gespalten. Am Ende setzten sich die Gegner des Dialogs durch, darunter {Deng Xiaoping|邓小平|Dèng Xiǎopíng}. Am 20. Mai galt in Teilen Pekings das Kriegsrecht. In der Nacht vom 3. auf den 4. Juni rückte die Armee mit Panzern und scharfer Munition in die Innenstadt vor. Die meisten Menschen starben nicht auf dem Platz selbst, sondern auf den Straßen, die zu ihm führen, vor allem im Westen.',
+        'Wie viele es waren, ist bis heute ungeklärt. Die Regierung sprach von etwa zweihundert bis dreihundert Toten, darunter Soldaten. Unabhängige Schätzungen reichen von mehreren Hundert bis weit über tausend.',
+        'In China ist das Thema tabu. Es fehlt in den Schulbüchern und im Internet, und viele Jüngere wissen wenig davon. Sprich vor Ort niemanden darauf an. Du selbst riskierst Ärger, für dein Gegenüber kann es ernst werden.' ],
+      schau: 'Auf dem Platz stehen auffallend viele Kameras und Laternenmasten. Der Raum, in dem man einst demonstrierte, ist heute einer der bestbewachten der Welt.',
+      f: [['Proteste', 'April bis Juni 1989'], ['Opferzahl', 'umstritten']], zeit: [['ereignis-tiananmen', 'Tian’anmen 1989'], ['ereignis-reform', 'Reform und Öffnung']] },
   ],
 });

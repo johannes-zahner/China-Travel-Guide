@@ -1,6 +1,7 @@
 /* Ereignisse, Teil 1: von den Anfängen bis 589.
    E(id, Jahr, Bis-Jahr|0, Rang 1–3 (1 = zuerst sichtbar), Bereich, Titel, Schriftzeichen, Pinyin, [Breite, Länge],
-     Kurz, Ursache, Verlauf, Folgen, { zu: {id: 'Warum'}, w: 'Wikipedia-Titel', ca, legende, bild, peking })
+     Kurz, Ursache, Verlauf, Folgen, { zu: {id: 'Warum'}, w: 'Wikipedia-Titel', ca, legende, bild, peking,
+     sicht: [früheres Bild, heutiges Bild], auch: Epoche, unter der es zusätzlich steht })
    Bereiche: pol Politik/Krieg · phi Denken/Glauben · erf Wissen/Erfindung · kun Kunst · all Alltag · han Handel */
 CH.E = (id, y, y2, p, c, n, hz, py, ort, k, u, v, f, x = {}) =>
   CH.ereignisse.push(Object.assign({ id, y, y2, p, c, n, hz, py, ort, k, u, v, f, zu: {} }, x));
@@ -196,7 +197,7 @@ CH.E = (id, y, y2, p, c, n, hz, py, ort, k, u, v, f, x = {}) =>
     'Nördlich leben Reitervölker, die Qin gerade aus dem Ordos-Bogen vertrieben hat.',
     'General Meng Tian verbindet mit Soldaten, Sträflingen und Zwangsarbeitern die Wälle der früheren Staaten, meist aus Stampflehm. Von dieser Mauer steht heute kaum etwas.',
     'Die Mauer wird zum Symbol für Schutz und für Tyrannei. Die steinerne Mauer der Fotos kommt erst 1700 Jahre später.',
-    { w: 'Chinesische Mauer', zu: { heqin: 'Die Steppe eint sich ebenfalls', chenaufstand: 'Zwangsarbeit schürt Hass', mauer2: 'Die Ming bauen neu, in Stein' } });
+    { w: 'Chinesische Mauer', sicht: ['Eine einzige Mauer, über 2000 Jahre alt, sogar vom Mond aus zu sehen.', 'Es waren viele Mauern aus vielen Zeiten, oft weit voneinander entfernt. Die Mauer der Fotos stammt aus der Ming-Zeit. Und vom Mond aus sieht man sie nicht.'], zu: { heqin: 'Die Steppe eint sich ebenfalls', chenaufstand: 'Zwangsarbeit schürt Hass', mauer2: 'Die Ming bauen neu, in Stein' } });
   E('buecher', -213, 0, 2, 'phi', 'Die Bücherverbrennung', '焚书坑儒', 'fén shū kēng rú', [34.33, 108.72],
     'Der Kaiser will keine Vergleiche mit früher.',
     'Gelehrte berufen sich auf das Altertum, um die Gegenwart zu kritisieren.',
@@ -225,23 +226,23 @@ CH.E = (id, y, y2, p, c, n, hz, py, ort, k, u, v, f, x = {}) =>
     'Die Han zahlen, damit die Xiongnu nicht angreifen.',
     'Kaiser Gaozu wird bei Baideng sieben Tage von Modus Reitern eingekesselt.',
     'China schickt fortan Prinzessinnen, Seide, Wein und Reis in die Steppe. Es ist billiger als Krieg, aber demütigend.',
-    'Siebzig Jahre Ruhe, in denen das Reich sich erholt, bis Kaiser Wu die Rechnung begleichen will.', { w: 'Heqin', zu: { zhangqian: 'Kaiser Wu sucht Verbündete gegen die Xiongnu', chanyuan: 'Dasselbe Prinzip 1200 Jahre später' } });
+    'Überfälle gibt es trotzdem immer wieder, aber keinen großen Krieg. Das Reich erholt sich gut sechzig Jahre lang, bis Kaiser Wu zurückschlägt.', { w: 'Heqin', zu: { zhangqian: 'Kaiser Wu sucht Verbündete gegen die Xiongnu', chanyuan: 'Dasselbe Prinzip 1200 Jahre später' } });
   E('mawangdui', -168, 0, 2, 'kun', 'Die Dame von Mawangdui', '马王堆', 'Mǎwángduī', [28.21, 113.02],
     'Eine Tote, so gut erhalten, dass man ihre letzte Mahlzeit kennt.',
     'Reiche Familien der Han richten Gräber ein wie Wohnungen für das Jenseits.',
     'Lady Dai liegt in vier Särgen, umhüllt von zwanzig Lagen Seide. Ein bemaltes Banner zeigt ihre Reise zum Himmel. Ein Gewand aus hauchdünner Seide wiegt nur 49 Gramm. Im Magen: Melonenkerne.',
-    'Im Nachbargrab lagen die ältesten Handschriften des Daodejing. Alles ist im Museum von Changsha zu sehen.', { ca: 1, w: 'Mawangdui', bild: 'mawangdui' });
+    'Im Nachbargrab lagen die ältesten fast vollständigen Handschriften des Daodejing. Alles ist im Museum von Changsha zu sehen.', { ca: 1, w: 'Mawangdui', bild: 'mawangdui' });
   E('zhangqian', -138, 0, 1, 'han', 'Zhang Qian öffnet den Westen', '丝绸之路', 'sīchóu zhī lù', [39.5, 98.5],
     'Aus einer gescheiterten Mission wird die Seidenstraße.',
     'Kaiser Wu sucht Verbündete gegen die Xiongnu.',
     'Zhang Qian wird unterwegs gefangen, heiratet, flieht nach zehn Jahren und erreicht das heutige Usbekistan. Ein Bündnis bringt er nicht zurück, dafür Berichte über Städte, Wein und „himmlische Pferde“.',
-    'Die Han sichern den Hexi-Korridor mit Festungen und Mauern. Karawanen tragen Seide bis Rom. Der Name „Seidenstraße“ stammt erst aus dem 19. Jahrhundert, von einem Deutschen: Ferdinand von Richthofen.',
-    { w: 'Seidenstraße', bild: 'zhangqian', zu: { buddhismus: 'Auf demselben Weg kommt Buddha', dunhuang: 'Oasen werden Kultorte', changan: 'Die Welt kommt nach Chang’an', seidenstr2: 'Xi Jinping beruft sich darauf' } });
+    'Die Han sichern den Hexi-Korridor mit Festungen und Mauern. Karawanen tragen Seide bis Rom. Der Name „Seidenstraße“ stammt erst aus dem 19. Jahrhundert. Bekannt machte ihn 1877 ein Deutscher, Ferdinand von Richthofen.',
+    { w: 'Seidenstraße', bild: 'zhangqian', sicht: ['Man stellte sich eine Straße vor, auf der Karawanen Seide von Chang’an bis nach Rom brachten.', 'Es war ein Netz aus vielen Wegen. Waren gingen von Hand zu Hand, kaum jemand reiste die ganze Strecke. Und es wanderte weit mehr als Seide: Religionen, Pferde, Musik, Krankheiten, Papier.'], zu: { buddhismus: 'Auf demselben Weg kommt Buddha', dunhuang: 'Oasen werden Kultorte', changan: 'Die Welt kommt nach Chang’an', seidenstr2: 'Xi Jinping beruft sich darauf' } });
   E('wudi', -136, 0, 1, 'phi', 'Konfuzius wird Staatslehre', '独尊儒术', 'dú zūn rúshù', [34.32, 108.87],
-    'Kaiser Wu macht aus einem Philosophen das Fundament des Staates.',
+    'Kaiser Wu legt den Grundstein: Aus einem Philosophen wird das Fundament des Staates.',
     'Ein Großreich lässt sich nicht nur mit Strafen regieren. Es braucht gebildete Beamte und gemeinsame Werte.',
-    'Der Kaiser richtet Lehrstühle für die fünf Klassiker ein, 124 v. Chr. eine Akademie. In der Praxis regiert er hart: Man sagt, außen Konfuzius, innen Gesetz.',
-    'Wer Beamter werden will, studiert Konfuzius. Das gilt bis 1905.', { w: 'Han Wudi', zu: { pruefung: 'Aus Empfehlungen werden Prüfungen', simaqian: 'Der Historiker an Wus Hof', salz: 'Kriege kosten Geld' } });
+    'Der Kaiser richtet Lehrstühle für die fünf Klassiker ein, 124 v. Chr. eine Akademie. In der Praxis regiert er hart: Man sagt, außen Konfuzius, innen Gesetz. Unter seinen hohen Beamten bleiben Konfuzianer eine Minderheit.',
+    'Erst unter seinen Nachfolgern setzt sich die Lehre am Hof durch. Später gilt: Wer Beamter werden will, studiert Konfuzius. Das bleibt so bis 1905.', { w: 'Han Wudi', sicht: ['Kaiser Wu habe die Lehre des Konfuzius mit einem Schlag zur Staatslehre gemacht und alle anderen Schulen verdrängt.', 'Forscherinnen und Forscher haben nachgezählt: Nur wenige seiner hohen Beamten waren Konfuzianer. Der Durchbruch kam erst nach ihm, im 1. Jahrhundert v. Chr. Spätere Gelehrte haben den Anfang verklärt.'], zu: { pruefung: 'Aus Empfehlungen werden Prüfungen', simaqian: 'Der Historiker an Wus Hof', salz: 'Kriege kosten Geld' } });
   E('salz', -117, 0, 3, 'all', 'Der Staat verkauft Salz', '盐铁专卖', 'yán tiě zhuānmài', [34.32, 108.87],
     'Monopole auf Salz und Eisen füllen die Kriegskasse.',
     'Die Feldzüge gegen die Xiongnu haben die Vorräte verbraucht.',
@@ -340,10 +341,10 @@ CH.E = (id, y, y2, p, c, n, hz, py, ort, k, u, v, f, x = {}) =>
     'Bei Datong entstehen in gut sechzig Jahren 51.000 Figuren, die größte 17 Meter hoch. Man sieht Einflüsse aus Indien, Zentralasien und sogar Griechenland.',
     'Nach dem Umzug des Hofes setzt man das Werk in Longmen bei Luoyang fort, nun mit chinesischeren Gesichtern.', { w: 'Yungang-Grotten', bild: 'yungang', zu: { xiaowen: 'Derselbe Hof zieht nach Luoyang' } });
   E('xiaowen', 494, 0, 2, 'pol', 'Ein Kaiser verbietet die eigene Sprache', '孝文帝改革', 'Xiàowéndì gǎigé', [34.56, 112.47],
-    'Die Nördlichen Wei werden absichtlich chinesisch.',
+    'Die Nördlichen Wei übernehmen vieles aus China und bringen Eigenes mit.',
     'Eine kleine Kriegerschicht kann Millionen Bauern nicht auf Dauer vom Pferd aus regieren.',
     'Kaiser Xiaowen täuscht einen Feldzug vor und verlegt so den Hof nach Luoyang. Adlige müssen Chinesisch sprechen, chinesische Namen annehmen und einheiraten.',
-    'Aus der Mischung entsteht die Elite der Sui und Tang. Die Garnisonen im Norden aber rebellieren.', { w: 'Nördliche Wei-Dynastie', zu: { sui: 'Die Mischfamilien einen China' } });
+    'Aus der Mischung entsteht die Elite der Sui und Tang. Die Garnisonen im Norden aber rebellieren.', { w: 'Nördliche Wei-Dynastie', sicht: ['Eroberer aus der Steppe würden früher oder später „chinesisch“. Man nannte das Sinisierung.', 'Der Einfluss lief in beide Richtungen. Die Steppe brachte Reitkunst, Hosen, Musik und eigene Familienregeln mit. Auch das Kaiserhaus der Tang stammt aus solchen gemischten Familien.'], zu: { sui: 'Die Mischfamilien einen China' } });
   E('shaolin', 495, 0, 2, 'phi', 'Das Kloster Shaolin', '少林寺', 'Shàolín sì', [34.51, 112.94],
     'Wiege des Chan-Buddhismus und des Kung-Fu, zumindest in der Legende.',
     'Kaiser Xiaowen fördert Klöster nahe der neuen Hauptstadt.',

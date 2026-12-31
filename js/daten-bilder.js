@@ -584,6 +584,38 @@ CH.bilder = {
 "u": "https://commons.wikimedia.org/wiki/File:The_David_Vases.jpg",
 "l": "gemeinfrei"
 },
+"banzhao": {
+"f": "bilder/banzhao.webp",
+"b": 493,
+"h": 760,
+"t": "Ban Zhao beim Lesen, Holzschnitt der Qing-Zeit",
+"u": "https://commons.wikimedia.org/wiki/File:Ban_Zhao_-_Wushuang_Pu_(pref_1690,_1961).jpg",
+"l": "gemeinfrei"
+},
+"liqingzhao": {
+"f": "bilder/liqingzhao.webp",
+"b": 546,
+"h": 760,
+"t": "Li Qingzhao, Bild der Qing-Zeit; wie sie wirklich aussah, weiß man nicht",
+"u": "https://commons.wikimedia.org/wiki/File:%E6%9D%8E%E6%B8%85%E7%85%A7%E7%95%AB%E5%83%8F.jpg",
+"l": "gemeinfrei"
+},
+"qiujin": {
+"f": "bilder/qiujin.webp",
+"b": 574,
+"h": 760,
+"t": "Qiu Jin, Foto um 1905",
+"u": "https://commons.wikimedia.org/wiki/File:Qiu_Jin2.jpg",
+"l": "gemeinfrei"
+},
+"deich1938": {
+"f": "bilder/deich1938.webp",
+"b": 840,
+"h": 560,
+"t": "Soldaten im überfluteten Land am Gelben Fluss, 1938",
+"u": "https://commons.wikimedia.org/wiki/File:1938_Yellow_River_flood.jpg",
+"l": "gemeinfrei"
+},
 "band-frueh": {
 "f": "bilder/band-frueh.webp"
 },
