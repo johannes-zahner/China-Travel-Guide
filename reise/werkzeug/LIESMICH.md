@@ -10,4 +10,5 @@ Vereinbart mit dem Nutzer: Stimme Serena, Stationen etwa anderthalb bis zwei Min
 - Weitere Stationen eines Ortes: `js/inhalt/mehr-*.js` mit `RF.mehr(Ort, [Reihenfolge aller Stationen], [neue Stationen])`.
 - Lagepläne: `js/plaene.js`, gebaut mit `werkzeug/plaene_bauen.py` aus OpenStreetMap-Daten. Ausschnitte und Punkte stehen in `plaene_orte.py`, die gezeichneten Pläne in `plaene_hand.js`. Die Rohdaten liegen nicht im Repo und müssen über Overpass neu geladen werden.
 - Bilder: Wikimedia Commons. Auswahl in `werkzeug/bildliste.txt`, laden mit `werkzeug/bilder.py` (langsam, sonst sperrt der Server), Nachweise in `js/inhalt/bilder.js`.
+- Speisekarten und Tee: `RF.speisen` und `RF.tee` in `js/inhalt/unterwegs.js`. Das letzte Feld ist das Bild (`es-…`), leer heißt: kein passendes freies Bild gefunden.
 - Nach dem Laden einer Stadt liegen Bilder und Ton im Cache `reise-medien`. Wird eine Tondatei später ersetzt, muss dieser Name in `sw.js` und `app.js` hochgezählt werden.

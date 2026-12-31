@@ -1,8 +1,8 @@
-/* Seiten für unterwegs: #buchen, #zug, #fahrer-<stadt>, #essen-<stadt>. Dazu die Großanzeige und der Epochenstreifen.
-   Inhalte: js/inhalt/unterwegs.js. app.js ruft RF.seite(id, h) auf; h enthält die Bausteine esc, sprich, merk. */
+/* Seiten für unterwegs: #buchen, #zug, #fahrer-<stadt>, #essen-<stadt>, #tee-<stadt>. Dazu die Großanzeige und der Epochenstreifen.
+   Inhalte: js/inhalt/unterwegs.js. app.js ruft RF.seite(id, h) auf; h enthält die Bausteine esc, sprich, merk, bild. */
 {
   const TAG = 864e5, stadtVon = (id) => RF.staedte.find((s) => s.id === id);
-  let esc, sprich, merk;
+  let esc, sprich, merk, bild;
   const block = (t, h, k = '') => `<section class="block ${k}"><div>${t ? `<h2>${t}</h2>` : ''}${h}</div></section>`;
   const titel = (n, k) => `<div class="titel"><h1>${esc(n)}</h1><p>${esc(k)}</p></div>`;
   const gross = (o) => esc(JSON.stringify(o));
@@ -21,14 +21,29 @@
 
   /* ---- Speisekarte ---- */
   const chili = (n) => ['nicht scharf', 'leicht scharf', 'scharf', 'sehr scharf'][n];
-  const speise = ([hz, py, n, t, fleisch, s]) => `<li><button type="button" class="wahl" data-gross="${gross({ n, hz, py, vor: '我要这个：', nach: '谢谢！' })}"><b>${esc(n)}</b><span class="zeichen" lang="zh-CN">${esc(hz)}</span><i>${esc(py)}</i><small>${esc(t)}</small><small class="art"><span>${fleisch ? esc(fleisch[0].toUpperCase() + fleisch.slice(1)) : 'Ohne Fleisch'}</span><span class="schaerfe s${s}">${chili(s)}</span></small></button></li>`;
+  const karte = ([hz, py, n, t, , , b], unten) => `<li><button type="button" class="wahl${RF.bilder[b] ? ' mitbild' : ''}" data-gross="${gross({ n, hz, py, b: RF.bilder[b] && b, vor: '我要这个：', nach: '谢谢！' })}"><b>${esc(n)}</b><span class="zeichen" lang="zh-CN">${esc(hz)}</span><i>${esc(py)}</i>${bild(b, 'loading="lazy"')}<small>${esc(t)}</small><small class="art">${unten}</small></button></li>`;
+  const speise = (x) => karte(x, `<span>${x[4] ? esc(x[4][0].toUpperCase() + x[4].slice(1)) : 'Ohne Fleisch'}</span><span class="schaerfe s${x[5]}">${chili(x[5])}</span>`);
   function essen(s) {
-    return titel(`Essen in ${s.n}`, 'Tipp auf ein Gericht, dann kannst du es zeigen oder vorlesen lassen.') +
+    return titel(`Essen in ${s.n}`, 'Tipp auf ein Gericht, dann kannst du es zeigen oder vorlesen lassen. Die Bilder sind Beispiele, auf deinem Teller kann es anders aussehen.') +
       block('', `<ul class="wahlen">${RF.speisen[s.id].map(speise).join('')}</ul>`) +
       block('Überall und nie scharf', `<ul class="wahlen">${RF.speisen.ueberall.map(speise).join('')}</ul>`) +
       block('Zeichen erkennen', `<p>Diese Zeichen stehen auf jeder Karte. Steht nur 肉 (ròu, Fleisch) da, ist fast immer Schwein gemeint.</p><div class="zeichenliste">${RF.zeichen.map(([hz, py, d]) => `<button type="button" data-sprich="${hz}" aria-label="${esc(d)}, ${esc(py)} anhören"><span class="zeichen" lang="zh-CN">${hz}</span><b>${esc(d)}</b><small>${esc(py)}</small></button>`).join('')}</div>`) +
-      block('', '<p class="hinweis">Rezepte ändern sich von Küche zu Küche. „Ohne Fleisch“ heißt hier: kein Fleisch im Gericht selbst. Brühe oder Schmalz können trotzdem drin sein. Wer eine Allergie hat, zeigt dem Personal besser eine übersetzte Karte.</p>');
+      block('', '<p class="hinweis">Rezepte ändern sich von Küche zu Küche. „Ohne Fleisch“ heißt hier: kein Fleisch im Gericht selbst. Brühe oder Schmalz können trotzdem drin sein. Wer eine Allergie hat, zeigt dem Personal besser eine übersetzte Karte.</p>') +
+      block('Dazu', links([['tee-' + s.id, 'Tee', `Was man in ${s.n} trinkt`]]));
   }
+
+  /* ---- Tee ---- */
+  const teeZeile = (x) => karte(x, `<span>${esc(x[4])}</span>${x[5] ? '' : '<span class="schaerfe">ohne Koffein</span>'}`);
+  function tee(s) {
+    const T = RF.tee;
+    return titel(`Tee in ${s.n}`, 'Tipp auf einen Tee, dann kannst du ihn zeigen oder vorlesen lassen. Die Bilder sind Beispiele.') +
+      block('', `<ul class="wahlen">${T[s.id].map(teeZeile).join('')}</ul>`) +
+      block('So geht es', `<dl>${T.regeln.map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl>`) +
+      block('Zum Zeigen', `<ul class="wahlen">${T.saetze.map(([hz, py, n]) => `<li><button type="button" class="wahl" data-gross="${gross({ n, hz, py, vor: '', nach: '' })}"><b>${esc(n)}</b><span class="zeichen" lang="zh-CN">${esc(hz)}</span><i>${esc(py)}</i></button></li>`).join('')}</ul>`) +
+      block('Überall in China', `<ul class="wahlen">${T.ueberall.map(teeZeile).join('')}</ul>`) +
+      block('Weiter', links([...(T.links[s.id] || []), ['essen-' + s.id, 'Speisekarte', `Was man in ${s.n} isst`]]));
+  }
+  RF.kartenBilder = (sid) => [RF.speisen, RF.tee].flatMap((l) => [...l[sid], ...l.ueberall]).map((x) => x[6]).filter((b) => RF.bilder[b]);
 
   /* ---- Schnellzug und U-Bahn ---- */
   const schritte = (l) => `<ol class="schritte">${l.map(([n, t, ...z]) => `<li><h3>${esc(n)}</h3><p>${esc(t)}</p>${z.length ? `<div class="schilder">${z.map(([hz, py, d]) => `<button type="button" data-sprich="${hz}" aria-label="${esc(d)}, ${esc(py)} anhören"><span class="zeichen" lang="zh-CN">${hz}</span><small>${esc(d)}</small></button>`).join('')}</div>` : ''}</li>`).join('')}</ol>`;
@@ -78,8 +93,8 @@
   const feld = document.createElement('dialog'); feld.id = 'gross'; feld.setAttribute('aria-label', 'Zum Zeigen'); document.body.append(feld);
   function zeigGross(o) {
     const lang = o.hz.length;
-    feld.innerHTML = `<div class="zettel" lang="zh-CN"><p class="satz">${esc(o.vor)}</p><p class="hz" style="--z:${lang <= 4 ? 4.4 : lang <= 6 ? 6.3 : lang <= 16 ? 5.3 : 9}">${esc(o.hz)}</p>${o.wo ? `<p class="adr">${esc(o.wo)}</p>` : ''}<p class="satz">${esc(o.nach)}</p></div>
-      <div class="unten"><p>${esc(o.n)}${o.py ? ', ' + esc(o.py) : ''}</p><div><button type="button" data-sprich="${esc(o.vor + o.hz)}">Vorlesen</button><button type="button" class="voll" data-gross-zu>Schließen</button></div></div>`;
+    feld.innerHTML = `<div class="zettel" lang="zh-CN">${o.b ? bild(o.b) : ''}${o.vor ? `<p class="satz">${esc(o.vor)}</p>` : ''}<p class="hz" style="--z:${lang <= 4 ? 4.4 : lang <= 6 ? 6.3 : lang <= 16 ? 5.3 : 9}">${esc(o.hz)}</p>${o.wo ? `<p class="adr">${esc(o.wo)}</p>` : ''}${o.nach ? `<p class="satz">${esc(o.nach)}</p>` : ''}</div>
+      <div class="unten"><p>${esc(o.n)}${o.py ? ', ' + esc(o.py) : ''}${o.b ? `<small>Bild: ${esc(RF.bilder[o.b].t)}</small>` : ''}</p><div><button type="button" data-sprich="${esc(o.vor + o.hz)}">Vorlesen</button><button type="button" class="voll" data-gross-zu>Schließen</button></div></div>`;
     feld.showModal(); navigator.wakeLock?.request('screen').then((w) => { feld.open ? wach = w : w.release(); }).catch(() => {});
   }
   feld.addEventListener('close', () => { wach?.release(); wach = null; window.speechSynthesis?.cancel(); });
@@ -89,6 +104,8 @@
     if (ev.target.closest('[data-gross-zu]')) feld.close();
   });
   addEventListener('hashchange', () => feld.open && feld.close());
+  /* Ohne Netz und ohne heruntergeladene Stadt fehlen die Bilder: dann nur den Text zeigen */
+  document.addEventListener('error', (ev) => { const b = ev.target; if (b.matches?.('.wahl img, .zettel img')) { b.closest('.wahl')?.classList.remove('mitbild'); b.remove(); } }, true);
 
   /* ---- Epochenstreifen an jeder Station ---- */
   RF.epochenVon = (s) => (s.ep ?? RF.epVon.station[s.id] ?? RF.epVon.ort[s.ort?.id] ?? '').split(' ').filter((x) => RF.epochen[x]);
@@ -100,14 +117,14 @@
   /* ---- Links dorthin ---- */
   const links = (l) => `<ul class="liste weg">${l.map(([a, n, k]) => `<li><a href="#${a}"><span>${esc(n)}<small>${esc(k)}</small></span><span aria-hidden="true">→</span></a></li>`).join('')}</ul>`;
   RF.unterwegsStart = () => block('Für unterwegs', links([['buchen', 'Buchungskalender', 'Was du wann reservieren musst'], ['zug', 'Schnellzug und U-Bahn', 'In je fünf Schritten']]));
-  RF.unterwegsStadt = (s) => block('Für unterwegs', links([['fahrer-' + s.id, 'Dem Fahrer zeigen', 'Alle Ziele groß auf Chinesisch'], ['essen-' + s.id, 'Speisekarte', 'Was du hier essen solltest'], ['zug', 'Schnellzug und U-Bahn', 'In je fünf Schritten']]));
+  RF.unterwegsStadt = (s) => block('Für unterwegs', links([['fahrer-' + s.id, 'Dem Fahrer zeigen', 'Alle Ziele groß auf Chinesisch'], ['essen-' + s.id, 'Speisekarte', 'Was du hier essen solltest'], ['tee-' + s.id, 'Tee', 'Was man hier trinkt'], ['zug', 'Schnellzug und U-Bahn', 'In je fünf Schritten']]));
 
-  RF.start = (h) => { ({ esc, sprich, merk } = h); };
+  RF.start = (h) => { ({ esc, sprich, merk, bild } = h); };
   RF.seite = (id) => {
-    const [, a, sid] = /^(fahrer|essen)-(\w+)$/.exec(id) || [], s = stadtVon(sid);
+    const [, a, sid] = /^(fahrer|essen|tee)-(\w+)$/.exec(id) || [], s = stadtVon(sid);
     if (id === 'buchen') return { n: 'Buchungskalender', hoch: ['Alle Städte', ''], html: buchen };
     if (id === 'zug') return { n: 'Schnellzug und U-Bahn', hoch: ['Alle Städte', ''], html: zug };
-    if (s) return { n: a === 'fahrer' ? 'Dem Fahrer zeigen' : `Essen in ${s.n}`, hoch: [s.n, s.id], stadt: s, html: () => (a === 'fahrer' ? fahrer(s) : essen(s)) };
+    if (s) return { n: a === 'fahrer' ? 'Dem Fahrer zeigen' : `${a === 'tee' ? 'Tee' : 'Essen'} in ${s.n}`, hoch: [s.n, s.id], stadt: s, html: () => ({ fahrer, essen, tee })[a](s) };
     return null;
   };
 }

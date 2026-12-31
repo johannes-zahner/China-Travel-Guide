@@ -23,7 +23,7 @@ for i in range(0, len(offen), 40):
     time.sleep(1)
 for k, datei, text in offen:
     if datei not in info: continue
-    b = info[datei]; m = b['extmetadata']; im = Image.open(io.BytesIO(hole(b.get('thumburl') or b['url']))).convert('RGB'); im.thumbnail((1200, 1200)); im.save(W / f'bilder/{k}.webp', quality=74, method=6)
+    b = info[datei]; m = b['extmetadata']; im = Image.open(io.BytesIO(hole(b.get('thumburl') or b['url']))).convert('RGB'); im.thumbnail((800, 800) if k.startswith('es-') else (1200, 1200)); im.save(W / f'bilder/{k}.webp', quality=74, method=6)
     a = re.sub(r'\s+', ' ', re.sub('<[^>]+>', '', m.get('Artist', {}).get('value', ''))).strip(); a = re.sub(r'^This image was produced by me, (.*?)\. The pictures.*', r'\1', a); a = re.sub(r'^No machine-readable author provided\. (.*?) assumed.*', r'\1', a)[:80]; a = 'unbekannt' if not a or re.match('unknown|unaccredited', a, re.I) else a
     alt[k] = dict(t=text, w=im.width, h=im.height, a=a, l=m.get('LicenseShortName', {}).get('value', '?').replace('Public domain', 'gemeinfrei'), lu=m.get('LicenseUrl', {}).get('value'), s=b['descriptionurl'])
     ZIEL.write_text('/* Bildunterschriften und Nachweise. Alle Bilder: Wikimedia Commons. */\nRF.bilder = ' + json.dumps(alt, ensure_ascii=False, indent=1) + ';\n'); print(k, alt[k]['l'], '|', alt[k]['a'], flush=True); time.sleep(12)

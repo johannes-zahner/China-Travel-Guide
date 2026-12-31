@@ -2591,5 +2591,473 @@ RF.bilder = {
   "l": "CC BY-SA 4.0",
   "lu": "https://creativecommons.org/licenses/by-sa/4.0",
   "s": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E5%AE%89%E9%9D%92%E9%BE%99%E5%AF%BA-%E4%B8%96%E7%95%8C%E5%92%8C%E5%B9%B3%E7%A5%88%E5%BF%B5%E5%A1%94.jpg"
+ },
+ "es-ente": {
+  "t": "Peking-Ente, in Scheiben geschnitten",
+  "w": 800,
+  "h": 601,
+  "a": "Mr Wabu",
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Peking_duck_by_Mr_Wabu_in_Beijing.jpg"
+ },
+ "es-zhajiang": {
+  "t": "Zhajiangmian vor dem Mischen, die Soße extra",
+  "w": 800,
+  "h": 600,
+  "a": "Zheng Zhou",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Noodles_with_soy_bean_paste.jpg"
+ },
+ "es-lammtopf": {
+  "t": "Lammfeuertopf in Peking",
+  "w": 800,
+  "h": 533,
+  "a": "N509FZ",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Instant-boiled_mutton_hot_pot_at_Yangfang_Shengli_(20200111153612).jpg"
+ },
+ "es-jianbing": {
+  "t": "Jianbing",
+  "w": 800,
+  "h": 561,
+  "a": "Xrdtj",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Jianbing_Guozi_20180623.jpg"
+ },
+ "es-jingjiang": {
+  "t": "Fleischstreifen in süßer Soße",
+  "w": 800,
+  "h": 536,
+  "a": "Дмитрий Журавлев (dejur)",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E4%BA%AC%E9%85%B1%E8%82%89%E4%B8%9D.jpg"
+ },
+ "es-gongbao": {
+  "t": "Gongbao Jiding, hier in Shanghai",
+  "w": 800,
+  "h": 532,
+  "a": "Steven G. Johnson",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Kung-pao-shanghai.jpg"
+ },
+ "es-luzhu": {
+  "t": "Luzhu Huoshao",
+  "w": 800,
+  "h": 533,
+  "a": "N509FZ",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Luzhu_Huoshao_(20191024192103).jpg"
+ },
+ "es-luedagun": {
+  "t": "Lüdagun",
+  "w": 800,
+  "h": 600,
+  "a": "ZhengZhou",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Lyu_Da_Gun.jpg"
+ },
+ "es-tanghulu": {
+  "t": "Kandierte Weißdornfrüchte",
+  "w": 800,
+  "h": 533,
+  "a": "Popo le Chien",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:TangHuLu.JPG"
+ },
+ "es-daoxiao": {
+  "t": "Daoxiaomian, hier in Peking",
+  "w": 800,
+  "h": 533,
+  "a": "N509FZ",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Daoxiaomian_at_Beixinqiao,_Beijing_(20201011183536).jpg"
+ },
+ "es-shaomai": {
+  "t": "Shaomai mit Lamm und Lauch, hier in Peking",
+  "w": 800,
+  "h": 533,
+  "a": "N509FZ",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Shaomai_stuffed_with_mutton_and_scallion_at_Kui_Sheng_Ge,_Liudaokou_(20220808115101).jpg"
+ },
+ "es-youmian": {
+  "t": "Röllchen aus Hafermehl mit zwei Soßen",
+  "w": 800,
+  "h": 558,
+  "a": "N509FZ",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Oat_noodle_rolls_served_in_Beijing_(20170406174236).jpg"
+ },
+ "es-yangza": {
+  "t": "Suppe mit Lamm-Innereien",
+  "w": 800,
+  "h": 800,
+  "a": "Charlieduan",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Yang_Za_Sui.jpg"
+ },
+ "es-liangfen": {
+  "t": "Liangfen mit Chili, hier in einem uigurischen Lokal in Peking",
+  "w": 800,
+  "h": 533,
+  "a": "N509FZ",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Liangfen_at_Moon_G%C3%BClhan_Restaurant,_Beijing_(20230318121632).jpg"
+ },
+ "es-kupfertopf": {
+  "t": "Kupfertopf aus Shanxi",
+  "w": 800,
+  "h": 600,
+  "a": "Liuxingy",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E6%A6%86%E6%AC%A1_%E5%85%A8%E7%9B%9B%E5%9B%AD%E4%B9%8B%E4%BB%80%E9%94%A6%E9%93%9C%E7%81%AB%E9%94%85.jpg"
+ },
+ "es-guoyourou": {
+  "t": "Guoyourou in Shanxi",
+  "w": 800,
+  "h": 600,
+  "a": "Liuxingy",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E6%A6%86%E6%AC%A1_%E5%85%A8%E7%9B%9B%E5%9B%AD%E4%B9%8B%E8%83%A1%E5%B8%88%E5%82%85%E8%BF%87%E6%B2%B9%E8%82%89.jpg"
+ },
+ "es-tutou": {
+  "t": "Ein Stand mit Kaninchenköpfen, hier in Chengdu",
+  "w": 800,
+  "h": 533,
+  "a": "JianEn Yu",
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Chengdu_travel_033_(36023201702).jpg"
+ },
+ "es-shaji": {
+  "t": "Sanddornsaft, links pur, rechts verdünnt",
+  "w": 800,
+  "h": 800,
+  "a": "François Nguyen",
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Original_sea_buckthorn_juice_and_5-times_diluted_sea_buckthorn_juice.jpg"
+ },
+ "es-liangpi": {
+  "t": "Liangpi",
+  "w": 800,
+  "h": 800,
+  "a": "ウィキ太郎 ( Wiki Taro )",
+  "l": "gemeinfrei",
+  "lu": null,
+  "s": "https://commons.wikimedia.org/wiki/File:Shanxi_Liangpi_%E9%99%95%E8%A5%BF_%E5%87%89%E7%9A%AE.jpg"
+ },
+ "es-saozi": {
+  "t": "Saozimian",
+  "w": 597,
+  "h": 800,
+  "a": "Fox Wu from Baden-Baden, Germany",
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:%E8%87%8A%E5%AD%90%E9%9D%A2_(5238596939).jpg"
+ },
+ "es-huluji": {
+  "t": "Kürbishuhn",
+  "w": 800,
+  "h": 533,
+  "a": "N509FZ",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Huluji_at_CHANG_AN_G,_Beijing_Xibeiwang_MIXC_One_(20240601111947).jpg"
+ },
+ "es-guantang": {
+  "t": "Suppenbrötchen",
+  "w": 800,
+  "h": 600,
+  "a": "Qianeal",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Steamed_Soup_dumplings.jpg"
+ },
+ "es-spiesse": {
+  "t": "Lammspieße auf dem Grill",
+  "w": 800,
+  "h": 600,
+  "a": "SoHome Jacaranda Lilau",
+  "l": "gemeinfrei",
+  "lu": null,
+  "s": "https://commons.wikimedia.org/wiki/File:Barbecued_lamb_sticks.jpg"
+ },
+ "es-hulatang": {
+  "t": "Pfeffersuppe mit Fleischbällchen aus Xi’an",
+  "w": 800,
+  "h": 600,
+  "a": "沈澄心",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E5%AE%89%E8%82%89%E4%B8%B8%E8%83%A1%E8%BE%A3%E6%B1%A4_20240806.jpg"
+ },
+ "es-mapo": {
+  "t": "Mapo Tofu",
+  "w": 800,
+  "h": 600,
+  "a": "ZhengZhou",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Chen_Mapo_Tofu.jpg"
+ },
+ "es-dandan": {
+  "t": "Dandan-Nudeln in Chengdu",
+  "w": 800,
+  "h": 533,
+  "a": "N509FZ",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Dandanmian_in_Chengdu_(20180218142856).jpg"
+ },
+ "es-yuanyang": {
+  "t": "Geteilter Feuertopf in Chengdu",
+  "w": 800,
+  "h": 600,
+  "a": "Jpatokal",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Chengdu_double_hotpot.jpg"
+ },
+ "es-huiguo": {
+  "t": "Zweimal gegartes Fleisch in Chengdu",
+  "w": 800,
+  "h": 600,
+  "a": "Alpha from Melbourne, Australia",
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Twice-cooked_Pork_%E5%9B%9E%E9%94%85%E8%82%89_(1648213963).jpg"
+ },
+ "es-fuqi": {
+  "t": "Fuqi Feipian",
+  "w": 800,
+  "h": 600,
+  "a": "ZhengZhou",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Fuqi_Feipian.jpg"
+ },
+ "es-koushui": {
+  "t": "Speichelhuhn",
+  "w": 800,
+  "h": 600,
+  "a": "Liu Nan",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Koushuiji.jpg"
+ },
+ "es-zhong": {
+  "t": "Zhongs Teigtaschen in Chengdu",
+  "w": 800,
+  "h": 800,
+  "a": "유신예",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Chengdu_Zhong_Dumpling(Zhong_Jiaozi).jpg"
+ },
+ "es-chaoshou": {
+  "t": "Teigtaschen in klarer Brühe",
+  "w": 800,
+  "h": 599,
+  "a": "ZhengZhou",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Clear_Broth_Wontons.jpg"
+ },
+ "es-zhangcha": {
+  "t": "Geräucherte Ente mit Dampfbrötchen, hier in Peking",
+  "w": 800,
+  "h": 533,
+  "a": "N509FZ",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Zhangcha_Duck_at_Restaurant_Zen,_Qianmen_(20211008185323).jpg"
+ },
+ "es-sandapao": {
+  "t": "Drei große Kanonen in Chengdu",
+  "w": 800,
+  "h": 533,
+  "a": "JianEn Yu",
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Chengdu_travel_037_(36057415511).jpg"
+ },
+ "es-tomate": {
+  "t": "Tomaten mit Rührei",
+  "w": 800,
+  "h": 600,
+  "a": "Huangdan2060",
+  "l": "CC BY 3.0",
+  "lu": "https://creativecommons.org/licenses/by/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Hunan_cuisine,_stir-fried_tomato_with_eggs.jpg"
+ },
+ "es-gemuese": {
+  "t": "Gebratener Wasserspinat",
+  "w": 800,
+  "h": 600,
+  "a": "pelican from Tokyo, Japan",
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Fried_chinese_green_vegetable_(5673670357).jpg"
+ },
+ "es-chaofan": {
+  "t": "Gebratener Reis mit Ei",
+  "w": 800,
+  "h": 600,
+  "a": "ProjectManhattan",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Egg_fried_rice.jpg"
+ },
+ "es-reis": {
+  "t": "Gedämpfter Reis, hier in Kunming",
+  "w": 800,
+  "h": 533,
+  "a": "Steve Evans",
+  "l": "CC BY 3.0",
+  "lu": "https://creativecommons.org/licenses/by/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Serving_rice,_Kunming.jpg"
+ },
+ "es-t-jasmin": {
+  "t": "Jasmintee, trocken",
+  "w": 800,
+  "h": 800,
+  "a": "Fumikas Sagisavas",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Dried_jasmine_tea.jpg"
+ },
+ "es-t-schale": {
+  "t": "Tee vom Stand des Lao-She-Teehauses in Peking",
+  "w": 800,
+  "h": 533,
+  "a": "N509FZ",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:2-cent_stall_tea_at_Laoshe_Teahouse_(20200907153108).jpg"
+ },
+ "es-t-longjing": {
+  "t": "Drachenbrunnentee in der Deckelschale",
+  "w": 800,
+  "h": 800,
+  "a": "Difference engine",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Longjing_tea_steeping_in_gaiwan.jpg"
+ },
+ "es-t-kuqiao": {
+  "t": "Buchweizentee im Becher",
+  "w": 800,
+  "h": 800,
+  "a": "Fumikas Sagisavas",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Buckwheat_tea_in_stainless_steel_cup.jpg"
+ },
+ "es-t-milch": {
+  "t": "Mongolischer Milchtee",
+  "w": 800,
+  "h": 651,
+  "a": "Mizu_Basyo",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Suutei_tsai.jpg"
+ },
+ "es-t-fu": {
+  "t": "Aufgegossener Fu-Tee, hier aus Anhua in Hunan",
+  "w": 800,
+  "h": 800,
+  "a": "Kasuga",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Brewed_Anhua_Fuzhuan_Fermented_Tea.jpg"
+ },
+ "es-t-babao": {
+  "t": "Tee mit Datteln und Goji-Beeren",
+  "w": 800,
+  "h": 586,
+  "a": "Brücke-Osteuropa",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:San_pao_tai.jpg"
+ },
+ "es-t-zhuyeqing": {
+  "t": "Zhuyeqing, trocken",
+  "w": 800,
+  "h": 533,
+  "a": "CEphoto, Uwe Aranas",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Zhu-Ye-Qing-Tea-03.jpg"
+ },
+ "es-t-huangya": {
+  "t": "Gelber Tee, trocken",
+  "w": 800,
+  "h": 600,
+  "a": "KirillK",
+  "l": "CC0",
+  "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "s": "https://commons.wikimedia.org/wiki/File:Gaiwan-yellow-tea-huang-ya.jpg"
+ },
+ "es-t-schwarz": {
+  "t": "Schwarzer Tee aus Keemun",
+  "w": 800,
+  "h": 600,
+  "a": "cyclonebill",
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Keemun.jpg"
+ },
+ "es-t-oolong": {
+  "t": "Oolong aus Fujian, trocken und aufgegossen",
+  "w": 800,
+  "h": 600,
+  "a": "Quelcrime",
+  "l": "gemeinfrei",
+  "lu": null,
+  "s": "https://commons.wikimedia.org/wiki/File:Tieguanyin2.jpg"
+ },
+ "es-t-puer": {
+  "t": "Pu-Erh in der Glastasse",
+  "w": 600,
+  "h": 480,
+  "a": "PanShiBo",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Puer_Tea.jpg"
+ },
+ "es-t-chrys": {
+  "t": "Chrysanthementee",
+  "w": 800,
+  "h": 600,
+  "a": "Taman Renyah",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Chrysanthemum_tea.JPG"
+ },
+ "es-t-bubble": {
+  "t": "Milchtee mit Tapiokaperlen",
+  "w": 600,
+  "h": 800,
+  "a": "Oqmilteashop",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "s": "https://commons.wikimedia.org/wiki/File:Classic_bubble_tea.jpg"
  }
 };

@@ -1,4 +1,4 @@
-/* Praktisches für unterwegs: Epochen der Stationen, Adressen für den Fahrer, Buchungen, Speisekarten, Zug und U-Bahn.
+/* Praktisches für unterwegs: Epochen der Stationen, Adressen für den Fahrer, Buchungen, Speisekarten, Tee, Zug und U-Bahn.
    Die Seiten dazu baut js/unterwegs.js. */
 
 /* Epochen wie in ../js/daten-reiche.js: id: [Name, Jahre, gleichzeitig in Europa, Farbe] */
@@ -105,61 +105,108 @@ RF.buchen = [
   { id: 'dujiangyan', n: 'Dujiangyan', rat: 3, t: 'Online mit Reisepass.' }
 ];
 
-/* Speisekarten: [Zeichen, Pinyin, Name, Beschreibung, Fleisch oder '', Schärfe 0–3] */
+/* Speisekarten: [Zeichen, Pinyin, Name, Beschreibung, Fleisch oder '', Schärfe 0–3, Bild] */
 RF.speisen = {
   peking: [
-    ['北京烤鸭', 'Běijīng kǎoyā', 'Peking-Ente', 'Knusprige Haut und Fleisch, eingerollt in dünne Pfannkuchen mit Lauch und süßer Soße.', 'Ente', 0],
-    ['炸酱面', 'zhájiàngmiàn', 'Nudeln mit Bohnenpaste', 'Dicke Nudeln, dunkle salzige Soße, rohe Gurke. Selbst mischen.', 'Schwein', 0],
-    ['涮羊肉', 'shuàn yángròu', 'Lammfeuertopf', 'Hauchdünnes Lamm, kurz in heißes Wasser getaucht, dazu Sesamsoße.', 'Lamm', 0],
-    ['煎饼果子', 'jiānbing guǒzi', 'Gefüllter Crêpe', 'Frühstück von der Straße: Ei, Kräuter und ein knuspriges Blatt Teig. Sag „bú yào là“, wenn du keine Chilisoße willst.', '', 1],
-    ['京酱肉丝', 'jīngjiàng ròusī', 'Fleischstreifen in süßer Soße', 'Mit Lauch, zum Einrollen in Tofublätter oder Pfannkuchen.', 'Schwein', 0],
-    ['宫保鸡丁', 'gōngbǎo jīdīng', 'Huhn mit Erdnüssen', 'Süß-sauer und leicht scharf. Kommt aus Sichuan, gibt es überall.', 'Huhn', 1],
-    ['卤煮火烧', 'lǔzhǔ huǒshao', 'Innereien-Eintopf mit Brot', 'Altes Arbeiteressen. Für Mutige.', 'Schwein, Innereien', 0],
-    ['豆汁', 'dòuzhī', 'Saurer Bohnentrank', 'Riecht streng, schmeckt sauer. Alte Pekinger lieben ihn, fast alle anderen nicht.', '', 0],
-    ['驴打滚', 'lǘdǎgǔn', '„Esel, der sich wälzt“', 'Süße Klebreisrolle mit roten Bohnen, in Sojamehl gewendet. Kein Esel drin.', '', 0],
-    ['冰糖葫芦', 'bīngtáng húlu', 'Kandierte Weißdornfrüchte', 'Am Spieß, außen Zucker, innen sauer. Vorsicht, manche haben Kerne.', '', 0]
+    ['北京烤鸭', 'Běijīng kǎoyā', 'Peking-Ente', 'Knusprige Haut und Fleisch, eingerollt in dünne Pfannkuchen mit Lauch und süßer Soße.', 'Ente', 0, 'es-ente'],
+    ['炸酱面', 'zhájiàngmiàn', 'Nudeln mit Bohnenpaste', 'Dicke Nudeln, dunkle salzige Soße, rohe Gurke. Selbst mischen.', 'Schwein', 0, 'es-zhajiang'],
+    ['涮羊肉', 'shuàn yángròu', 'Lammfeuertopf', 'Hauchdünnes Lamm, kurz in heißes Wasser getaucht, dazu Sesamsoße.', 'Lamm', 0, 'es-lammtopf'],
+    ['煎饼果子', 'jiānbing guǒzi', 'Gefüllter Crêpe', 'Frühstück von der Straße: Ei, Kräuter und ein knuspriges Blatt Teig. Sag „bú yào là“, wenn du keine Chilisoße willst.', '', 1, 'es-jianbing'],
+    ['京酱肉丝', 'jīngjiàng ròusī', 'Fleischstreifen in süßer Soße', 'Mit Lauch, zum Einrollen in Tofublätter oder Pfannkuchen.', 'Schwein', 0, 'es-jingjiang'],
+    ['宫保鸡丁', 'gōngbǎo jīdīng', 'Huhn mit Erdnüssen', 'Süß-sauer und leicht scharf. Kommt aus Sichuan, gibt es überall.', 'Huhn', 1, 'es-gongbao'],
+    ['卤煮火烧', 'lǔzhǔ huǒshao', 'Innereien-Eintopf mit Brot', 'Altes Arbeiteressen. Für Mutige.', 'Schwein, Innereien', 0, 'es-luzhu'],
+    ['豆汁', 'dòuzhī', 'Saurer Bohnentrank', 'Riecht streng, schmeckt sauer. Alte Pekinger lieben ihn, fast alle anderen nicht.', '', 0, 'hu-douzhi'],
+    ['驴打滚', 'lǘdǎgǔn', '„Esel, der sich wälzt“', 'Süße Klebreisrolle mit roten Bohnen, in Sojamehl gewendet. Kein Esel drin.', '', 0, 'es-luedagun'],
+    ['冰糖葫芦', 'bīngtáng húlu', 'Kandierte Weißdornfrüchte', 'Am Spieß, außen Zucker, innen sauer. Vorsicht, manche haben Kerne.', '', 0, 'es-tanghulu']
   ],
   datong: [
-    ['刀削面', 'dāoxiāomiàn', 'Messernudeln', 'Vom Teigblock direkt ins Wasser geschnitten, mit Fleischsoße. Essig dazu.', 'Schwein', 0],
-    ['百花烧卖', 'bǎihuā shāomài', 'Teigtaschen wie Blüten', 'Oben offen und gekräuselt, gefüllt mit Lamm.', 'Lamm', 0],
-    ['莜面', 'yóumiàn', 'Nudeln aus Hafermehl', 'Kleine Röllchen im Dampfkorb, zum Dippen in Lamm- oder Gemüsesoße.', 'je nach Soße', 0],
-    ['羊杂', 'yángzá', 'Lamm-Innereien', 'Kräftige Suppe, oft zum Frühstück, mit Chili-Öl.', 'Lamm, Innereien', 1],
-    ['浑源凉粉', 'Húnyuán liángfěn', 'Kalte Stärkenudeln', 'Glasig und glatt, mit Essig, Chili und knusprigen Bohnen. Spezialität vom Ort am Hängenden Kloster.', '', 2],
-    ['铜火锅', 'tóng huǒguō', 'Feuertopf aus Kupfer', 'Schicht für Schicht gefüllt, in der Mitte glüht die Kohle.', 'Lamm oder Schwein', 0],
-    ['过油肉', 'guòyóuròu', 'Kurz gebratenes Fleisch', 'Mit Essig, Pilzen und Knoblauch. Der Klassiker aus Shanxi.', 'Schwein', 0],
-    ['黄糕', 'huánggāo', 'Klebriger Hirsekuchen', 'Man taucht ihn in Soße und schluckt ihn fast ohne zu kauen. Macht lange satt.', '', 0],
-    ['兔头', 'tùtóu', 'Kaninchenkopf', 'Geschmort, zum Abnagen. Für Mutige.', 'Kaninchen', 1],
-    ['沙棘汁', 'shājízhī', 'Sanddornsaft', 'Sauer, fruchtig, orange. Gut zu fettem Essen.', '', 0]
+    ['刀削面', 'dāoxiāomiàn', 'Messernudeln', 'Vom Teigblock direkt ins Wasser geschnitten, mit Fleischsoße. Essig dazu.', 'Schwein', 0, 'es-daoxiao'],
+    ['百花烧卖', 'bǎihuā shāomài', 'Teigtaschen wie Blüten', 'Oben offen und gekräuselt, gefüllt mit Lamm.', 'Lamm', 0, 'es-shaomai'],
+    ['莜面', 'yóumiàn', 'Nudeln aus Hafermehl', 'Kleine Röllchen im Dampfkorb, zum Dippen in Lamm- oder Gemüsesoße.', 'je nach Soße', 0, 'es-youmian'],
+    ['羊杂', 'yángzá', 'Lamm-Innereien', 'Kräftige Suppe, oft zum Frühstück, mit Chili-Öl.', 'Lamm, Innereien', 1, 'es-yangza'],
+    ['浑源凉粉', 'Húnyuán liángfěn', 'Kalte Stärkenudeln', 'Glasig und glatt, mit Essig, Chili und knusprigen Bohnen. Spezialität vom Ort am Hängenden Kloster.', '', 2, 'es-liangfen'],
+    ['铜火锅', 'tóng huǒguō', 'Feuertopf aus Kupfer', 'Schicht für Schicht gefüllt, in der Mitte glüht die Kohle.', 'Lamm oder Schwein', 0, 'es-kupfertopf'],
+    ['过油肉', 'guòyóuròu', 'Kurz gebratenes Fleisch', 'Mit Essig, Pilzen und Knoblauch. Der Klassiker aus Shanxi.', 'Schwein', 0, 'es-guoyourou'],
+    ['黄糕', 'huánggāo', 'Klebriger Hirsekuchen', 'Man taucht ihn in Soße und schluckt ihn fast ohne zu kauen. Macht lange satt.', '', 0, ''],
+    ['兔头', 'tùtóu', 'Kaninchenkopf', 'Geschmort, zum Abnagen. Für Mutige.', 'Kaninchen', 1, 'es-tutou'],
+    ['沙棘汁', 'shājízhī', 'Sanddornsaft', 'Sauer, fruchtig, orange. Gut zu fettem Essen.', '', 0, 'es-shaji']
   ],
   xian: [
-    ['肉夹馍', 'ròujiāmó', 'Fladenbrot mit Fleisch', 'Lange geschmort und fein gehackt. Im Muslimischen Viertel mit Rind (牛肉夹馍).', 'Schwein', 0],
-    ['羊肉泡馍', 'yángròu pàomó', 'Lammsuppe mit Brot', 'Du zerpflückst das Brot selbst, so klein wie Erbsen. Dann gießt die Küche Suppe darauf.', 'Lamm', 0],
-    ['油泼面', 'yóupōmiàn', 'Nudeln mit heißem Öl', 'Breit wie ein Gürtel. Chili und Knoblauch werden mit zischendem Öl übergossen. Oft heißen sie Biangbiang.', '', 2],
-    ['凉皮', 'liángpí', 'Kalte Reis- oder Weizennudeln', 'Mit Essig, Gurke und Chili-Öl. Gut an warmen Tagen.', '', 2],
-    ['臊子面', 'sàozimiàn', 'Nudeln in saurer Brühe', 'Dünne Nudeln, viel Brühe, kleine Fleischwürfel.', 'Schwein', 2],
-    ['葫芦鸡', 'húlujī', 'Kürbishuhn', 'Erst gekocht, dann gedämpft, dann knusprig gebraten. Angeblich ein Rezept der Tang-Zeit.', 'Huhn', 0],
-    ['灌汤包', 'guàntāngbāo', 'Suppenbrötchen', 'Teigtaschen mit heißer Brühe innen. Erst ein Loch beißen, dann trinken. Im Viertel mit Rind oder Lamm.', 'Rind oder Lamm', 0],
-    ['羊肉串', 'yángròuchuàn', 'Lammspieße', 'Vom Holzkohlegrill, mit Kreuzkümmel und Chili.', 'Lamm', 1],
-    ['胡辣汤', 'húlàtāng', 'Pfeffersuppe', 'Dickes Frühstück mit Gemüse und Fleischbällchen. Pfeffer, kein Chili.', 'Rind', 2],
-    ['甑糕', 'zènggāo', 'Klebreis mit Datteln', 'Süß, stundenlang gedämpft. In Xi’an sagt man „jìnggāo“.', '', 0]
+    ['肉夹馍', 'ròujiāmó', 'Fladenbrot mit Fleisch', 'Lange geschmort und fein gehackt. Im Muslimischen Viertel mit Rind (牛肉夹馍).', 'Schwein', 0, 'mv-roujiamo'],
+    ['羊肉泡馍', 'yángròu pàomó', 'Lammsuppe mit Brot', 'Du zerpflückst das Brot selbst, so klein wie Erbsen. Dann gießt die Küche Suppe darauf.', 'Lamm', 0, 'mv-paomo'],
+    ['油泼面', 'yóupōmiàn', 'Nudeln mit heißem Öl', 'Breit wie ein Gürtel. Chili und Knoblauch werden mit zischendem Öl übergossen. Oft heißen sie Biangbiang.', '', 2, 'mv-biang'],
+    ['凉皮', 'liángpí', 'Kalte Reis- oder Weizennudeln', 'Mit Essig, Gurke und Chili-Öl. Gut an warmen Tagen.', '', 2, 'es-liangpi'],
+    ['臊子面', 'sàozimiàn', 'Nudeln in saurer Brühe', 'Dünne Nudeln, viel Brühe, kleine Fleischwürfel.', 'Schwein', 2, 'es-saozi'],
+    ['葫芦鸡', 'húlujī', 'Kürbishuhn', 'Erst gekocht, dann gedämpft, dann knusprig gebraten. Angeblich ein Rezept der Tang-Zeit.', 'Huhn', 0, 'es-huluji'],
+    ['灌汤包', 'guàntāngbāo', 'Suppenbrötchen', 'Teigtaschen mit heißer Brühe innen. Erst ein Loch beißen, dann trinken. Im Viertel mit Rind oder Lamm.', 'Rind oder Lamm', 0, 'es-guantang'],
+    ['羊肉串', 'yángròuchuàn', 'Lammspieße', 'Vom Holzkohlegrill, mit Kreuzkümmel und Chili.', 'Lamm', 1, 'es-spiesse'],
+    ['胡辣汤', 'húlàtāng', 'Pfeffersuppe', 'Dickes Frühstück mit Gemüse und Fleischbällchen. Pfeffer, kein Chili.', 'Rind', 2, 'es-hulatang'],
+    ['甑糕', 'zènggāo', 'Klebreis mit Datteln', 'Süß, stundenlang gedämpft. In Xi’an sagt man „jìnggāo“.', '', 0, '']
   ],
   chengdu: [
-    ['麻婆豆腐', 'mápó dòufu', 'Mapo Tofu', 'Weicher Tofu in roter Soße. Brennt und kribbelt zugleich.', 'etwas Rind', 3],
-    ['担担面', 'dàndànmiàn', 'Dandan-Nudeln', 'Kleine Schale, Soße am Boden, gut mischen. Oft mit Erdnüssen.', 'etwas Schwein', 2],
-    ['鸳鸯锅', 'yuānyāngguō', 'Feuertopf mit zwei Hälften', 'Eine Seite rot und scharf, eine mild. Das Fleisch bestellst du dazu.', 'nach Wahl', 3],
-    ['回锅肉', 'huíguōròu', 'Zweimal gegartes Fleisch', 'Erst gekocht, dann im Wok mit Lauch und Bohnenpaste.', 'Schwein', 2],
-    ['夫妻肺片', 'fūqī fèipiàn', '„Lungenscheiben des Ehepaars“', 'Kaltes Rindfleisch und Innereien in Chili-Öl. Lunge ist heute keine mehr drin.', 'Rind, Innereien', 3],
-    ['口水鸡', 'kǒushuǐjī', '„Speichelhuhn“', 'Kaltes Huhn in Chili-Öl. Der Name meint, dass einem das Wasser im Mund zusammenläuft.', 'Huhn', 3],
-    ['钟水饺', 'Zhōng shuǐjiǎo', 'Zhongs Teigtaschen', 'In süßlicher Soße mit Chili-Öl und Knoblauch.', 'Schwein', 1],
-    ['清汤抄手', 'qīngtāng chāoshǒu', 'Teigtaschen in klarer Brühe', 'Die milde Wahl. „Hóngyóu“ (红油) heißt dagegen: in Chili-Öl.', 'Schwein', 0],
-    ['樟茶鸭', 'zhāngcháyā', 'Geräucherte Ente', 'Über Tee und Kampferholz geräuchert, dann knusprig gebraten.', 'Ente', 0],
-    ['三大炮', 'sāndàpào', '„Drei große Kanonen“', 'Klebreisbälle, mit Krach in Sojamehl geworfen, mit Zuckersirup.', '', 0]
+    ['麻婆豆腐', 'mápó dòufu', 'Mapo Tofu', 'Weicher Tofu in roter Soße. Brennt und kribbelt zugleich.', 'etwas Rind', 3, 'es-mapo'],
+    ['担担面', 'dàndànmiàn', 'Dandan-Nudeln', 'Kleine Schale, Soße am Boden, gut mischen. Oft mit Erdnüssen.', 'etwas Schwein', 2, 'es-dandan'],
+    ['鸳鸯锅', 'yuānyāngguō', 'Feuertopf mit zwei Hälften', 'Eine Seite rot und scharf, eine mild. Das Fleisch bestellst du dazu.', 'nach Wahl', 3, 'es-yuanyang'],
+    ['回锅肉', 'huíguōròu', 'Zweimal gegartes Fleisch', 'Erst gekocht, dann im Wok mit Lauch und Bohnenpaste.', 'Schwein', 2, 'es-huiguo'],
+    ['夫妻肺片', 'fūqī fèipiàn', '„Lungenscheiben des Ehepaars“', 'Kaltes Rindfleisch und Innereien in Chili-Öl. Lunge ist heute keine mehr drin.', 'Rind, Innereien', 3, 'es-fuqi'],
+    ['口水鸡', 'kǒushuǐjī', '„Speichelhuhn“', 'Kaltes Huhn in Chili-Öl. Der Name meint, dass einem das Wasser im Mund zusammenläuft.', 'Huhn', 3, 'es-koushui'],
+    ['钟水饺', 'Zhōng shuǐjiǎo', 'Zhongs Teigtaschen', 'In süßlicher Soße mit Chili-Öl und Knoblauch.', 'Schwein', 1, 'es-zhong'],
+    ['清汤抄手', 'qīngtāng chāoshǒu', 'Teigtaschen in klarer Brühe', 'Die milde Wahl. „Hóngyóu“ (红油) heißt dagegen: in Chili-Öl.', 'Schwein', 0, 'es-chaoshou'],
+    ['樟茶鸭', 'zhāngcháyā', 'Geräucherte Ente', 'Über Tee und Kampferholz geräuchert, dann knusprig gebraten.', 'Ente', 0, 'es-zhangcha'],
+    ['三大炮', 'sāndàpào', '„Drei große Kanonen“', 'Klebreisbälle, mit Krach in Sojamehl geworfen, mit Zuckersirup.', '', 0, 'es-sandapao']
   ],
   ueberall: [
-    ['番茄炒蛋', 'fānqié chǎodàn', 'Tomaten mit Rührei', 'Leicht süß. Gibt es fast überall.', '', 0],
-    ['炒青菜', 'chǎo qīngcài', 'Gebratenes grünes Gemüse', 'Mit Knoblauch. Was gerade frisch ist.', '', 0],
-    ['蛋炒饭', 'dàn chǎofàn', 'Gebratener Reis mit Ei', 'Manchmal mit kleinen Schinkenwürfeln.', '', 0],
-    ['米饭', 'mǐfàn', 'Reis', 'Musst du meist extra bestellen. Er kommt oft zuletzt.', '', 0]
+    ['番茄炒蛋', 'fānqié chǎodàn', 'Tomaten mit Rührei', 'Leicht süß. Gibt es fast überall.', '', 0, 'es-tomate'],
+    ['炒青菜', 'chǎo qīngcài', 'Gebratenes grünes Gemüse', 'Mit Knoblauch. Was gerade frisch ist.', '', 0, 'es-gemuese'],
+    ['蛋炒饭', 'dàn chǎofàn', 'Gebratener Reis mit Ei', 'Manchmal mit kleinen Schinkenwürfeln.', '', 0, 'es-chaofan'],
+    ['米饭', 'mǐfàn', 'Reis', 'Musst du meist extra bestellen. Er kommt oft zuletzt.', '', 0, 'es-reis']
+  ]
+};
+/* Tee: [Zeichen, Pinyin, Name, Text, Art, Koffein (1 = ja), Bild]. links: Stationen, die dazu passen. */
+RF.tee = {
+  peking: [
+    ['茉莉花茶', 'mòlìhuāchá', 'Jasmintee', 'Der Tee der Pekinger. Grüner Tee, der den Duft frischer Jasminblüten aufgenommen hat.', 'Grüner Tee mit Blütenduft', 1, 'es-t-jasmin'],
+    ['大碗茶', 'dàwǎnchá', 'Tee aus der großen Schale', 'Einfacher, kräftiger Tee. Früher tranken ihn Kutscher und Händler im Stehen am Straßenrand.', 'Meist Jasmintee', 1, 'es-t-schale'],
+    ['龙井茶', 'lóngjǐngchá', 'Drachenbrunnentee', 'Flache Blätter, mild und ein wenig nussig. Er kommt aus Hangzhou und steht hier auf fast jeder guten Teekarte. Im März ist es meist noch die Ernte vom Vorjahr.', 'Grüner Tee', 1, 'es-t-longjing']
+  ],
+  datong: [
+    ['苦荞茶', 'kǔqiáochá', 'Buchweizentee', 'Geröstete Körner, schmeckt nach Brot und Nüssen. Der bittere Buchweizen wächst auch im Umland von Datong.', 'Getreide, kein echter Tee', 0, 'es-t-kuqiao'],
+    ['黄芪茶', 'huángqíchá', 'Tragantwurzeltee', 'Leicht süß und erdig. Die Wurzel stammt vom Hengshan, dem Berg am Hängenden Kloster, und gilt in China als Heilpflanze. Wer Medikamente nimmt oder schwanger ist, lässt ihn besser weg.', 'Wurzel, kein echter Tee', 0, ''],
+    ['咸奶茶', 'xián nǎichá', 'Salziger Milchtee', 'Schwarzer Ziegeltee mit Milch und Salz, wie ihn die Mongolen trinken. Die Innere Mongolei beginnt gleich hinter der Großen Mauer. Such ihn in mongolischen Lokalen.', 'Dunkler Tee mit Milch', 1, 'es-t-milch']
+  ],
+  xian: [
+    ['泾阳茯茶', 'Jīngyáng fúchá', 'Fu-Tee aus Jingyang', 'Zu einem Ziegel gepresst und nachgereift, mild und dunkel. Er stammt aus einem Ort gleich nördlich von Xi’an und passt gut zu fettem Lamm. Die gelben Punkte darin heißen „goldene Blüten“. Das ist ein Edelpilz und gewollt.', 'Dunkler Tee', 1, 'es-t-fu'],
+    ['八宝茶', 'bābǎochá', 'Tee der acht Schätze', 'Mit Datteln, Goji-Beeren, Trockenfrüchten und Kandiszucker. Vor allem die muslimischen Hui trinken ihn. Er schmeckt süß.', 'Tee mit Früchten', 1, 'es-t-babao'],
+    ['汉中仙毫', 'Hànzhōng xiānháo', 'Grüner Tee aus Hanzhong', 'Zart und frisch. Er wächst im Süden der Provinz, hinter dem Qinling-Gebirge.', 'Grüner Tee', 1, '']
+  ],
+  chengdu: [
+    ['碧潭飘雪', 'bìtán piāoxuě', '„Schnee auf grünem Teich“', 'Jasmintee, bei dem weiße Blüten obenauf schwimmen. Der Klassiker im Teehaus.', 'Grüner Tee mit Blütenduft', 1, ''],
+    ['竹叶青', 'zhúyèqīng', 'Bambusblatt-Tee', 'Schlanke Knospen vom Berg Emei, die im Glas senkrecht stehen. Mit Bambus hat er nur die Form gemeinsam. In Shanxi heißt ein Kräuterschnaps genauso.', 'Grüner Tee', 1, 'es-t-zhuyeqing'],
+    ['蒙顶甘露', 'Méngdǐng gānlù', '„Süßer Tau“ vom Mengding', 'Kleine, gerollte Blätter mit weißem Flaum. Weich und leicht süß. Er kommt von dem Teeberg, der auf deiner Route liegt.', 'Grüner Tee', 1, ''],
+    ['蒙顶黄芽', 'Méngdǐng huángyá', 'Gelber Tee vom Mengding', 'Reift ein paar Tage warm verpackt und verliert so alles Herbe. Selten und teurer.', 'Gelber Tee', 1, 'es-t-huangya']
+  ],
+  ueberall: [
+    ['绿茶', 'lǜchá', 'Grüner Tee', 'Frisch und leicht herb. Der häufigste Tee in China.', 'Grüner Tee', 1, 'te-gaiwan'],
+    ['红茶', 'hóngchá', '„Roter Tee“, unser Schwarztee', 'Er heißt nach der Farbe in der Tasse. Man trinkt ihn ohne Milch.', 'Schwarzer Tee', 1, 'es-t-schwarz'],
+    ['乌龙茶', 'wūlóngchá', 'Oolong', 'Halb grün, halb dunkel, oft blumig. Wird viele Male aufgegossen.', 'Oolong', 1, 'es-t-oolong'],
+    ['普洱茶', 'pǔ’ěrchá', 'Pu-Erh', 'Aus Yunnan. Dunkel, weich und erdig, gern nach schwerem Essen.', 'Dunkler Tee', 1, 'es-t-puer'],
+    ['菊花茶', 'júhuāchá', 'Chrysanthementee', 'Nur Blüten und heißes Wasser, manchmal mit Kandis. Gut am Abend.', 'Blüten, kein echter Tee', 0, 'es-t-chrys'],
+    ['珍珠奶茶', 'zhēnzhū nǎichá', 'Milchtee mit Perlen', 'Kalt oder warm, mit Kugeln aus Tapioka. Ab Werk sehr süß. „Wútáng“ (无糖) heißt ohne Zucker, „shǎotáng“ (少糖) mit wenig.', 'Schwarzer Tee mit Milch', 1, 'es-t-bubble']
+  ],
+  links: { chengdu: [['te-schale', 'So trinkst du aus der Deckelschale', 'Station in den Teehäusern'], ['mengdingshan', 'Teeberg Mengdingshan', 'Wo der Süße Tau wächst'], ['md-sorten', 'Ein Busch, sechs Farben', 'Warum es so viele Tees gibt']] },
+  regeln: [
+    ['Bestellen', 'Such dir eine Sorte aus und frag vorher nach dem Preis. Sagst du nur „chá“, bekommst du meist den einfachen Haustee.'],
+    ['Nachgießen', 'Die Blätter bleiben in der Kanne oder Schale. Man gießt mehrmals heißes Wasser nach, im Teehaus gehört das zum Preis.'],
+    ['Danke sagen', 'Schenkt dir jemand ein, klopf mit zwei Fingern leicht auf den Tisch.'],
+    ['Vorsicht', 'Laden dich Fremde auf der Straße zu einer Teezeremonie ein, geh nicht mit. Das ist eine bekannte Masche, vor allem in Peking. Am Ende steht eine sehr hohe Rechnung.']
+  ],
+  saetze: [
+    ['来一壶茶。', 'lái yì hú chá', 'Eine Kanne Tee, bitte'],
+    ['来一杯茶。', 'lái yì bēi chá', 'Eine Tasse Tee, bitte'],
+    ['请加点热水。', 'qǐng jiā diǎn rèshuǐ', 'Bitte heißes Wasser nachgießen'],
+    ['多少钱？', 'duōshao qián', 'Was kostet das?'],
+    ['有没有不含咖啡因的茶？', 'yǒu méiyǒu bù hán kāfēiyīn de chá', 'Haben Sie Tee ohne Koffein?'],
+    ['不要糖。', 'bú yào táng', 'Ohne Zucker']
   ]
 };
 /* Zeichen, an denen man auf jeder Karte etwas erkennt */

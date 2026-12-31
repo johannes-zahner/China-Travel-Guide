@@ -27,7 +27,7 @@
   const reich = t => esc(t).replace(/\{([^|]+)\|([^|]+)\|([^}]+)\}/g, (_, n, hz, py) => `<button class="name" data-sprich="${hz}" title="${hz} ${py}">${n}</button>`);
   const bild = (id, extra = '') => { const b = RF.bilder[id]; return b ? `<img src="bilder/${id}.webp" width="${b.w}" height="${b.h}" alt="${esc(b.t)}" ${extra}>` : ''; };
   const dl = (z, k = '') => `<dl class="${k}">${z.map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl>`;
-  RF.start({ esc, sprich, merk });
+  RF.start({ esc, sprich, merk, bild });
   const zeile = s => `<li><a href="#${s.id}"><span class="nr${gehoert.has(s.id) ? ' gehoert' : ''}">${stationen[s.id].nr}</span><span>${esc(s.n)}</span><small>${minuten(s.id)}</small></a></li>`;
   const ladeknopf = s => 'serviceWorker' in navigator && 'caches' in window && location.protocol !== 'file:' && window.isSecureContext && window.top === window
     ? `<section class="block"><div><h2>Offline mitnehmen</h2><button class="knopf zweit" id="laden" data-stadt="${s.id}">${esc(s.n)} herunterladen</button><p class="hinweis" id="ladestand" aria-live="polite"></p></div></section>` : '';
@@ -163,7 +163,7 @@
 
   /* ---- Offline: eine Stadt mit Bildern und Ton speichern ---- */
   const dateien = s => {
-    const l = Object.values(stationen).filter(x => x.stadt === s), b = new Set([s.bild, ...s.orte.map(([id]) => RF.orte[id]?.bild), ...l.flatMap(x => x.bild)].filter(Boolean));
+    const l = Object.values(stationen).filter(x => x.stadt === s), b = new Set([s.bild, ...s.orte.map(([id]) => RF.orte[id]?.bild), ...l.flatMap(x => x.bild), ...RF.kartenBilder(s.id)].filter(Boolean));
     return [...[...b].map(x => `bilder/${x}.webp`), ...l.filter(x => RF.ton[x.id]).map(x => tonDatei(x.id))];
   };
   const mb = s => Math.round(Object.values(stationen).filter(x => x.stadt === s).reduce((a, x) => a + (RF.ton[x.id]?.b || 0), 0) / 1e6 + 3);

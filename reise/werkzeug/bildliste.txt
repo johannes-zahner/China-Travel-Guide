@@ -267,3 +267,56 @@ wp-sanzang | Statue of Xuanzang in the Giant Wild Goose Pagoda, Xi'an.jpg | Xuan
 wp-lichter | Great Tang All Day Mall 51844-Xian (27740311750).jpg | Abends auf der Tang-Straße
 wp-qujiang | Tang Park Xian 3054.jpg | Der Pavillon der Purpurwolken bei Nacht
 wp-qinglong | 西安青龙寺-世界和平祈念塔.jpg | Im Tempel des Grünen Drachen
+# Speisekarten und Tee (Bild 7. Feld in RF.speisen und RF.tee, js/inhalt/unterwegs.js)
+es-ente | Peking duck by Mr Wabu in Beijing.jpg | Peking-Ente, in Scheiben geschnitten
+es-zhajiang | Noodles with soy bean paste.jpg | Zhajiangmian vor dem Mischen, die Soße extra
+es-lammtopf | Instant-boiled mutton hot pot at Yangfang Shengli (20200111153612).jpg | Lammfeuertopf in Peking
+es-jianbing | Jianbing Guozi 20180623.jpg | Jianbing
+es-jingjiang | 京酱肉丝.jpg | Fleischstreifen in süßer Soße
+es-gongbao | Kung-pao-shanghai.jpg | Gongbao Jiding, hier in Shanghai
+es-luzhu | Luzhu Huoshao (20191024192103).jpg | Luzhu Huoshao
+es-luedagun | Lyu Da Gun.jpg | Lüdagun
+es-tanghulu | TangHuLu.JPG | Kandierte Weißdornfrüchte
+es-daoxiao | Daoxiaomian at Beixinqiao, Beijing (20201011183536).jpg | Daoxiaomian, hier in Peking
+es-shaomai | Shaomai stuffed with mutton and scallion at Kui Sheng Ge, Liudaokou (20220808115101).jpg | Shaomai mit Lamm und Lauch, hier in Peking
+es-youmian | Oat noodle rolls served in Beijing (20170406174236).jpg | Röllchen aus Hafermehl mit zwei Soßen
+es-yangza | Yang Za Sui.jpg | Suppe mit Lamm-Innereien
+es-liangfen | Liangfen at Moon Gülhan Restaurant, Beijing (20230318121632).jpg | Liangfen mit Chili, hier in einem uigurischen Lokal in Peking
+es-kupfertopf | 榆次 全盛园之什锦铜火锅.jpg | Kupfertopf aus Shanxi
+es-guoyourou | 榆次 全盛园之胡师傅过油肉.jpg | Guoyourou in Shanxi
+es-tutou | Chengdu travel 033 (36023201702).jpg | Ein Stand mit Kaninchenköpfen, hier in Chengdu
+es-shaji | Original sea buckthorn juice and 5-times diluted sea buckthorn juice.jpg | Sanddornsaft, links pur, rechts verdünnt
+es-liangpi | Shanxi Liangpi 陕西 凉皮.jpg | Liangpi
+es-saozi | 臊子面 (5238596939).jpg | Saozimian
+es-huluji | Huluji at CHANG AN G, Beijing Xibeiwang MIXC One (20240601111947).jpg | Kürbishuhn
+es-guantang | Steamed Soup dumplings.jpg | Suppenbrötchen
+es-spiesse | Barbecued lamb sticks.jpg | Lammspieße auf dem Grill
+es-hulatang | 西安肉丸胡辣汤 20240806.jpg | Pfeffersuppe mit Fleischbällchen aus Xi’an
+es-mapo | Chen Mapo Tofu.jpg | Mapo Tofu
+es-dandan | Dandanmian in Chengdu (20180218142856).jpg | Dandan-Nudeln in Chengdu
+es-yuanyang | Chengdu double hotpot.jpg | Geteilter Feuertopf in Chengdu
+es-huiguo | Twice-cooked Pork 回锅肉 (1648213963).jpg | Zweimal gegartes Fleisch in Chengdu
+es-fuqi | Fuqi Feipian.jpg | Fuqi Feipian
+es-koushui | Koushuiji.jpg | Speichelhuhn
+es-zhong | Chengdu Zhong Dumpling(Zhong Jiaozi).jpg | Zhongs Teigtaschen in Chengdu
+es-chaoshou | Clear Broth Wontons.jpg | Teigtaschen in klarer Brühe
+es-zhangcha | Zhangcha Duck at Restaurant Zen, Qianmen (20211008185323).jpg | Geräucherte Ente mit Dampfbrötchen, hier in Peking
+es-sandapao | Chengdu travel 037 (36057415511).jpg | Drei große Kanonen in Chengdu
+es-tomate | Hunan cuisine, stir-fried tomato with eggs.jpg | Tomaten mit Rührei
+es-gemuese | Fried chinese green vegetable (5673670357).jpg | Gebratener Wasserspinat
+es-chaofan | Egg fried rice.jpg | Gebratener Reis mit Ei
+es-reis | Serving rice, Kunming.jpg | Gedämpfter Reis, hier in Kunming
+es-t-jasmin | Dried jasmine tea.jpg | Jasmintee, trocken
+es-t-schale | 2-cent stall tea at Laoshe Teahouse (20200907153108).jpg | Tee vom Stand des Lao-She-Teehauses in Peking
+es-t-longjing | Longjing tea steeping in gaiwan.jpg | Drachenbrunnentee in der Deckelschale
+es-t-kuqiao | Buckwheat tea in stainless steel cup.jpg | Buchweizentee im Becher
+es-t-milch | Suutei tsai.jpg | Mongolischer Milchtee
+es-t-fu | Brewed Anhua Fuzhuan Fermented Tea.jpg | Aufgegossener Fu-Tee, hier aus Anhua in Hunan
+es-t-babao | San pao tai.jpg | Tee mit Datteln und Goji-Beeren
+es-t-zhuyeqing | Zhu-Ye-Qing-Tea-03.jpg | Zhuyeqing, trocken
+es-t-huangya | Gaiwan-yellow-tea-huang-ya.jpg | Gelber Tee, trocken
+es-t-schwarz | Flickr - cyclonebill - Keemun.jpg | Schwarzer Tee aus Keemun
+es-t-oolong | Tieguanyin2.jpg | Oolong aus Fujian, trocken und aufgegossen
+es-t-puer | Puer Tea.jpg | Pu-Erh in der Glastasse
+es-t-chrys | Chrysanthemum tea.JPG | Chrysanthementee
+es-t-bubble | Classic bubble tea.jpg | Milchtee mit Tapiokaperlen
