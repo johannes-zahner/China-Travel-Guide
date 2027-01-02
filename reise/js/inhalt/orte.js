@@ -1,6 +1,6 @@
 /* Städte in Reisereihenfolge, ihre Orte und allgemeine Hinweise. Orte ohne eigene Inhaltsdatei gelten als „in Arbeit“. */
 RF.stadt({
-  id: 'peking', n: 'Peking', hz: '北京', py: 'Běijīng', farbe: '#9b2a1c', stoff: 'Rot wie die Palastmauern', bild: 'vs-jingshan',
+  id: 'peking', n: 'Peking', hz: '北京', py: 'Běijīng', farbe: '#a8322a', stoff: 'Rot wie die Palastmauern', bild: 'vs-jingshan',
   k: 'Hauptstadt der Ming, der Qing und der Volksrepublik. Alles Wichtige liegt auf einer Linie.',
   orte: [
     ['verbotene-stadt', 'Verbotene Stadt', '故宫'], ['himmelstempel', 'Himmelstempel mit Himmelsaltar', '天坛'], ['sommerpalast', 'Sommerpalast', '颐和园'], ['yuanmingyuan', 'Alter Sommerpalast', '圆明园'],
@@ -25,7 +25,7 @@ RF.stadt({
     ['Essen', 'Peking-Ente mit dünnen Pfannkuchen, Zhajiangmian (Nudeln mit dunkler Sojabohnenpaste), Lammfeuertopf aus dem Kupferkessel und morgens Jianbing, ein gefüllter Crêpe von der Straße.'],
   ],
 });
-RF.stadt({ id: 'datong', n: 'Datong', hz: '大同', py: 'Dàtóng', farbe: '#8a6a3b', stoff: 'Sandstein wie die Buddhas von Yungang', bild: 'yu-buddha20', k: 'Hauptstadt eines Steppenvolks, das Buddhas in den Fels schlug.',
+RF.stadt({ id: 'datong', n: 'Datong', hz: '大同', py: 'Dàtóng', farbe: '#2f5d8a', stoff: 'Blau wie der Himmel über den Grotten', bild: 'yu-buddha20', k: 'Hauptstadt eines Steppenvolks, das Buddhas in den Fels schlug.',
   orte: [['yungang', 'Yungang-Grotten', '云冈石窟'], ['haengendes-kloster', 'Hängendes Kloster', '悬空寺'], ['datong-altstadt', 'Altstadt von Datong', '大同古城'], ['datong-museum', 'Museum von Datong', '大同市博物馆'], ['yingxian-pagode', 'Holzpagode von Yingxian', '应县木塔']],
   stationen: [{
     id: 'datong-ueberblick', n: 'Datong verstehen', hz: '大同', py: 'Dàtóng', bild: ['da-luft'], wo: 'Im Zug von Peking, kurz hinter den Bergen.',
@@ -46,7 +46,7 @@ RF.stadt({ id: 'datong', n: 'Datong', hz: '大同', py: 'Dàtóng', farbe: '#8a6
     ['Essen', 'Daoxiao Mian, die mit dem Messer geschnittenen Nudeln, Shaomai mit Lamm und Youmian, Nudeln aus Hafermehl. Und zu allem Essig.'],
   ],
 });
-RF.stadt({ id: 'xian', n: 'Xi’an', hz: '西安', py: 'Xī’ān', farbe: '#7a4a35', stoff: 'Gebrannter Ton wie die Armee', bild: 'tk-reihe', k: 'Anfang der Seidenstraße und Hauptstadt von Qin, Han und Tang.',
+RF.stadt({ id: 'xian', n: 'Xi’an', hz: '西安', py: 'Xī’ān', farbe: '#a8641a', stoff: 'Ocker wie der Lehm der Armee', bild: 'tk-reihe', k: 'Anfang der Seidenstraße und Hauptstadt von Qin, Han und Tang.',
   orte: [['terrakotta-armee', 'Terrakotta-Armee', '兵马俑'], ['huaqing', 'Heiße Quellen von Huaqing', '华清宫'], ['shaanxi-museum', 'Historisches Museum Shaanxi', '陕西历史博物馆'], ['muslimisches-viertel', 'Muslimisches Viertel', '回民街'], ['stadtmauer-xian', 'Stadtmauer', '西安城墙'], ['stelenwald', 'Stelenwald', '碑林'], ['wildganspagode', 'Große Wildganspagode', '大雁塔'], ['han-yangling', 'Han Yangling', '汉阳陵'], ['qianling', 'Kaisergrab Qianling', '乾陵'], ['famen', 'Famen-Tempel', '法门寺']],
   stationen: [{
     id: 'xian-ueberblick', n: 'Xi’an verstehen', hz: '西安', py: 'Xī’ān', bild: ['sx-mauer'], wo: 'Auf dem Weg in die Stadt.',
@@ -67,7 +67,7 @@ RF.stadt({ id: 'xian', n: 'Xi’an', hz: '西安', py: 'Xī’ān', farbe: '#7a4
     ['Essen', 'Roujiamo, Yangrou Paomo, Biangbiang-Nudeln und Liangpi, kalte Nudeln mit Chili-Öl. Im Muslimischen Viertel ohne Schweinefleisch.'],
   ],
 });
-RF.stadt({ id: 'chengdu', n: 'Chengdu', hz: '成都', py: 'Chéngdū', farbe: '#3d6b45', stoff: 'Grün wie Bambus und junger Tee', bild: 'te-heming', k: 'Tee, Pandas und die rätselhaftesten Bronzemasken der Welt.',
+RF.stadt({ id: 'chengdu', n: 'Chengdu', hz: '成都', py: 'Chéngdū', farbe: '#3a7547', stoff: 'Grün wie Bambus und junger Tee', bild: 'te-heming', k: 'Tee, Pandas und die rätselhaftesten Bronzemasken der Welt.',
   orte: [['pandas', 'Pandas', '大熊猫基地'], ['teehaeuser', 'Teehäuser', '茶馆'], ['wuhou', 'Wuhou-Tempel', '武侯祠'], ['dufu', 'Hütte des Du Fu', '杜甫草堂'], ['mengdingshan', 'Teeberg Mengdingshan', '蒙顶山'], ['sanxingdui', 'Sanxingdui-Museum', '三星堆'], ['dujiangyan', 'Bewässerungswerk Dujiangyan', '都江堰'], ['qingcheng', 'Qingcheng Shan', '青城山']],
   stationen: [{
     id: 'chengdu-ueberblick', n: 'Chengdu verstehen', hz: '成都', py: 'Chéngdū', bild: ['cd-stadt'], wo: 'Im Zug von Xi’an, nach den vielen Tunneln.',

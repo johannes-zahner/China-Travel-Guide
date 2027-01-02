@@ -2,7 +2,7 @@
 
 /* Schritt = [Ereignis-id, Satz, der diesen Schritt mit dem vorigen verbindet] */
 CH.faeden = [
-  { id: 'zehn', n: 'China in zehn Schritten', farbe: '#243b6b',
+  { id: 'zehn', n: 'China in zehn Schritten', farbe: '#2458b8',
     t: 'Dreitausend Jahre in einer Viertelstunde. Der beste Anfang, wenn du noch gar nichts weißt.',
     s: [
       ['orakel', 'Hier beginnt die Geschichte, die man lesen kann: Fragen an die Ahnen, in Knochen geritzt.'],
@@ -16,7 +16,7 @@ CH.faeden = [
       ['gruendung', 'Nach Krieg und Bürgerkrieg ruft Mao die Volksrepublik aus.'],
       ['reform', 'Deng öffnet das Land. So entsteht das China, in das du reist.']
     ] },
-  { id: 'mandat', n: 'Aufstieg und Fall', farbe: '#b3261e',
+  { id: 'mandat', n: 'Aufstieg und Fall', farbe: '#7a3b22',
     t: 'Warum Dynastien kommen und gehen: Wer schlecht regiert, verliert das Mandat des Himmels.',
     s: [
       ['muye', 'Die Zhou stürzen die Shang und müssen erklären, warum sie das durften.'],
@@ -34,7 +34,7 @@ CH.faeden = [
       ['wuchang', '1911 fällt nicht nur eine Dynastie, sondern die Idee des Kaisers.'],
       ['maotod', 'Trotzdem denken 1976 beim großen Erdbeben viele wieder an das Mandat.']
     ] },
-  { id: 'steppe', n: 'Steppe und Mauer', farbe: '#7a5a1e',
+  { id: 'steppe', n: 'Steppe und Mauer', farbe: '#8c6420',
     t: 'Reiter gegen Bauern: der längste Konflikt der chinesischen Geschichte. Und oft eine Familiengeschichte.',
     s: [
       ['reiter', 'Zuerst lernt China von den Nomaden reiten.'],
@@ -53,7 +53,7 @@ CH.faeden = [
       ['mingfall', 'Sie wird nie gestürmt. Jemand öffnet das Tor.'],
       ['xinjiang1759', 'Erst die Qing, selbst aus dem Norden, beenden den Konflikt für immer.']
     ] },
-  { id: 'seidenstrasse', n: 'Seide, Silber, Container', farbe: '#1f6f86',
+  { id: 'seidenstrasse', n: 'Seide, Silber, Container', farbe: '#1a7f95',
     t: 'Wie China mit der Welt handelt: vom Kokon bis zur Neuen Seidenstraße.',
     s: [
       ['seide', 'Alles beginnt mit einem Faden.'],
@@ -72,7 +72,7 @@ CH.faeden = [
       ['wto', 'Und wird zur Fabrik der Welt.'],
       ['seidenstr2', 'Heute baut es die alten Wege neu.']
     ] },
-  { id: 'buddha', n: 'Buddhas Weg durch China', farbe: '#8a6a12',
+  { id: 'buddha', n: 'Buddhas Weg durch China', farbe: '#96700f',
     t: 'Wie eine fremde Religion chinesisch wurde.',
     s: [
       ['buddhismus', 'Mönche kommen mit den Karawanen.'],
@@ -86,7 +86,7 @@ CH.faeden = [
       ['buchdruck', 'Doch der Glaube bringt der Welt den Druck.'],
       ['romane', 'Und dem Volk den Affenkönig.']
     ] },
-  { id: 'konfuzius', n: 'Konfuzius: verehrt, verbrannt, zurückgeholt', farbe: '#4d6b2c',
+  { id: 'konfuzius', n: 'Konfuzius: verehrt, verbrannt, zurückgeholt', farbe: '#4f7d32',
     t: 'Zweieinhalb Jahrtausende Streit um einen Lehrer.',
     s: [
       ['konfuzius', 'Zu Lebzeiten hört kaum ein Fürst auf ihn.'],
@@ -114,7 +114,7 @@ CH.faeden = [
       ['zhenghe', 'Damit segelt China bis Afrika.'],
       ['opium1', 'Später kommen Kompass und Pulver als Kanonenboote zurück.']
     ] },
-  { id: 'frauen', n: 'Frauen, die Geschichte machten', farbe: '#9a3a63',
+  { id: 'frauen', n: 'Frauen, die Geschichte machten', farbe: '#a83c70',
     t: 'Generalin, Historikerin, Kaiserin, Dichterin, Revolutionärin. Und Millionen, die niemand gefragt hat.',
     s: [
       ['fuhao', 'Eine Königin führt Heere.'],
@@ -158,7 +158,7 @@ CH.faeden = [
       ['deich1938', 'Sechs Jahrhunderte später öffnet die eigene Armee den Deich.'],
       ['dreischluchten', 'Heute staut das größte Kraftwerk der Welt den Jangtse.']
     ] },
-  { id: 'geld', n: 'Geld und Markt', farbe: '#a04a1a',
+  { id: 'geld', n: 'Geld und Markt', farbe: '#b5581c',
     t: 'Salz, Silber, Wechsel, Smartphone: Wie viel Markt verträgt der Staat? Der Streit ist 2000 Jahre alt.',
     s: [
       ['salz', 'Kaiser Wu braucht Geld für Kriege und verkauft das Salz selbst.'],
@@ -172,7 +172,7 @@ CH.faeden = [
       ['reform', 'Deng lässt den Markt zurück, unter Aufsicht der Partei.'],
       ['wto', 'China wird zur Werkstatt der Welt. Heute zahlt man hier mit dem Handy.']
     ] },
-  { id: 'voelker', n: 'Viele Völker, ein Reich', farbe: '#5f4a86',
+  { id: 'voelker', n: 'Viele Völker, ein Reich', farbe: '#6b4fa0',
     t: 'China zählt heute 56 Völker. Wie sie zusammenkamen, friedlich oder nicht.',
     s: [
       ['luoyangfall', 'Völker aus der Steppe gründen Reiche im Norden.'],
@@ -188,7 +188,7 @@ CH.faeden = [
       ['tibet51', 'Die Volksrepublik setzt ihren Anspruch auf Tibet durch.'],
       ['xinjiang2017', 'Bis heute streitet man, wie viel Eigenes erlaubt ist.']
     ] },
-  { id: 'demuetigung', n: 'Demütigung und Aufstieg', farbe: '#c4202f',
+  { id: 'demuetigung', n: 'Demütigung und Aufstieg', farbe: '#a80036',
     t: 'Die Erzählung, mit der Peking heute Politik macht. Wer sie kennt, versteht die Nachrichten besser.',
     s: [
       ['macartney', 'Noch fühlt sich China als Mittelpunkt der Welt.'],

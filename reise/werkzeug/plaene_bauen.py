@@ -79,6 +79,8 @@ def teil(t):
     for e in [e for e in json.load(open(OSM / (t['daten'] + '.json')))['elements'] if e['type'] == 'way'] + (json.load(open(rel))['elements'] if rel.exists() else []):
         g = e.get('tags', {}); n = g.get('name', ''); hw = g.get('highway'); kl = None; zu = True
         if n and n in ohne: continue
+        if 'fluesse' in t and g.get('waterway') == 'river' and n not in t['fluesse']: continue
+        if hw and hw in t.get('ohne_strassen', ()): continue
         if g.get('historic') == 'citywalls': kl, zu = t.get('stadtmauer', 'mauer'), False
         elif g.get('building'): kl = 'dach' if n and any(x in n for x in gold) else 'haus'
         elif g.get('natural') == 'water' or g.get('waterway') in ('riverbank', 'dock'): kl = 'wasser'
@@ -112,13 +114,15 @@ def teil(t):
             else:
                 for q in linien(p, *rand):
                     if kl in ('fein', 'steine') and sum(math.dist(a, b) for a, b in zip(q, q[1:])) < t.get('min_weg', 2.5): continue
+                    if kl == 'mauer' and sum(math.dist(a, b) for a, b in zip(q, q[1:])) < t.get('min_mauer', 0): continue
                     aus[kl].append(pfad(duenn(q, .25), False))
     k = {'breit': 'weg', 'weg': 'fein'} if t['breite'] > 4000 else {'breit': 'weg breit', 'weg': 'weg'}
     s = f'<rect class="{t.get("grund", "land")}" x="0" y="{z(Y)}" width="100" height="{z(H)}"/>' + ''.join(f'<path class="{k.get(c, c)}" d="{"".join(v)}"/>' for c, v in aus.items() if v)
     for txt, la, lo, *kl in t.get('namen', ()):
         x, y = um(la, lo); s += f'<text x="{z(x)}" y="{z(y)}"{" class=" + chr(34) + kl[0] + chr(34) if kl else ""}>{txt}</text>'
+    for c, punkte in t.get('linien', ()): s += f'<path class="{c}" d="{pfad([um(*p) for p in punkte], False)}"/>'
     s += t.get('dazu', '')
-    schritt = t['massstab']; b = schritt / m; s += f'<path class="massstab" d="M4 {z(Y + H - 4)}v1h{z(b)}v-1"/><text x="{z(4 + b / 2)}" y="{z(Y + H - 4.6)}">{schritt if schritt < 1000 else str(schritt // 1000)} {"m" if schritt < 1000 else "km"}</text>'
+    schritt = t['massstab']; b = schritt / m; mx = t.get('massstab_x', 4); s += f'<path class="massstab" d="M{mx} {z(Y + H - 4)}v1h{z(b)}v-1"/><text x="{z(mx + b / 2)}" y="{z(Y + H - 4.6)}">{schritt if schritt < 1000 else str(schritt // 1000)} {"m" if schritt < 1000 else "km"}</text>'
     s += f'<path class="nordpfeil" d="M96 {z(Y + 2)}l1.600 3.400H94.400z"/><text x="96" y="{z(Y + 8.6)}">N</text>'
     return s, {i: um(*p) for i, p in t['punkte'].items()}, rand
 
@@ -138,16 +142,19 @@ def entzerren(p, H, ab=6.3):
     weit = {k: round(math.dist(ur[k], p[k]), 1) for k in ks if math.dist(ur[k], p[k]) > 4}
     return {k: [round(v[0], 1), round(v[1], 1)] for k, v in p.items()}, weit
 
-plaene, punkte, hoehen = {}, {}, {}
-for ort, teile in ORTE.items():
-    s, p, H = '', {}, 0
-    for t in teile:
-        a, b, r = teil(t); s += a; p |= b; H = max(H, r[3])
-    s += ''.join(t.get('zusatz', '') for t in teile); H = max(H, max(t.get('gesamt', 0) for t in teile))
-    p |= {k: v for t in teile for k, v in t.get('fest', {}).items()}
-    punkte[ort], weit = entzerren(p, H); hoehen[ort] = H; plaene[ort] = s
-    print(ort, len(s) // 1000, 'KB', H, weit or '')
-punkte |= HAND_PUNKTE
-hand = (HIER / 'plaene_hand.js').read_text()
-(HIER.parent / 'js/plaene.js').write_text(hand + '\n/* Ab hier erzeugt von werkzeug/plaene_bauen.py. Kartengrundlage: © OpenStreetMap-Mitwirkende, ODbL. */\nObject.assign(RF.plaene, ' + json.dumps(plaene, ensure_ascii=False, separators=(',', ':')).replace('\\"', "'") + ');\nObject.assign(RF.planhoehe, ' + json.dumps(hoehen) + ');\n'
-    + '/* Wo die Stationen auf den Plänen liegen. */\nRF.punkte = ' + json.dumps(punkte, ensure_ascii=False).replace('}, ', '},\n  ') + ';\nfor (const o in RF.punkte) for (const s of RF.orte[o]?.stationen || []) if (RF.punkte[o][s.id]) [s.x, s.y] = RF.punkte[o][s.id];\n')
+def main():
+    plaene, punkte, hoehen = {}, {}, {}
+    for ort, teile in ORTE.items():
+        s, p, H = '', {}, 0
+        for t in teile:
+            a, b, r = teil(t); s += a; p |= b; H = max(H, r[3])
+        s += ''.join(t.get('zusatz', '') for t in teile); H = max(H, max(t.get('gesamt', 0) for t in teile))
+        p |= {k: v for t in teile for k, v in t.get('fest', {}).items()}
+        punkte[ort], weit = entzerren(p, H); hoehen[ort] = H; plaene[ort] = s
+        print(ort, len(s) // 1000, 'KB', H, weit or '')
+    punkte |= HAND_PUNKTE
+    hand = (HIER / 'plaene_hand.js').read_text()
+    (HIER.parent / 'js/plaene.js').write_text(hand + '\n/* Ab hier erzeugt von werkzeug/plaene_bauen.py. Kartengrundlage: © OpenStreetMap-Mitwirkende, ODbL. */\nObject.assign(RF.plaene, ' + json.dumps(plaene, ensure_ascii=False, separators=(',', ':')).replace('\\"', "'") + ');\nObject.assign(RF.planhoehe, ' + json.dumps(hoehen) + ');\n'
+        + '/* Wo die Stationen auf den Plänen liegen. */\nRF.punkte = ' + json.dumps(punkte, ensure_ascii=False).replace('}, ', '},\n  ') + ';\nfor (const o in RF.punkte) for (const s of RF.orte[o]?.stationen || []) if (RF.punkte[o][s.id]) [s.x, s.y] = RF.punkte[o][s.id];\n')
+
+if __name__ == '__main__': main()

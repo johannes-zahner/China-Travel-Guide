@@ -1,22 +1,23 @@
 /* Chinas Geschichte – Gestaltung
-   Idee: Jede Epoche hat die Farbe ihres typischen Stoffs (Yangshao-Ton, Bronzepatina, Lack, Seladon, Kobalt …).
+   Idee: Jede Epoche hat die Farbe ihres typischen Stoffs (Yangshao-Ton, Bronzepatina, Han-Purpur, Seladon, Kobalt …).
+   Die zwölf Farben sind auf möglichst großen Abstand gewählt, auch bei Rot-Grün-Schwäche. Wer eine ändert, prüft sie gegen alle anderen und baut die Bänder neu (werkzeuge/bilder_bauen.py --baender).
    Diese Farbfelder sind das Bild; alles andere bleibt Papier und Tinte.
-   Alegreya (Buchschrift mit allen Pinyin-Tönen), Alegreya Sans für Bedienung, Noto Serif SC für Schriftzeichen.
+   Fredoka für Überschriften, Nunito für Text und Bedienung (wie bei Globalmaximo), Noto Serif SC für Schriftzeichen.
+   Beide laufen groß und breit, darum size-adjust. Fehlende Pinyin-Töne ergänzt werkzeuge/schriften_bauen.py.
    Die Variablen in :root nutzt auch der Reiseführer unter reise/. */
 
-@font-face { font-family: Alegreya; src: url(../fonts/alegreya.woff2) format("woff2"); font-weight: 400 900; font-display: swap }
-@font-face { font-family: Alegreya; src: url(../fonts/alegreya-kursiv.woff2) format("woff2"); font-weight: 400 900; font-style: italic; font-display: swap }
-@font-face { font-family: "Alegreya Sans"; src: url(../fonts/alegreya-sans.woff2) format("woff2"); font-weight: 400; font-display: swap }
-@font-face { font-family: "Alegreya Sans"; src: url(../fonts/alegreya-sans-fett.woff2) format("woff2"); font-weight: 700; font-display: swap }
+@font-face { font-family: Fredoka; src: url(../fonts/fredoka.woff2) format("woff2"); font-weight: 400 700; font-display: swap; size-adjust: 92% }
+@font-face { font-family: Nunito; src: url(../fonts/nunito.woff2) format("woff2"); font-weight: 400 700; font-display: swap; size-adjust: 93% }
+@font-face { font-family: Nunito; src: url(../fonts/nunito-kursiv.woff2) format("woff2"); font-weight: 400 700; font-style: italic; font-display: swap; size-adjust: 93% }
 @font-face { font-family: "China Zeichen"; src: url(../fonts/zeichen.woff2) format("woff2"); font-weight: 400 900; font-display: swap }
 
 :root {
   color-scheme: light;
-  --papier: #f6f7f3; --papier2: #e9ece6; --tinte: #18262b; --tinte2: #4d5d61; --linie: #cdd4cd;
-  --akzent: #b3261e; --auf-akzent: #fff; --meer: #c4d9dc;
-  --titel: Alegreya, "China Zeichen", "Iowan Old Style", Georgia, serif;
-  --text: Alegreya, "China Zeichen", "Iowan Old Style", Georgia, serif;
-  --ui: "Alegreya Sans", "China Zeichen", system-ui, sans-serif;
+  --papier: #fdf8ef; --papier2: #f5ecdb; --karte: #fff; --tinte: #2a211c; --tinte2: #6b5c50; --linie: #eadfcc;
+  --akzent: #d13b2a; --auf-akzent: #fff; --meer: #c2e2ea;   /* Akzent: nur für das, was man antippt */
+  --titel: Fredoka, Nunito, "China Zeichen", ui-rounded, system-ui, sans-serif;
+  --text: Nunito, "China Zeichen", ui-rounded, system-ui, sans-serif;
+  --ui: var(--text);
   --zeichen: "China Zeichen", "Songti SC", "Noto Serif CJK SC", serif;
   --oben: env(safe-area-inset-top, 0px); --unten: env(safe-area-inset-bottom, 0px);
   --links: env(safe-area-inset-left, 0px); --rechts: env(safe-area-inset-right, 0px);
@@ -52,12 +53,12 @@ svg.i { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-widt
 /* ---------- Karte ---------- */
 #karte { background: var(--meer) }
 #karte canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; display: block }
-.lage { position: absolute; left: 10px; right: 64px; top: 10px; max-width: 460px; padding: 9px 13px 10px; border-radius: 10px; background: var(--papier); box-shadow: 0 1px 6px rgb(24 38 43 / .22); pointer-events: none }
+.lage { position: absolute; left: 10px; right: 64px; top: 10px; max-width: 460px; padding: 9px 13px 10px; border-radius: 10px; background: var(--karte); box-shadow: 0 1px 6px rgb(74 48 20 / .22); pointer-events: none }
 .lage b { display: block; font: 700 19px/1.15 var(--titel) }
 .lage p { margin: 2px 0 0; font: 400 15px/1.32 var(--text) }
-.ebenen { position: absolute; right: 10px; top: 10px; width: 44px; height: 44px; border-radius: 12px; background: var(--papier); display: grid; place-items: center; box-shadow: 0 1px 6px rgb(24 38 43 / .3) }
-.ebenen-liste { position: absolute; right: 10px; top: 60px; width: 250px; padding: 6px 14px; border-radius: 12px; background: var(--papier); box-shadow: 0 4px 18px rgb(24 38 43 / .35); z-index: 4 }
-.regler { position: absolute; left: 0; right: 0; bottom: 0; background: var(--papier); padding: 8px 12px 10px; box-shadow: 0 -1px 6px rgb(24 38 43 / .18) }
+.ebenen { position: absolute; right: 10px; top: 10px; width: 44px; height: 44px; border-radius: 12px; background: var(--karte); display: grid; place-items: center; box-shadow: 0 1px 6px rgb(74 48 20 / .3) }
+.ebenen-liste { position: absolute; right: 10px; top: 60px; width: 250px; padding: 6px 14px; border-radius: 12px; background: var(--karte); box-shadow: 0 4px 18px rgb(74 48 20 / .35); z-index: 4 }
+.regler { position: absolute; left: 0; right: 0; bottom: 0; background: var(--papier); padding: 8px 12px 10px; box-shadow: 0 -1px 6px rgb(74 48 20 / .18) }
 .regler .reihe { display: grid; grid-template-columns: 44px 1fr 44px 44px; align-items: center; gap: 2px }
 .regler output { text-align: center; font: 700 25px/1 var(--titel); font-variant-numeric: lining-nums tabular-nums }
 .regler .reihe button { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50% }
@@ -72,7 +73,7 @@ svg.i { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-widt
 .bahn input::-moz-range-thumb { width: 16px; height: 26px; border-radius: 7px; background: var(--papier); border: 3px solid var(--tinte) }
 
 /* ---------- Blatt (Einzelheiten) ---------- */
-.blatt { position: absolute; left: 0; right: 0; bottom: 0; height: 100%; display: grid; grid-template-rows: auto minmax(0, 1fr); background: var(--papier); border-radius: 16px 16px 0 0; box-shadow: 0 -4px 24px rgb(24 38 43 / .3); transform: translateY(110%); transition: transform .32s cubic-bezier(.2, .8, .2, 1); z-index: 8; visibility: hidden }
+.blatt { position: absolute; left: 0; right: 0; bottom: 0; height: 100%; display: grid; grid-template-rows: auto minmax(0, 1fr); background: var(--papier); border-radius: 16px 16px 0 0; box-shadow: 0 -4px 24px rgb(74 48 20 / .3); transform: translateY(110%); transition: transform .32s cubic-bezier(.2, .8, .2, 1); z-index: 8; visibility: hidden }
 .blatt.offen { visibility: visible }
 .blatt.zieht { transition: none }
 .griff { position: relative; display: flex; justify-content: space-between; align-items: center; height: 46px; padding: 0 4px 0 12px; touch-action: none; cursor: grab }
@@ -103,7 +104,7 @@ svg.i { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-widt
 .hinweis p { margin: 2px 0 0; font-size: 16px; line-height: 1.42 }
 .knoepfe { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 }
 .knopf { min-height: 44px; padding: 8px 15px; border-radius: 22px; border: 1.5px solid var(--tinte); font: 700 16px/1.2 var(--ui); display: inline-flex; align-items: center; gap: 7px; text-decoration: none; color: inherit }
-.knopf.voll { background: var(--tinte); color: var(--papier) }
+.knopf.voll { background: var(--akzent); border-color: var(--akzent); color: var(--auf-akzent) }
 .knopf:active { opacity: .75 }
 .knopf svg.i { width: 20px; height: 20px }
 .liste { list-style: none; margin: 4px -16px 0; padding: 0 }
@@ -137,7 +138,7 @@ svg.i { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-widt
 .faeden li b { display: block; font: 700 23px/1.1 var(--titel) }
 .faeden li span { display: block; margin-top: 4px; font: 400 16px/1.35 var(--text); max-width: 52ch }
 .faeden li small { display: block; margin-top: 8px; font: 700 14px/1 var(--ui) }
-.fbar { position: absolute; left: 8px; right: 8px; bottom: 8px; max-width: 620px; margin-inline: auto; padding: 8px 8px 8px 14px; border-radius: 14px; background: var(--f); color: #fff; box-shadow: 0 3px 16px rgb(24 38 43 / .4); z-index: 7 }
+.fbar { position: absolute; left: 8px; right: 8px; bottom: 8px; max-width: 620px; margin-inline: auto; padding: 8px 8px 8px 14px; border-radius: 14px; background: var(--f); color: #fff; box-shadow: 0 3px 16px rgb(74 48 20 / .4); z-index: 7 }
 .fbar .o { display: flex; align-items: center; justify-content: space-between; font: 400 15px/1.2 var(--ui) }
 .fbar .o button, .fbar .u button { min-width: 44px; height: 44px; display: grid; place-items: center }
 .fbar h2 { margin: -4px 44px 2px 0; font: 700 21px/1.12 var(--titel) }

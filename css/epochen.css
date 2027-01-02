@@ -7,6 +7,7 @@
 .z2k .z2b { align-self: stretch; margin: -6px 0; width: 92px; flex: none; border-left: 8px solid var(--f); background: var(--f) 50% 32% / cover }
 .z2k > span { flex: 1; line-height: 1.2 }
 .z2k b { display: block; font: 700 20px/1.12 var(--titel) }
+@media (max-width: 350px) { .z2k b { font-size: 18px } }
 .z2k small { display: block; font: 400 15px/1.25 var(--ui); color: var(--tinte2) }
 .z2k .kurz { display: none }
 .z2k svg.i { width: 20px; color: var(--tinte2); transition: rotate .2s }
@@ -53,11 +54,11 @@
 .z2z .tx span { display: block; margin-top: 2px; font: 400 16px/1.35 var(--text) }
 .z2bi { width: 72px; height: 72px; margin-left: 10px; border-radius: 6px; background: var(--papier2) 50% 25% / cover }
 .z2er.auf .z2bi { display: none }
-.z2er.wahl .z2z, .z2er.auf .z2z { background: var(--papier2); margin: 0 -16px; padding-left: 16px; padding-right: 16px; width: calc(100% + 32px) }
-.z2er.wahl .pt, .z2er.auf .pt { border-color: var(--papier2) }
+.z2er.wahl .z2z, .z2er.auf .z2z { background: var(--karte); margin: 0 -16px; padding-left: 16px; padding-right: 16px; width: calc(100% + 32px) }
+.z2er.wahl .pt, .z2er.auf .pt { border-color: var(--karte) }
 .z2er.wahl .j, .z2er.auf .j { color: var(--tinte) }
 .z2er.imfaden .pt { width: 24px; height: 24px; margin: -1px 0 0 -1px; background: var(--fa); box-shadow: none; color: #fff; font: 700 13px/20px var(--ui); text-align: center }
-.z2er.auf .z2mehr { margin: 0 -16px 10px; padding: 2px 16px 16px; background: var(--papier2); position: relative }
+.z2er.auf .z2mehr { margin: 0 -16px 10px; padding: 2px 16px 16px; background: var(--karte); position: relative }
 .z2mehr img { display: block; width: 100%; max-height: 300px; object-fit: contain; border-radius: 6px }
 .z2mehr p { margin: 10px 0 0 }
 .z2mehr .knoepfe { margin: 12px 0 4px }
@@ -72,7 +73,7 @@
 .z2re i { position: absolute; left: 16px; top: 8px; bottom: 8px; width: 60px; background: var(--f); border-radius: 4px }
 .z2re b { display: block; font: 700 22px/1.1 var(--titel) }
 .z2re small { font: 400 15px/1.2 var(--ui); color: var(--tinte2) }
-.z2we button { min-height: 44px; padding: 8px 0 8px 86px; font: italic 500 17px/1.25 var(--titel); color: var(--akzent) }
+.z2we button { min-height: 44px; padding: 8px 0 8px 86px; font: italic 400 17px/1.25 var(--text); color: var(--akzent) }
 .z2we::before { content: ""; position: absolute; left: 64px; top: 50%; width: 10px; height: 10px; margin-top: -5px; background: var(--akzent); rotate: 45deg }
 .z2eu { display: grid; grid-template-columns: 58px minmax(0, 1fr); gap: 28px; padding: 5px 0; font: italic 400 15px/1.35 var(--text); color: var(--tinte2) }
 

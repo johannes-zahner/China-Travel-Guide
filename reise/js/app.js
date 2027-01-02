@@ -40,17 +40,23 @@
     kopf();
     const h = RF.hinweise;
     return `<div class="staedte">${RF.staedte.map(s => { const da = s.orte.filter(([id]) => RF.orte[id]).length;
-      return `<a href="#${s.id}" style="--stadt:${s.farbe}"><span class="zeichen" lang="zh-CN">${s.hz}</span><span><h2>${s.n}</h2>${esc(s.k)}<small>${s.orte.length} Orte${da === s.orte.length ? '' : da ? `, ${da} fertig` : ', in Arbeit'}</small></span></a>`; }).join('')}</div>
+      return `<a href="#${s.id}" style="--stadt:${s.farbe}">${bild(s.bild)}<span class="zeichen" lang="zh-CN">${s.hz}</span><span><h2>${s.n}</h2>${esc(s.k)}<small>${s.orte.length} Orte${da === s.orte.length ? '' : da ? `, ${da} fertig` : ', in Arbeit'}</small></span></a>`; }).join('')}</div>
       ${ladeknopf(ALLE, '<p>Mach das noch zu Hause. In China lädt diese Seite vielleicht nur langsam oder gar nicht. Zum Prüfen schalte den Flugmodus ein und hör eine Station an.</p>')}
       ${RF.unterwegsStart()}
       <section class="block"><div><h2>Ein paar Sätze</h2><table class="saetze">${h.saetze.map(([d, hz, py]) => `<tr><td>${esc(d)}</td><td>${sprich(hz, py)}</td></tr>`).join('')}</table></div></section>
       <section class="block"><div><details class="nachweise"><summary>Bildnachweise</summary><ul>${Object.values(RF.bilder).map(b => `<li>${esc(b.t)}: <a href="${esc(b.s)}">${esc(b.a)}</a>, ${b.lu ? `<a href="${esc(b.lu)}">${esc(b.l)}</a>` : esc(b.l)}, verkleinert</li>`).join('')}</ul></details></div></section>`;
   }
 
+  /* Karte einer Stadt mit allen Orten, Nummern wie in der Liste darunter (js/stadtkarten.js) */
+  const OSM = '<p class="hinweis">Kartengrundlage: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-Mitwirkende</p>';
+  const stadtkarte = s => { const k = RF.stadtkarten[s.id]; return k ? `<section class="block"><div><h2>Karte</h2><svg class="plan stadtplan" viewBox="0 0 100 ${k.h}" role="group" aria-label="Karte mit den Orten in und um ${s.n}">${k.svg}${s.orte.map(([id, n], i) => {
+    const [x, y, tx, ty, name, anker] = k.orte[id] || []; return x == null || !RF.orte[id] ? '' : `<a href="#${id}" aria-label="${i + 1}: ${esc(n)}"><circle class="griff" cx="${x}" cy="${y}" r="5"/><circle class="punkt" cx="${x}" cy="${y}" r="2.900"/><text x="${x}" y="${y + 1.200}">${i + 1}</text><text class="ortsname" style="text-anchor:${anker}" x="${tx}" y="${ty + 1.200}">${esc(name)}</text></a>`; }).join('')}</svg><p class="hinweis">Tipp auf einen Ort, um ihn zu öffnen.</p>${OSM}</div></section>` : ''; };
+
   function stadt(s) {
     kopf('Alle Städte', '');
     return `<div class="held">${s.bild ? bild(s.bild) : ''}<div class="wort"><h1>${s.n}</h1>${sprich(s.hz, s.py)}<p>${esc(s.k)}</p></div></div>
       ${s.stationen ? `<section class="block"><div><h2>Zum Einstieg</h2><ul class="liste">${s.stationen.map(zeile).join('')}</ul></div></section>` : ''}
+      ${stadtkarte(s)}
       <section class="block"><div><h2>Orte</h2><ul class="liste">${s.orte.map(([id, n, hz], i) => { const o = RF.orte[id];
         return o ? `<li><a href="#${id}"><span class="nr">${i + 1}</span><span>${esc(n)}</span><small>${summe(o.stationen)} Min.</small></a></li>` : `<li><span class="bald"><span class="nr">${i + 1}</span><span>${esc(n)}</span><small>in Arbeit</small></span></li>`; }).join('')}</ul></div></section>
       ${RF.unterwegsStadt(s)}
@@ -64,7 +70,7 @@
     return `<div class="held">${bild(o.bild)}<div class="wort"><h1>${esc(o.n)}</h1>${sprich(o.hz, o.py)}<p>${esc(o.k)}</p></div></div>
       <section class="block"><div><button class="knopf" data-spiel="${(o.stationen.find(x => !x.allein && !gehoert.has(x.id)) || o.stationen[0]).id}">${I.play}${o.stationen.some(x => gehoert.has(x.id)) ? 'Rundgang fortsetzen' : 'Rundgang starten'}</button>
         <p class="hinweis">${o.stationen.length} Stationen, ${summe(o.stationen)} Minuten zum Hören. Zeit vor Ort: ${esc(o.dauer)}.</p></div></section>
-      ${RF.plaene[o.id] ? `<section class="block"><h2>Lageplan</h2><svg class="plan" viewBox="0 0 100 ${RF.planhoehe[o.id] || 104}" role="group" aria-label="Lageplan mit Stationen">${RF.plaene[o.id]}${o.stationen.map((x, i) => x.x == null ? '' : `<a href="#${x.id}" class="${gehoert.has(x.id) ? 'gehoert' : ''}" aria-label="Station ${i + 1}: ${esc(x.n)}"><circle class="griff" cx="${x.x}" cy="${x.y}" r="5"/><circle class="punkt" cx="${x.x}" cy="${x.y}" r="2.900"/><text x="${x.x}" y="${x.y + 1.200}">${i + 1}</text></a>`).join('')}</svg>${RF.planhoehe[o.id] ? '<p class="hinweis">Kartengrundlage: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-Mitwirkende</p>' : ''}</section>` : ''}
+      ${RF.plaene[o.id] ? `<section class="block"><h2>Lageplan</h2><svg class="plan" viewBox="0 0 100 ${RF.planhoehe[o.id] || 104}" role="group" aria-label="Lageplan mit Stationen">${RF.plaene[o.id]}${o.stationen.map((x, i) => x.x == null ? '' : `<a href="#${x.id}" class="${gehoert.has(x.id) ? 'gehoert' : ''}" aria-label="Station ${i + 1}: ${esc(x.n)}"><circle class="griff" cx="${x.x}" cy="${x.y}" r="5"/><circle class="punkt" cx="${x.x}" cy="${x.y}" r="2.900"/><text x="${x.x}" y="${x.y + 1.200}">${i + 1}</text></a>`).join('')}</svg>${RF.planhoehe[o.id] ? OSM : ''}</section>` : ''}
       <section class="block"><div><h2>Stationen</h2><ul class="liste">${o.stationen.map(zeile).join('')}</ul></div></section>
       ${RF.fahrerKnoepfe(o) ? `<section class="block"><div><h2>Mit dem Taxi hin</h2>${RF.fahrerKnoepfe(o)}</div></section>` : ''}
       <section class="block"><div><h2>Praktisch</h2>${dl(p.z)}<p class="hinweis">Stand: ${p.stand}. Quelle: ${p.quelle[1] ? `<a href="${p.quelle[1]}">${esc(p.quelle[0])}</a>` : esc(p.quelle[0])}</p></div></section>`;
@@ -94,10 +100,9 @@
     if (neueFassung && !laeuft && !laedt) { neueFassung = false; return location.reload(); }
     let id = ''; try { id = decodeURIComponent(location.hash.slice(1)); } catch {}
     const se = RF.seite(id), st = stationen[id], o = Object.hasOwn(RF.orte, id) ? RF.orte[id] : undefined, c = RF.staedte.find(s => s.id === id);
-    const farbe = (st?.stadt || se?.stadt || c || RF.staedte.find(s => s.id === o?.stadt))?.farbe || '#9b2a1c';
+    const farbe = (st?.stadt || se?.stadt || c || RF.staedte.find(s => s.id === o?.stadt))?.farbe || '#a8322a';
     document.documentElement.style.setProperty('--stadt', farbe);
-    document.querySelector('meta[name=theme-color]').content = farbe;
-    if (seite !== null) lage[seite] = scrollY; const herauf = seite && eltern(seite) === id; seite = id;
+        if (seite !== null) lage[seite] = scrollY; const herauf = seite && eltern(seite) === id; seite = id;
     if (se) kopf(...se.hoch);
     $('inhalt').innerHTML = se ? se.html() : st ? station(st) : o ? ort(o) : c ? stadt(c) : start();
     document.title = (se || st || o || c)?.n ? `${(se || st || o || c).n} – China-Reiseführer` : 'China-Reiseführer';

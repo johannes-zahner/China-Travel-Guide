@@ -3,18 +3,18 @@
 
 /* Epochen wie in ../js/daten-reiche.js: id: [Name, Jahre, gleichzeitig in Europa, Farbe] */
 RF.epochen = {
-  frueh: ['Frühe Kulturen', 'bis 2070 v. Chr.', 'Steinzeit, Ötzi, Stonehenge', '#b9773a'],
-  bronze: ['Bronzezeit', '2070–770 v. Chr.', 'Kreta, Mykene, erste Olympische Spiele', '#3d7566'],
-  zhou: ['Zerfall und Philosophen', '770–221 v. Chr.', 'Athen, Sokrates, Alexander', '#6f7a38'],
-  han: ['Qin und Han', '221 v. Chr. – 220', 'Hannibal, Caesar, das Römische Reich', '#8c2a21'],
-  teilung: ['Zeit der Teilung', '220–589', 'Untergang Westroms, Völkerwanderung', '#66707a'],
-  tang: ['Sui und Tang', '589–907', 'Karl der Große', '#c5841a'],
-  song: ['Song, Liao und Jin', '907–1279', 'Ritter, Kreuzzüge, Kathedralen', '#7da595'],
-  yuan: ['Mongolen (Yuan)', '1279–1368', 'die Pest', '#2b7b8c'],
-  ming: ['Ming', '1368–1644', 'Gutenberg, Kolumbus, Luther', '#25509c'],
-  qing: ['Qing', '1644–1912', 'Barock, Napoleon, Dampfmaschine', '#dcab24'],
-  republik: ['Republik', '1912–1949', 'zwei Weltkriege', '#3a4554'],
-  vr: ['Volksrepublik', 'seit 1949', 'Teilung und Mauerfall', '#c4202f']
+  frueh: ['Frühe Kulturen', 'bis 2070 v. Chr.', 'Steinzeit, Ötzi, Stonehenge', '#a86200'],
+  bronze: ['Bronzezeit', '2070–770 v. Chr.', 'Kreta, Mykene, erste Olympische Spiele', '#1e5d58'],
+  zhou: ['Zerfall und Philosophen', '770–221 v. Chr.', 'Athen, Sokrates, Alexander', '#a5c66f'],
+  han: ['Qin und Han', '221 v. Chr. – 220', 'Hannibal, Caesar, das Römische Reich', '#793cc3'],
+  teilung: ['Zeit der Teilung', '220–589', 'Untergang Westroms, Völkerwanderung', '#8a8883'],
+  tang: ['Sui und Tang', '589–907', 'Karl der Große', '#f17c00'],
+  song: ['Song, Liao und Jin', '907–1279', 'Ritter, Kreuzzüge, Kathedralen', '#a4e4d3'],
+  yuan: ['Mongolen (Yuan)', '1279–1368', 'die Pest', '#27a5d0'],
+  ming: ['Ming', '1368–1644', 'Gutenberg, Kolumbus, Luther', '#122a98'],
+  qing: ['Qing', '1644–1912', 'Barock, Napoleon, Dampfmaschine', '#ffdc2e'],
+  republik: ['Republik', '1912–1949', 'zwei Weltkriege', '#1e1e2b'],
+  vr: ['Volksrepublik', 'seit 1949', 'Teilung und Mauerfall', '#a80036']
 };
 /* Welche Epoche zu welcher Station gehört. Reihenfolge: Feld ep in der Station, dann station, dann ort. Leer = kein Streifen. */
 RF.epVon = {

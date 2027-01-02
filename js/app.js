@@ -20,7 +20,7 @@
     if (istZeit(t)) zeitTab = t;
     document.querySelectorAll('[data-tab]').forEach((b) => b.dataset.tab === t ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
     if (vor === 'karte') CH.karteZuSeite();
-    if (t === 'faeden') { zu(); fadenAus(); CH.kopf('Rote Fäden', 'Geführte Wege', '#b3261e', ''); }
+    if (t === 'faeden') { zu(); fadenAus(); CH.kopf('Rote Fäden', 'Geführte Wege', '#d13b2a', ''); }
     if (t === 'karte') { requestAnimationFrame(() => { if (mitJahr) CH.karteJahr(offen ? jahrVonOffen() : war ?? CH.karteStand()); CH.karteAuf(); }); }
     if (istZeit(t)) {
       const y = offen && offen !== 'su' ? jahrVonOffen() : vor === 'karte' ? CH.karteStand() : war;
@@ -160,7 +160,7 @@
     ...CH.epochen.map((e) => ['ka:' + e.id, e.n, CH.spanne(e.y0, e.y1), glatt(e.n), glatt(e.k + e.t), 0, e.farbe]),
     ...CH.reiche.map((r) => ['re:' + r.id, r.n, `${CH.spanne(r.y0, r.y1, r.ca)} · ${r.k}`, glatt(r.n + r.hz + r.py), glatt(r.k + r.t + r.stadt + r.ende + r.blieb), 1, r.farbe]),
     ...CH.ereignisse.map((e) => ['er:' + e.id, e.n, `${CH.spanne(e.y, e.y2, e.ca)} · ${e.k}`, glatt(e.n + '|' + e.hz + '|' + e.py + '|' + Math.abs(e.y)), glatt(e.k + e.u + e.v + e.f), 1 + e.p]),
-    ...CH.orte.map((o) => ['or:' + o.id, o.n, 'Ort zum Besuchen', glatt(o.n + o.hz + o.py), glatt(o.t), 2, '#b3261e'])];
+    ...CH.orte.map((o) => ['or:' + o.id, o.n, 'Ort zum Besuchen', glatt(o.n + o.hz + o.py), glatt(o.t), 2, '#d13b2a'])];
   function suche() {
     alle('wahl', null);
     auf('su', `<div class="suchfeld"><input type="search" id="suchtext" placeholder="Name, Jahr oder Stichwort" aria-label="Suchen" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search"></div><div id="fund"></div>`, 'Suchen und filtern', hoehe() - 8);
@@ -173,7 +173,7 @@
         <button type="button" class="schalter" role="switch" data-eu aria-checked="${europa}">Zum Vergleich: Was geschah in Europa?</button>
         <p class="wann">Gelesen: ${CH.gelesen.size} von ${CH.ereignisse.length} Ereignissen</p>
         ${liste('Epochen', CH.epochen.map((e) => zeile('ka:' + e.id, e.n, `${CH.spanne(e.y0, e.y1)} · ${e.k}`, e.farbe)))}
-        <h3>Über diese App</h3><p>Kartengrenzen sind ungefähr: Vor 1900 gab es selten Linien, eher Einflussgebiete. Im Zeitstrom ist die Zeit gestaucht, damit kurze Epochen lesbar bleiben; die Jahreszahlen zeigen den Maßstab. Todeszahlen und frühe Daten sind Schätzungen.</p><p>Küsten und Flüsse: Natural Earth. Bilder: gemeinfrei, Nachweis jeweils am Bild. Schriften: Alegreya, Noto Serif SC (Open Font License).</p>`;
+        <h3>Über diese App</h3><p>Kartengrenzen sind ungefähr: Vor 1900 gab es selten Linien, eher Einflussgebiete. Im Zeitstrom ist die Zeit gestaucht, damit kurze Epochen lesbar bleiben; die Jahreszahlen zeigen den Maßstab. Todeszahlen und frühe Daten sind Schätzungen.</p><p>Küsten und Flüsse: Natural Earth. Bilder: gemeinfrei, Nachweis jeweils am Bild. Schriften: Fredoka, Nunito, Noto Serif SC (Open Font License).</p>`;
     } else {
       const l = suchVerz().map((x) => { const i = x[3].indexOf(g); return [x, i === 0 ? 0 : i > 0 ? 1 : g.length > 2 && x[4].includes(g) ? 3 : 9]; }).filter((x) => x[1] < 9).sort((a, b) => a[1] - b[1] || a[0][5] - b[0][5]).slice(0, 40);
       h = l.length ? liste('', l.map(([x]) => zeile(x[0], x[1], x[2], x[6]))) : `<p>Nichts gefunden zu „${esc(q)}“. Versuch einen Namen, ein Jahr oder ein Wort wie „Seide“.</p>`;

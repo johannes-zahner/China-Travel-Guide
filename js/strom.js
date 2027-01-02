@@ -12,7 +12,7 @@
   let W = 390, H = 260, z = STUFEN[1], m = 0, stufe = 1, wahl = null, faden = null, filter = new Set(Object.keys(CH.bereiche)), europa = false;
   let liste = [], schritt = 300, akt = -1, quelle = null, lauf = 0;
   const extra = new Set();
-  const pos = (e) => CH.u(e.y), hell = '#f6f7f3', tinte = '#18262b', tinte2 = '#4d5d61', akzent = '#b3261e';
+  const pos = (e) => CH.u(e.y), hell = '#fdf8ef', tinte = '#2a211c', tinte2 = '#6b5c50', akzent = '#d13b2a';
 
   /* ---- Karten ---- */
   const kurz = (y) => CH.spanne(y).replace(' v. Chr.', ' v.').replace(' n. Chr.', '');
@@ -87,13 +87,13 @@
     if (!best) return; const { a, b, h, y } = best, zeilen = h > 42 && r.n.includes(' ') ? [r.n.slice(0, r.n.lastIndexOf(' ')), r.n.slice(r.n.lastIndexOf(' ') + 1)] : [r.n];
     g.fillStyle = r.auf; g.textAlign = 'center';
     for (const l of zeilen.length > 1 ? [[r.n], zeilen] : [zeilen]) for (const f of [21, 18, 15]) {
-      if (f * l.length > h - 4) continue; g.font = `700 ${f}px Alegreya, Georgia, serif`; const w = Math.max(...l.map((t) => g.measureText(t).width)); if (w > b - a - 8) continue;
+      if (f * l.length > h - 4) continue; g.font = `700 ${f}px Fredoka, sans-serif`; const w = Math.max(...l.map((t) => g.measureText(t).width)); if (w > b - a - 8) continue;
       const jahr = h > f * l.length + 24 && b - a > 96, y0 = y - (l.length - 1) * f * .5 - (jahr ? 9 : 0); l.forEach((t, i) => g.fillText(t, (a + b) / 2, y0 + i * f));
-      if (jahr) { g.font = '400 14px "Alegreya Sans", sans-serif'; const t = CH.spanne(r.y0, r.y1, r.ca); if (g.measureText(t).width < b - a - 8) g.fillText(t, (a + b) / 2, y0 + (l.length - 1) * f + f * .5 + 10); }
+      if (jahr) { g.font = '400 14px Nunito, sans-serif'; const t = CH.spanne(r.y0, r.y1, r.ca); if (g.measureText(t).width < b - a - 8) g.fillText(t, (a + b) / 2, y0 + (l.length - 1) * f + f * .5 + 10); }
       return;
     }
     /* Zu schmal: Name hochkant, wenn er so hineinpasst */
-    for (const f of [18, 15]) { g.font = `700 ${f}px Alegreya, Georgia, serif`; if (b - a < f + 5 || g.measureText(r.n).width > h - 12) continue; g.save(); g.translate((a + b) / 2, y); g.rotate(-Math.PI / 2); g.fillText(r.n, 0, 1); g.restore(); return; }
+    for (const f of [18, 15]) { g.font = `700 ${f}px Fredoka, sans-serif`; if (b - a < f + 5 || g.measureText(r.n).width > h - 12) continue; g.save(); g.translate((a + b) / 2, y); g.rotate(-Math.PI / 2); g.fillText(r.n, 0, 1); g.restore(); return; }
   }
   const dotY = () => H - 44;
   function zeichne() {
@@ -104,7 +104,7 @@
     for (const e of CH.epochen) {
       const a = X(e.u0), b = X(e.u1); if (b < 0 || a > W) continue;
       g.fillStyle = e.farbe; g.globalAlpha = .13; g.fillRect(a, OBEN, b - a, unterStrom() - OBEN); g.globalAlpha = 1; g.fillRect(a, 0, b - a - 1, OBEN - 2);
-      const l = Math.max(a, 0) + 8, p = b - l - 6; g.fillStyle = e.auf; g.textAlign = 'left'; g.font = '700 15px "Alegreya Sans", sans-serif';
+      const l = Math.max(a, 0) + 8, p = b - l - 6; g.fillStyle = e.auf; g.textAlign = 'left'; g.font = '700 15px Nunito, sans-serif';
       if (g.measureText(e.n).width <= p) g.fillText(e.n, l, OBEN / 2 - .5); else if (p > 30) { let t = e.n; while (t.length > 2 && g.measureText(t + '…').width > p) t = t.slice(0, -1); if (t.length > 4) g.fillText(t.trim() + '…', l, OBEN / 2 - .5); }
     }
     /* Reiche */
@@ -116,7 +116,7 @@
     g.fillStyle = tinte; g.fillRect(W / 2 - 1, OBEN - 2, 2, dotY() - OBEN);
     for (const r of CH.reiche) if (X(CH.u(r.y1)) > 0 && X(CH.u(r.y0)) < W) name(r);
     /* Jahreszahlen */
-    const yj = unterStrom() + 10; let letzte = -99; g.font = '400 13px "Alegreya Sans", sans-serif'; g.textAlign = 'center';
+    const yj = unterStrom() + 10; let letzte = -99; g.font = '400 13px Nunito, sans-serif'; g.textAlign = 'center';
     for (const s of CH.stuecke) {
       const a = X(s[2]), b = X(s[3]); if (b < 0 || a > W) continue; const pj = (b - a) / (s[1] - s[0]), st = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000].find((x) => x * pj >= 58) || 1000;
       for (let y = Math.ceil(s[0] / st) * st; y < s[1]; y += st) { const p = a + (y - s[0]) * pj; if (p > W + 20) break; if (p < -20 || p - letzte < 50) continue; letzte = p; g.fillStyle = tinte2; g.globalAlpha = klemm(Math.abs(p - W / 2) / 24 - 1.2, 0, 1); g.fillText(y === 0 ? '1' : Math.abs(y) + (y < 0 ? ' v.' : ''), p, yj); g.globalAlpha = 1; g.fillRect(p, unterStrom(), 1, 4); }
@@ -133,7 +133,7 @@
     }
     /* Zeiger in der Mitte */
     g.fillStyle = tinte;
-    const y = jahrM(), t = e && Math.abs(e.u3 - m) < .002 ? CH.spanne(e.y).replace('um ', '') : CH.jahr(y); g.font = '700 15px "Alegreya Sans", sans-serif'; g.textAlign = 'center'; const w = g.measureText(t).width + 16;
+    const y = jahrM(), t = e && Math.abs(e.u3 - m) < .002 ? CH.spanne(e.y).replace('um ', '') : CH.jahr(y); g.font = '700 15px Nunito, sans-serif'; g.textAlign = 'center'; const w = g.measureText(t).width + 16;
     g.beginPath(); g.roundRect(W / 2 - w / 2, yj - 11, w, 21, 6); g.fill(); g.fillStyle = hell; g.fillText(t, W / 2, yj);
     if (e) { g.beginPath(); g.arc(W / 2, yp, 8, 0, 7); g.fillStyle = hell; g.fill(); g.lineWidth = 3; g.strokeStyle = tinte; g.stroke(); g.beginPath(); g.arc(W / 2, yp, 4, 0, 7); g.fillStyle = faden ? faden.farbe : CH.bereiche[e.c][1]; g.fill(); }
     if (document.activeElement !== regler || quelle !== 'regler') regler.value = m / CH.U; regler.setAttribute('aria-valuetext', CH.jahr(y));

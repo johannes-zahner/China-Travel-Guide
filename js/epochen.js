@@ -17,7 +17,7 @@
   const mass = document.createElement('canvas').getContext('2d');
   function balken(e) {
     const c = getComputedStyle(innen(e.id)), W = Math.min(640, innen(e.id).clientWidth - parseFloat(c.paddingLeft) - parseFloat(c.paddingRight)), X = (y) => (Math.min(Math.max(y, e.y0), e.y1) - e.y0) / (e.y1 - e.y0) * W, frei = [];
-    mass.font = '700 16px Alegreya, Georgia, serif';
+    mass.font = '700 16px Fredoka, sans-serif';
     const t = CH.reiche.filter((r) => r.ep === e.id).sort((a, b) => a.y0 - b.y0).map((r) => {
       const a = X(r.y0), b = Math.max(a + 5, X(r.y1)), n = mass.measureText(r.n).width + 14, drin = b - a >= n, rechts = drin || b + n <= W;
       const von = drin || rechts ? a : b - (b - a) - n, bis = drin ? b : rechts ? b + n : b;
@@ -110,7 +110,7 @@
   }
   function kopf() {
     if (box.hidden) return; const y = jetzt();
-    if (y === null) return CH.kopf('Chinas Geschichte', '5000 v. Chr. bis heute', '#b3261e', '');
+    if (y === null) return CH.kopf('Chinas Geschichte', '5000 v. Chr. bis heute', '#d13b2a', '');
     const r = CH.reichBei(y), e = CH.EP[epoche]; CH.kopf(r ? r.n : e.n, CH.jahr(y), r ? r.farbe : e.farbe, r ? 're:' + r.id : 'ka:' + e.id);
   }
   let bild = 0; box.addEventListener('scroll', () => { if (!bild) bild = requestAnimationFrame(() => { bild = 0; kopf(); }); }, { passive: true });

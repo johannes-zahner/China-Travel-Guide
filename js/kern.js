@@ -46,7 +46,7 @@
   const rgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
   CH.misch = (a, b, t) => { const A = rgb(a), B = rgb(b); return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * t).toString(16).padStart(2, '0')).join(''); };
   const hell = (h) => { const [r, g, b] = rgb(h).map((v) => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }); return .2126 * r + .7152 * g + .0722 * b; };
-  CH.auf = (h) => { const l = hell(h); return (1.05 / (l + .05)) >= ((l + .05) / .069) ? '#ffffff' : '#18262b'; };
+  CH.auf = (h) => { const l = hell(h); return (1.05 / (l + .05)) >= ((l + .05) / .066) ? '#ffffff' : '#2a211c'; };
 
   /* ---- Verzeichnisse ---- */
   const ver = (liste) => Object.fromEntries(liste.map((x) => [x.id, x]));
@@ -60,7 +60,7 @@
   const zaehler = {};
   for (const r of CH.reiche) {
     const n = zaehler[r.ep] = (zaehler[r.ep] ?? -1) + 1;
-    r.farbe = CH.misch(CH.EP[r.ep].farbe, n % 2 ? '#18262b' : '#ffffff', [0, .24, .16, .4, .3, .12][n % 6]);
+    r.farbe = CH.misch(CH.EP[r.ep].farbe, n % 2 ? '#2a211c' : '#ffffff', [0, .24, .16, .4, .3, .12][n % 6]);
     r.auf = CH.auf(r.farbe);
   }
 

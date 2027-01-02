@@ -73,17 +73,17 @@
     bild = 0; if (box.hidden || !W) return;
     const welt = () => g.setTransform(D * m, 0, 0, D * m, D * tx, D * ty), schirm = () => g.setTransform(D, 0, 0, D, 0, 0);
     schirm(); g.fillStyle = MEER; g.fillRect(0, 0, W, H);
-    welt(); g.fillStyle = '#eef0ea'; g.fill(land);
+    welt(); g.fillStyle = '#fbf4e4'; g.fill(land);
     g.save(); g.clip(land);
     for (const z of sicht) { g.globalAlpha = .86; g.fillStyle = z.s.farbe; g.fill(z.p); g.globalAlpha = 1; g.lineWidth = (wahl === z.s.id ? 4 : 1.6) / m; g.strokeStyle = wahl === z.s.id ? TINTE : PAPIER; g.stroke(z.p); }
     if (an.heute && jahr < 1949) { g.setLineDash([5 / m, 4 / m]); g.lineWidth = 1.1 / m; g.strokeStyle = TINTE; g.globalAlpha = .5; g.stroke(heutePfad); g.setLineDash([]); g.globalAlpha = 1; }
     g.restore();
-    g.lineJoin = g.lineCap = 'round'; g.strokeStyle = '#7fb0bd'; g.lineWidth = 1.9 / m; g.stroke(fluss[0]); g.lineWidth = .8 / m; g.stroke(fluss[1]);
-    g.fillStyle = MEER; g.fill(see); g.lineWidth = .8 / m; g.strokeStyle = '#6f8f95'; g.stroke(land);
+    g.lineJoin = g.lineCap = 'round'; g.strokeStyle = '#7cb9cc'; g.lineWidth = 1.9 / m; g.stroke(fluss[0]); g.lineWidth = .8 / m; g.stroke(fluss[1]);
+    g.fillStyle = MEER; g.fill(see); g.lineWidth = .8 / m; g.strokeStyle = '#8fa9a8'; g.stroke(land);
     if (an.wege) for (const l of CH.linien) {
       if (jahr < l.von || jahr > l.bis) continue;
       const [f, b, d] = { mauer: ['#5a3a22', 3.4, [2.5, 4.5]], weg: [AKZENT, 2, [7, 5]], wasser: ['#1d5f8a', 2.6, []], see: ['#1d5f8a', 2, [7, 5]] }[l.art];
-      g.lineCap = l.art === 'mauer' ? 'butt' : 'round'; g.lineWidth = (b + 2) / m; g.strokeStyle = 'rgb(246 247 243 / .75)'; g.setLineDash([]); g.stroke(l.pfad);
+      g.lineCap = l.art === 'mauer' ? 'butt' : 'round'; g.lineWidth = (b + 2) / m; g.strokeStyle = 'rgb(253 248 239 / .8)'; g.setLineDash([]); g.stroke(l.pfad);
       g.lineWidth = b / m; g.strokeStyle = f; g.setLineDash(d.map((x) => x / m)); g.stroke(l.pfad); g.setLineDash([]);
     }
     schirm(); treffer = [];
@@ -93,7 +93,7 @@
     /* Staatennamen zuerst, damit sie Platz bekommen */
     for (const z of [...sicht].sort((a, b) => b.r - a.r)) {
       if (!z.l) continue; const [x, y] = S(z.l), r = z.r * m, gr = klemm(r * .42, 13, 27); if (r < 7) continue;
-      g.font = `700 ${gr}px Alegreya`; const w = z.n.split(/ (?=\S{4})/), zl = g.measureText(z.n).width > r * 3.4 && w.length > 1 ? [w.slice(0, Math.ceil(w.length / 2)).join(' '), w.slice(Math.ceil(w.length / 2)).join(' ')] : [z.n];
+      g.font = `700 ${gr}px Fredoka`; const w = z.n.split(/ (?=\S{4})/), zl = g.measureText(z.n).width > r * 3.4 && w.length > 1 ? [w.slice(0, Math.ceil(w.length / 2)).join(' '), w.slice(Math.ceil(w.length / 2)).join(' ')] : [z.n];
       const b = Math.max(...zl.map((t) => g.measureText(t).width)), h = gr * 1.05 * zl.length;
       if (b > r * 5.2 + 18 && wahl !== z.s.id) continue; if (!frei(x - b / 2, y - h / 2, b, h)) continue;
       const f = CH.auf(z.s.farbe); g.textAlign = 'center'; g.fillStyle = f; g.lineWidth = 3; g.strokeStyle = z.s.farbe;
@@ -109,20 +109,20 @@
     nah.forEach((e, i) => {
       const [x, y] = S(e.xy); if (x < -20 || x > W + 20 || y < -20 || y > H + 20) return;
       treffer.push([x, y, 'er:' + e.id]); const w = e.id === wahl;
-      g.font = `700 ${w ? 16 : 14}px "Alegreya Sans"`; const b = g.measureText(e.n).width + 10, h = 21;
+      g.font = `700 ${w ? 16 : 14}px Nunito`; const b = g.measureText(e.n).width + 10, h = 21;
       let txt = null; for (const [ax, ay] of [[x + 9, y - h / 2], [x - b - 9, y - h / 2], [x - b / 2, y - h - 9], [x - b / 2, y + 9]]) if (ax > 3 && ax + b < W - 3 && frei(ax, ay, b, h)) { txt = [ax, ay]; break; }
       belegt.push([x - 8, y - 8, x + 8, y + 8]);
-      zuletzt.push(() => { punkt(x, y, CH.bereiche[e.c][1], w ? 8 : 6); if (txt) { g.font = `700 ${w ? 16 : 14}px "Alegreya Sans"`; g.fillStyle = w ? TINTE : 'rgb(246 247 243 / .93)'; g.beginPath(); g.roundRect(txt[0], txt[1], b, h, 5); g.fill(); g.fillStyle = w ? PAPIER : TINTE; g.fillText(e.n, txt[0] + 5, txt[1] + h / 2 + 1); treffer.push([txt[0] + b / 2, txt[1] + h / 2, 'er:' + e.id, b / 2, h / 2]); } });
+      zuletzt.push(() => { punkt(x, y, CH.bereiche[e.c][1], w ? 8 : 6); if (txt) { g.font = `700 ${w ? 16 : 14}px Nunito`; g.fillStyle = w ? TINTE : 'rgb(255 255 255 / .94)'; g.beginPath(); g.roundRect(txt[0], txt[1], b, h, 5); g.fill(); g.fillStyle = w ? PAPIER : TINTE; g.fillText(e.n, txt[0] + 5, txt[1] + h / 2 + 1); treffer.push([txt[0] + b / 2, txt[1] + h / 2, 'er:' + e.id, b / 2, h / 2]); } });
     });
     if (an.orte) for (const o of CH.orte) {
       const [x, y] = S(o.xy); if (x < 0 || x > W || y < 0 || y > H || (o.r > 1 && m < .34 * o.r)) continue;
-      g.font = '700 14px "Alegreya Sans"'; const b = g.measureText(o.n).width; const p = frei(x + 8, y - 9, b, 18);
+      g.font = '700 14px Nunito'; const b = g.measureText(o.n).width; const p = frei(x + 8, y - 9, b, 18);
       treffer.push([x, y, 'or:' + o.id]);
-      zuletzt.push(() => { g.save(); g.translate(x, y); g.rotate(Math.PI / 4); g.fillStyle = AKZENT; g.fillRect(-5, -5, 10, 10); g.strokeStyle = PAPIER; g.lineWidth = 2; g.strokeRect(-5, -5, 10, 10); g.restore(); if (p) { g.font = '700 14px "Alegreya Sans"'; g.lineWidth = 4; g.strokeStyle = PAPIER; g.strokeText(o.n, x + 10, y); g.fillStyle = AKZENT; g.fillText(o.n, x + 10, y); } });
+      zuletzt.push(() => { g.save(); g.translate(x, y); g.rotate(Math.PI / 4); g.fillStyle = AKZENT; g.fillRect(-5, -5, 10, 10); g.strokeStyle = PAPIER; g.lineWidth = 2; g.strokeRect(-5, -5, 10, 10); g.restore(); if (p) { g.font = '700 14px Nunito'; g.lineWidth = 4; g.strokeStyle = PAPIER; g.strokeText(o.n, x + 10, y); g.fillStyle = AKZENT; g.fillText(o.n, x + 10, y); } });
     }
-    if (an.wege) for (const l of CH.linien) { if (jahr < l.von || jahr > l.bis) continue; const p = lese(l.p), q = p[Math.floor(p.length / 2)], [x, y] = S(proj(...q)); g.font = 'italic 500 14px Alegreya'; const b = g.measureText(l.n).width; if (frei(x - b / 2, y - 22, b, 16)) { g.lineWidth = 3.5; g.strokeStyle = 'rgb(246 247 243 / .9)'; g.strokeText(l.n, x - b / 2, y - 14); g.fillStyle = TINTE; g.fillText(l.n, x - b / 2, y - 14); } }
+    if (an.wege) for (const l of CH.linien) { if (jahr < l.von || jahr > l.bis) continue; const p = lese(l.p), q = p[Math.floor(p.length / 2)], [x, y] = S(proj(...q)); g.font = 'italic 400 14px Nunito'; const b = g.measureText(l.n).width; if (frei(x - b / 2, y - 22, b, 16)) { g.lineWidth = 3.5; g.strokeStyle = 'rgb(246 247 243 / .9)'; g.strokeText(l.n, x - b / 2, y - 14); g.fillStyle = TINTE; g.fillText(l.n, x - b / 2, y - 14); } }
     /* Heutige Städte zur Orientierung */
-    if (!an.orte) for (const s of staedte) { const [x, y] = S(s.xy); if (x < 0 || x > W || y < 0 || y > H) continue; g.font = '400 13px "Alegreya Sans"'; const b = g.measureText(s.n).width; if (!frei(x - 3, y - 8, b + 11, 16)) continue; g.fillStyle = TINTE; g.fillRect(x - 2, y - 2, 4, 4); g.lineWidth = 3; g.strokeStyle = 'rgb(246 247 243 / .7)'; g.strokeText(s.n, x + 6, y); g.fillText(s.n, x + 6, y); }
+    if (!an.orte) for (const s of staedte) { const [x, y] = S(s.xy); if (x < 0 || x > W || y < 0 || y > H) continue; g.font = '400 13px Nunito'; const b = g.measureText(s.n).width; if (!frei(x - 3, y - 8, b + 11, 16)) continue; g.fillStyle = TINTE; g.fillRect(x - 2, y - 2, 4, 4); g.lineWidth = 3; g.strokeStyle = 'rgb(246 247 243 / .7)'; g.strokeText(s.n, x + 6, y); g.fillText(s.n, x + 6, y); }
     for (const f of zuletzt.reverse()) f();
   }
 
